@@ -1,13 +1,13 @@
 name = "ModernFix"
-filename = "modernfix-forge-5.27.51+mc1.20.1.jar"
+filename = "modernfix-forge-5.28.14-mc1.20.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "1f69aa3406e24c645d4b9df25c35a6e4deb66527"
+hash = "569a4145486bb76048b1035cafadda3ef13a05a6"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8255312
+file-id = 10445078
 project-id = 790626

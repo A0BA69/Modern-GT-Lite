@@ -1,0 +1,13 @@
+name = "Better Harvest Levels"
+filename = "betterharvestlevels-forge-1.20.1-2.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "bb37a3a8d6d1dffe35a702bf1c0f723688aa7f05"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10094477
+project-id = 1494115
