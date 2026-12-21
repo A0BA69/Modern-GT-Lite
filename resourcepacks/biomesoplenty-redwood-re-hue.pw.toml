@@ -1,0 +1,13 @@
+name = "Biomes'O'Plenty Redwood Re-Hue"
+filename = "biome-o-plenty-accurate-redwood-texture.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/y3RICxTC/versions/4m0ItRVb/biome-o-plenty-accurate-redwood-texture.zip"
+hash-format = "sha512"
+hash = "2271a33241c1e9cad063538373744f3e4d7dd2e11706203eb1d64b03b6ef525c9cdea3e88cfe90299c8bc43e9d7ea59d01c5f896c26762ce94dd85b0a08a3a5d"
+
+[update]
+[update.modrinth]
+mod-id = "y3RICxTC"
+version = "4m0ItRVb"
