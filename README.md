@@ -1,27 +1,57 @@
-# GregTech-Community-Pack-Modern
+# Modern GT Lite
 
-Repository for the Modern fork of the GregTech Community Modpack - a minecraft modpack for 1.20.1 highlighting and featuring [GregTech Community Edition Unofficial Modern](https://github.com/GregTechCEu/GregTech-Modern).
+A GregTech New Horizons–inspired modpack for Minecraft 1.20.1 (Forge 47.4.10), built around
+[GregTech CEu Modern](https://github.com/GregTechCEu/GregTech-Modern).
+
+The goal is GTNH-style progression on a modern Minecraft version: a flint-gated stone age,
+a slow and deliberate steam age, and other mods (Applied Energistics 2, Tinkers' Construct,
+Pam's HarvestCraft 2, Apotheosis) woven into GregTech's voltage tiers instead of bypassing them.
+
+> **Status:** early development (1.0.x). Expect breaking changes; recommended to start a new world after major updates.
 
 ## Playing
 
-The modpack is available on [Curseforge](https://legacy.curseforge.com/minecraft/modpacks/gregtech-community-pack-modern).
+Releases are published on the [Releases page](../../releases).
+Download the CurseForge zip and import it into Prism Launcher or the CurseForge app.
 
-## Building
+## Building and testing
 
-[packwiz](https://packwiz.infra.link/) will allow you to build either a server or client pack.
-Please refer to their tutorials page for more info.
+The pack is managed with [packwiz](https://packwiz.infra.link/).
+
+```bash
+packwiz serve                # serve the pack locally for a test instance
+packwiz curseforge export    # build a CurseForge zip
+```
+
+For a Prism test instance, put `packwiz-installer-bootstrap.jar` in the instance's `minecraft`
+folder and set the pre-launch command to:
+
+```
+"$INST_JAVA" -jar packwiz-installer-bootstrap.jar http://localhost:8080/pack.toml
+```
+
+## Where things are
+
+| Path | Contents |
+|---|---|
+| `kubejs/server_scripts/zz_gtnh/` | This pack's recipe changes (loaded after the base pack's scripts) |
+| `kubejs/startup_scripts/zz_gtnh/` | This pack's new items and materials |
+| `config/gtceu.yaml` | GregTech difficulty settings |
+| `config/ftbquests/` | Quest book |
+| `mods/` | One `.pw.toml` file per mod |
 
 ## Server
 
-`serverpack/start.sh` is useful for starting a server on linux, mac or another \*nix flavor. It will also handle procuring the files for you.
+`serverpack/start.sh` (Linux, macOS) and `serverpack/start.ps1` (Windows, PowerShell 7.4+)
+start a server and download the pack files.
 
-`serverpack/start.ps1` is the Powershell 7.4 version and will be the script windows users want to use.<br>
-If your system is missing Powershell version 7.4 (or greater) please refer to the installation instructions provided
-by Microsoft [here](https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows?view=powershell-7.4).
+## Credits and license
 
-## Credits
+This pack is a fork of the
+[GregTech CEu Modern Community Pack](https://github.com/GregTechCEu/GregTech-Modern-Community-Pack),
+created by [ursamina](https://github.com/ursamina), maintained by [Deepacat](https://github.com/Deepacat),
+and improved by [its contributors](https://github.com/GregTechCEu/GregTech-Modern-Community-Pack/graphs/contributors).
+Their quest book, scripts and configuration are the foundation of this pack.
 
-[ursamina](https://github.com/ursamina) for creating the pack<br>
-[Deepacat](https://github.com/Deepacat) for maintaining the pack<br>
-[The contributors](https://github.com/GregTechCEu/GregTech-Modern-Community-Pack/graphs/contributors),
-for their useful updates to the pack.
+Like the original, this pack is licensed under the
+[GNU Lesser General Public License v2.1](LICENSE).
