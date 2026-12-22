@@ -522,7 +522,7 @@ hash = "1c7a37ab94fb52ca0b3bbd37a8e002e96121976d757b1ba75185d788f15d8a41"
 
 [[files]]
 file = "kubejs/server_scripts/zz_gtnh/gtceu_steel_and_coke.js"
-hash = "e550a447232b5f09ac6d5921aa62c499989a4bbec2c6e4b83402069933dcaddf"
+hash = "e39e01d7af9d3e18ad61fa7ce705c752694f819c56f0a202553c839ccfdca2e5"
 
 [[files]]
 file = "kubejs/server_scripts/zz_gtnh/pams_harvestcraft.js"
