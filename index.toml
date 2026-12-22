@@ -21,6 +21,10 @@ file = "config/ae2/common.json"
 hash = "6ec61fcaabc7d24305c188da02b9c0c12de9ae6833280828a81ca5a2be9881e0"
 
 [[files]]
+file = "config/betterharvestlevel/blocks_zz_gtnh.json"
+hash = "6f2649ac434495787f4189c405062b945bfcbabd9f9bce52b33b92c32928ba52"
+
+[[files]]
 file = "config/defaultoptions-common.toml"
 hash = "238eacec5cfcbdcae44b09fad9c3b754a8dabb6e891a05d5f7d73c218552c181"
 
@@ -526,7 +530,7 @@ hash = "91baf3610d9e4230aed3085a59eae0f14ede400ac40f5d1c57bd493c16f5d28c"
 
 [[files]]
 file = "kubejs/server_scripts/zz_gtnh/stone_and_wood.js"
-hash = "252b855d5ab52b5b2d704cd936033876b2f5ff8b2268f828a8fac15c8f9a3042"
+hash = "80c68f2c96a892212f00d399cc6258e865061352230c754acbf841fd80def5fc"
 
 [[files]]
 file = "kubejs/server_scripts/zz_gtnh/tags.js"
@@ -538,7 +542,7 @@ hash = "0cee600302d30e92a5a11712331b6584418251f08574912d58197bb73cf11346"
 
 [[files]]
 file = "kubejs/server_scripts/zz_gtnh/vanilla_early_game.js"
-hash = "47d1ace49053e1be45cbd06003a104dfa9ff97d64d508d9f766c71ac569e7473"
+hash = "1672c8d4c99c5c98f15aace32d4c96a3fdb7265fa3807a8cf0f94e2fd755b51c"
 
 [[files]]
 file = "kubejs/server_scripts/zz_gtnh/wood.js"

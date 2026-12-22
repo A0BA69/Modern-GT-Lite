@@ -1,0 +1,11 @@
+{
+  "configVersion": 1,
+  "overrides": [
+    {
+      "target": "gtceu:(.+_)?(magnetite|vanadium_magnetite|pyrite|hematite|goethite|limonite|basaltic_mineral_sand|granitic_mineral_sand)_ore",
+      "type": "regex",
+      "requiredTier": "stone"
+    }
+  ]
+}
+ 

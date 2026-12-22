@@ -59,3 +59,18 @@ ServerEvents.recipes(event => {
     })
 })
  
+// ---------- Iron ores mineable with a stone pickaxe ----------
+// GT gives some iron ores (e.g. Vanadium Magnetite) a diamond-level harvest tier.
+// GTNH lets you mine iron ores with stone tools, so drop every iron-bearing GT ore
+// (magnetite, vanadium magnetite, pyrite, hematite, goethite, limonite, both mineral sands)
+// (all stone variants: stone, deepslate, granite, netherrack, ...) to stone level.
+// Harvest level in 1.20 is just block tags, so this applies after /reload.
+const stoneTierIronOres = /^gtceu:(.+_)?(magnetite|vanadium_magnetite|pyrite|hematite|goethite|limonite|basaltic_mineral_sand|granitic_mineral_sand)_ore$/
+ 
+ServerEvents.tags('block', event => {
+    event.remove('minecraft:needs_diamond_tool', stoneTierIronOres)
+    event.remove('minecraft:needs_iron_tool', stoneTierIronOres)
+    event.remove('forge:needs_netherite_tool', stoneTierIronOres)
+    event.add('minecraft:needs_stone_tool', stoneTierIronOres)
+})
+ 
