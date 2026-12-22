@@ -509,6 +509,42 @@ file = "kubejs/server_scripts/vanilla/vanilla.js"
 hash = "bdbe3251b4b39173618be5ff3450ab6abd3dc7a73db591b61d86a010eb8faabb"
 
 [[files]]
+file = "kubejs/server_scripts/zz_gtnh/00_helpers.js"
+hash = "4669ae5e4140c306754f03262912fb88848c5c2c8833c07a292eba15d95509c4"
+
+[[files]]
+file = "kubejs/server_scripts/zz_gtnh/apotheosis.js"
+hash = "1c7a37ab94fb52ca0b3bbd37a8e002e96121976d757b1ba75185d788f15d8a41"
+
+[[files]]
+file = "kubejs/server_scripts/zz_gtnh/gtceu_steel_and_coke.js"
+hash = "e550a447232b5f09ac6d5921aa62c499989a4bbec2c6e4b83402069933dcaddf"
+
+[[files]]
+file = "kubejs/server_scripts/zz_gtnh/pams_harvestcraft.js"
+hash = "91baf3610d9e4230aed3085a59eae0f14ede400ac40f5d1c57bd493c16f5d28c"
+
+[[files]]
+file = "kubejs/server_scripts/zz_gtnh/stone_and_wood.js"
+hash = "252b855d5ab52b5b2d704cd936033876b2f5ff8b2268f828a8fac15c8f9a3042"
+
+[[files]]
+file = "kubejs/server_scripts/zz_gtnh/tags.js"
+hash = "64114f552bdf3da977f9bf498c7d9ddb4e4f5b25dcad9db76586aff9246b5c94"
+
+[[files]]
+file = "kubejs/server_scripts/zz_gtnh/tinkers.js"
+hash = "0cee600302d30e92a5a11712331b6584418251f08574912d58197bb73cf11346"
+
+[[files]]
+file = "kubejs/server_scripts/zz_gtnh/vanilla_early_game.js"
+hash = "47d1ace49053e1be45cbd06003a104dfa9ff97d64d508d9f766c71ac569e7473"
+
+[[files]]
+file = "kubejs/server_scripts/zz_gtnh/wood.js"
+hash = "63e1941f716a81d0fde2773de922a216cfe42a9ee7674bce4d83751e484d678b"
+
+[[files]]
 file = "kubejs/startup_scripts/components/hsla-steel.js"
 hash = "2df8bceaa0bcb871203b094c657461eb9b78cc4fc20d63d95388d2e1d0f95a2e"
 
