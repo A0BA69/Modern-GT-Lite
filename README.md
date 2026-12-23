@@ -7,11 +7,13 @@ The goal is GTNH-style progression on a modern Minecraft version: a flint-gated 
 a slow and deliberate steam age, and other mods (Applied Energistics 2, Tinkers' Construct,
 Pam's HarvestCraft 2, Apotheosis) woven into GregTech's voltage tiers instead of bypassing them.
 
-> **Status:** early development (1.0.x). Expect breaking changes; recommended to start a new world after major updates.
+> **Status:** in active development. A new major version (2.0, 3.0, ...) means start a new world.
+
+**[Download](../../releases/latest)** · **[Changelog](../../releases)** · **[Report a bug](../../issues/new)** · **[Known issues](../../issues)** · **[GregTech wiki](https://gregtechceu.github.io/gregtech-modern/)**
 
 ## Playing
 
-Releases are published on the [Releases page](../../releases).
+Releases are published on the [Releases page](../../releases). Each release's notes are the changelog for that version.
 Download the CurseForge zip and import it into Prism Launcher or the CurseForge app.
 
 ## Building and testing
@@ -30,6 +32,12 @@ folder and set the pre-launch command to:
 "$INST_JAVA" -jar packwiz-installer-bootstrap.jar http://localhost:8080/pack.toml
 ```
 
+## Bugs and feedback
+
+Found a bug, a soft lock or a broken recipe? [Open an issue](../../issues/new) with your pack version,
+what you were doing, and a screenshot or `latest.log` if the game crashed. Check the
+[open issues](../../issues) first in case it's already reported.
+
 ## Where things are
 
 | Path | Contents |
@@ -40,10 +48,9 @@ folder and set the pre-launch command to:
 | `config/ftbquests/` | Quest book |
 | `mods/` | One `.pw.toml` file per mod |
 
-## Server
+## Servers
 
-`serverpack/start.sh` (Linux, macOS) and `serverpack/start.ps1` (Windows, PowerShell 7.4+)
-start a server and download the pack files.
+There is no server pack yet. One is planned for a later version.
 
 ## Credits and license
 
