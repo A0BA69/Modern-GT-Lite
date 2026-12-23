@@ -45,6 +45,22 @@ file = "config/enigmaticgraves-common.toml"
 hash = "7dc50adcc0c0772ae2059c99ce4049f243bbbe26bc374c91ac27f6f928772add"
 
 [[files]]
+file = "config/fancymenu/assets/logo.png"
+hash = "e8def601ef4e39b1b4a596e1be3dd5be3474fd12abf3e76bb1433ff7cb3cef49"
+
+[[files]]
+file = "config/fancymenu/assets/mgt_B_dark_badge_16.png"
+hash = "800fb36c8935ad086564f43db7946cc1eeeef0cfed80aac3bc707164bbe0bf5d"
+
+[[files]]
+file = "config/fancymenu/assets/mgt_B_dark_badge_32.png"
+hash = "76c87d4cf75244c1bbfaab2a263355845cb7a2933a1292fe38297e69595ecdd6"
+
+[[files]]
+file = "config/fancymenu/assets/title_background.png"
+hash = "20d56f4ef56e40eaa67e89e4e8749e5fcd1859b79e2b6aab1172532a3f4a8d9f"
+
+[[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
 hash = "cc7b7524a1409711280d59e9af31b93d161cb654981abb0b2ea945111734fd3d"
 
@@ -289,6 +305,10 @@ file = "kubejs/assets/kubejs/textures/item/greg_icon.png"
 hash = "7feb964f52bb75d57247d068c9b71db39fd6e4a59206382085cfb802f150fe74"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/item/mgt_bronze_coin_16.png"
+hash = "476aac757f7829783930ca49ff894173b7675d52162183c24ce621bf3c0c843e"
+
+[[files]]
 file = "kubejs/assets/sophisticatedbackpacks/lang/en_us.json"
 hash = "5b59e5067cd2d39c51dcf8e76e3c5b4b2d5ddfa3e453702464d5c56ed3c2f289"
 
@@ -334,11 +354,15 @@ hash = "04e361afe2d9800b627db1c0389558b9b561f7aa448f3f4a3e22c1431225eff8"
 
 [[files]]
 file = "kubejs/config/client.properties"
-hash = "a3679ec0e0864a89fb4bfb989e3323fab8d9dc5c34b53cd82ea1299015f32b3f"
+hash = "5d11ee11bea7fecb6cd6fb545993b09f3f8c0354013a51b537c6d7818d91d4c9"
 
 [[files]]
 file = "kubejs/config/common.properties"
 hash = "5b4a36d769fdfef7318f6bb2736f00ff8539d6a5a0c7db75f4f20b521f5890da"
+
+[[files]]
+file = "kubejs/config/mgt_B_dark_badge_16.png"
+hash = "800fb36c8935ad086564f43db7946cc1eeeef0cfed80aac3bc707164bbe0bf5d"
 
 [[files]]
 file = "kubejs/config/packicon.png"
@@ -583,6 +607,10 @@ hash = "22e925b1fadcf8ba2cf2246f81be148f7856869df3804beffb3a9aae646e5e6f"
 [[files]]
 file = "kubejs/startup_scripts/recipes/greenhouse.js"
 hash = "a80655d2879b34f1ae6e4d96fc88be9163f24369397a8ed2b2f2079b72f79c50"
+
+[[files]]
+file = "kubejs/startup_scripts/zz_gtnh/mgt_coin.js"
+hash = "63ece0143ca10c0c4670a7f4789e678fa33f4c490c9791b8163ac2677ecb3cf0"
 
 [[files]]
 file = "mods/a-tinkers-new-horizon.pw.toml"
