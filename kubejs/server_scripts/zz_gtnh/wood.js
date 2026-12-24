@@ -20,9 +20,33 @@ ServerEvents.recipes(event => {
         event.shapeless(`2x ${plank}`, [`biomesoplenty:${wood}_log`]).id(rid(plank))
     })
 
+    // Saw by hand: 4 per log. GT cutter (LV): 6 per log + wood pulp.
+    // (event.remove above also removed GT's own saw/cutter recipes, so re-add them.)
+    const addPlankTools = (log, plank, sawCount, cutCount) => {
+        event.shapeless(`${sawCount}x ${plank}`, [log, '#kubejs:saws']).id(rid(plank, 'saw'))
+        event.recipes.gtceu.cutter(rid(plank, 'cutter'))
+            .itemInputs(log)
+            .inputFluids('minecraft:water 4')
+            .itemOutputs(`${cutCount}x ${plank}`, '2x gtceu:wood_dust')
+            .duration(200).EUt(7)
+    }
+    woodTypes.forEach(wood => addPlankTools(getLogId(wood), getPlankId(wood), 4, 6))
+    bopWoods.forEach(wood => addPlankTools(`biomesoplenty:${wood}_log`, `biomesoplenty:${wood}_planks`, 4, 6))
+
     // Dead wood is weaker: 1 plank per log
     event.remove({ output: 'biomesoplenty:dead_planks' })
     event.shapeless('biomesoplenty:dead_planks', ['biomesoplenty:dead_log']).id('kubejs:dead_planks')
+    addPlankTools('biomesoplenty:dead_log', 'biomesoplenty:dead_planks', 2, 3)
+
+    // --- Sticks: 2 per craft by hand, 4 with a saw (GTNH-style) -----------
+    // Removes every crafting-table stick recipe (vanilla planks, bamboo, BoP
+    // cattail, anything a mod adds), but keeps GT machine recipes like the lathe.
+    event.remove({ output: 'minecraft:stick', type: 'minecraft:crafting_shaped' })
+    event.remove({ output: 'minecraft:stick', type: 'minecraft:crafting_shapeless' })
+    event.shaped('2x minecraft:stick', ['P', 'P'], { P: '#minecraft:planks' })
+        .id('kubejs:sticks_by_hand')
+    event.shaped('4x minecraft:stick', ['S', 'P', 'P'], { S: '#kubejs:saws', P: '#minecraft:planks' })
+        .id('kubejs:sticks_with_saw')
 
     // --- Wood pulp (mortar) ---------------------------------------------
 
