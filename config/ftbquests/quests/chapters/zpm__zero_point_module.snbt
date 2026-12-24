@@ -27,7 +27,7 @@
 		{
 			dependencies: ["24F0454B9A090C44"]
 			description: [
-				"The &aZero Point Module&r (item) is a non-rechargable battery with TONS of energy stored. You may have found one of these before now, but you haven't been able to discharge it until reaching &cZPM&r."
+				"The &aZero Point Module&r (item) is a non-rechargeable battery with TONS of energy stored. You may have found one of these before now, but you haven't been able to discharge it until reaching &cZPM&r."
 				""
 				"These can only be found as loot from &6Jungle Temples&r. They're exceptionally rare - don't worry about finding one. "
 				""
@@ -193,9 +193,9 @@
 			description: [
 				"The &3Research Station&r is the upgrade to the Scanner. It's used for more advanced forms of research, and will finally allow you to perform research which requires &aData Orbs and Modules&r."
 				""
-				"When running the &3Research Station&r, energy and &9Computation&r is needed. The latter is provided through an &9HPCA&r, which is explained in the next quest. It is recieved with a &3Computation Data Reception Hatch&r. Note that only one Reception Hatch is allowed in a Research Station."
+				"When running the &3Research Station&r, energy and &9Computation&r is needed. The latter is provided through an &9HPCA&r, which is explained in the next quest. It is received with a &3Computation Data Reception Hatch&r. Note that only one Reception Hatch is allowed in a Research Station."
 				"{@pagebreak}"
-				"This multiblock needs computation &dsporadically&r, which means the recipe will not reverse progress if you don't supply enough - it will simply halt in-place. However, the machine will still draw energy constantly, even when recieving no computation."
+				"This multiblock needs computation &dsporadically&r, which means the recipe will not reverse progress if you don't supply enough - it will simply halt in-place. However, the machine will still draw energy constantly, even when receiving no computation."
 				""
 				"To scan items, the process is relatively similar. In the &3Object Holder&r, place the target item in the center slot, and the data storage item in the other slot. Then provide computation, and the data storage item will be updated upon completion. When running, the target item will be Locked and cannot be removed."
 				""
@@ -460,7 +460,7 @@
 				"Basic CWU/t Requirements for ZPM Tier:"
 				""
 				"- &a4 CWU/t&r for &cZPM&r Sensors, Emitters, and Field Generators"
-				"- &a8 CWU/t&r for &cZPM&r Enegy Hatches"
+				"- &a8 CWU/t&r for &cZPM&r Energy Hatches"
 				"- &a16 CWU/t&r for &3UV&r Circuits and beyond."
 				""
 				"Don't feel forced to go for 16 CWU/t immediately. There's lots to do in between these milestones."

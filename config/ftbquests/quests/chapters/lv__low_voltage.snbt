@@ -26,11 +26,7 @@
 				"&9-&r &dKeep Exact&r will make sure the exact amount of Fluid in the attached machine is being kept."
 			]
 			id: "47D4545452F05E37"
-			rewards: [{
-				id: "64CB7F650D8CE198"
-				item: "gtceu:lv_electric_pump"
-				type: "item"
-			}]
+			rewards: []
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "A cover!"
@@ -54,11 +50,7 @@
 				"&l&3Lore:&r&o GregTech 5 had blocks such as the Buffer, Filter and Type Filter to allow fine control over items. In GTCE it's all been replaced by the almighty Robot Arm and various Filter Covers. Much more compact!"
 			]
 			id: "3DE7A2B91CFF48F6"
-			rewards: [{
-				id: "372D894C29C4513C"
-				item: "gtceu:basic_electronic_circuit"
-				type: "item"
-			}]
+			rewards: []
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "You're going to hate making these"
@@ -105,12 +97,7 @@
 				"It can accept a &9Fluid Filter&r."
 			]
 			id: "2F7617C0C4B330DE"
-			rewards: [{
-				id: "204B2C6507063DF7"
-				item: "gtceu:lv_electric_motor"
-				random_bonus: 1
-				type: "item"
-			}]
+			rewards: []
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "A crafting component, but also a cover!"
@@ -131,7 +118,7 @@
 			]
 			id: "38993B4697B0E16C"
 			rewards: [{
-				count: 4
+				count: 2
 				id: "05D8932AEED073F8"
 				item: "gtceu:small_steel_gear"
 				type: "item"
@@ -216,7 +203,7 @@
 			]
 			id: "7567E885B7166603"
 			rewards: [{
-				count: 8
+				count: 2
 				id: "19987707822BC176"
 				item: "gtceu:aluminium_dust"
 				type: "item"
@@ -378,7 +365,7 @@
 				""
 				"To the right of this Quest, you'll find some important machines which will grant you cheaper intermediates."
 				"{@pagebreak}"
-				"&9Note:&r Recipes inside &3LV Machines&r go up to a maximum usage of &a32 EU/t (LV)&r. Anything higher than that and you will need a &bMV&r (or better) Machine. Needless to say, we aren't quite there yet."
+				"&9Note:&r Recipes inside &3LV Machines&r go up to a maximum usage of &a32 EU/t (LV)&r. Anything higher than that and you will need an &bMV&r (or better) Machine. Needless to say, we aren't quite there yet."
 				""
 				"You will need a &dProgrammed Circuit&r for certain recipes. We're sure you don't want to spend a precious Circuit to craft one, so &6read the dedicated quest for important details&r."
 				""
@@ -411,7 +398,7 @@
 			]
 			id: "10ECB471A77F5136"
 			rewards: [{
-				count: 4
+				count: 2
 				id: "6DF60970CB48982D"
 				item: "gtceu:steel_plate"
 				type: "item"
@@ -438,7 +425,7 @@
 			]
 			id: "07E7678095258EDB"
 			rewards: [{
-				count: 4
+				count: 2
 				id: "09FC4530E70B9105"
 				item: "gtceu:steel_rod"
 				type: "item"
@@ -459,7 +446,7 @@
 			description: ["One of the cheapest - if not the cheapest - &7LV&r machine. Use this to make &6Redstone-free Magnetic Rods&r for your Motors. Whenever you start to batch your Motors, this machine will save you stacks and stacks of Redstone."]
 			id: "29379C91D6E00436"
 			rewards: [{
-				count: 16
+				count: 4
 				id: "47F3A37E7A315A1D"
 				item: "minecraft:redstone"
 				random_bonus: 16
@@ -512,7 +499,7 @@
 				""
 				"&cImportant:&r This Boiler &lCAN&r also &cexplode&r similarly to the regular Boilers! Usually, the explosion can be rather devastating... but it's configured to not damage blocks or entities in this modpack."
 				"{@pagebreak}"
-				"&cWater supply is &lcrucial&r&r. Dedicate a &3Primitive Pump&r with a &7LV&r Output Hatch in the &lsame chunk&r as the Boiler. Any biome will still be enough to supply enough water."
+				"&cWater supply is &lcrucial&r&r. Dedicate a &3Primitive Pump&r with an &7LV&r Output Hatch in the &lsame chunk&r as the Boiler. Any biome will still be enough to supply enough water."
 				""
 				"Once fully heated up, the &3LBB&r produces 800 Steam per tick, which is &d400EU/t&r after conversion, or 12.5 Basic Steam Turbines. Such (relatively!) immense power comes at the cost of automating fuel."
 				"{@pagebreak}"
@@ -565,12 +552,7 @@
 				"&l&3Lore:&r&o No version of GregTech has had actual Superconductors for &7LV&f up until Gregicality and GTCEu, though some modpacks had lossless cables."
 			]
 			id: "46AD7A6F3B6775F5"
-			rewards: [{
-				id: "3F8346637D7277E1"
-				item: "gtceu:manganese_phosphide_single_wire"
-				random_bonus: 3
-				type: "item"
-			}]
+			rewards: []
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "We aren't losing a single Amp more"
@@ -836,7 +818,7 @@
 			]
 			id: "1E9BE8D3F8A602DC"
 			rewards: [{
-				count: 16
+				count: 4
 				id: "0DBE03823EE6616B"
 				item: "gtceu:invar_ingot"
 				type: "item"
@@ -1011,13 +993,13 @@
 			id: "1646BF9194100E57"
 			rewards: [
 				{
-					count: 8
+					count: 2
 					id: "2DF635DEFA2D4DCD"
 					item: "gtceu:nickel_ore"
 					type: "item"
 				}
 				{
-					count: 8
+					count: 2
 					id: "0F7FB05B78AAFB96"
 					item: "gtceu:copper_ore"
 					type: "item"
@@ -1038,7 +1020,7 @@
 		{
 			dependencies: ["701BCADAE5CF6CA5"]
 			description: [
-				"&5You:&r &oThat's it, I'm uninstalling! This pack is stupid! We're barely in &7LV&r&o, but you're asking me to make you a &6HV&r&o machine!?&r"
+				"&5You:&r &oThat's it, I'm uninstalling! This pack is stupid! We're barely in &7LV&r&o, but you're asking me to make you an &6HV&r&o machine!?&r"
 				""
 				"Yes! This is indeed not completable yet, which is also why this quest appears in the &6HV&r Chapter."
 				"{@pagebreak}"
@@ -1203,7 +1185,7 @@
 			description: [
 				"Use both of your new machines to turn a material into a Fluid, and solidify it back to a Rotor! This combination makes Rotors far easier to craft - &6four Ingots per Rotor&r, as well."
 				""
-				"You can also do the same for &6Gears&r and &6Small Gears&r, which will then be superseded when you make a &3MV Extruder&r."
+				"You can also do the same for &6Gears&r and &6Small Gears&r, which will then be superseded when you make an &3MV Extruder&r."
 				""
 				"&9Note:&r Some metals, like Steel, require higher voltages than &7LV&r for Fluid Extraction, so make sure to keep an eye on the recipe tier in EMI."
 			]
@@ -1272,7 +1254,7 @@
 			icon: "gtceu:sapphire_dust"
 			id: "2F1CCFEBAB71B1F3"
 			rewards: [{
-				count: 12
+				count: 4
 				id: "6ED23A377745D74A"
 				item: "gtceu:green_sapphire_ore"
 				type: "item"
@@ -1281,7 +1263,7 @@
 			subtitle: "One Step Closer To MV"
 			tasks: [
 				{
-					count: 6L
+					count: 8L
 					id: "3B6DC3146DB686BF"
 					item: "gtceu:sapphire_dust"
 					optional_task: true
@@ -1311,12 +1293,7 @@
 				"&cTake caution!&r Due to how ores work, directly smelting dusts into Ingots can give higher metal yields than electrolysis. However, it means you lose the other products in the dust. You will have to decide whether you want to prioritise direct value, or byproduct count."
 			]
 			id: "32B08E6F414A00C0"
-			rewards: [{
-				count: 2
-				id: "63E578C8E82CB9DC"
-				item: "gtceu:lv_electric_motor"
-				type: "item"
-			}]
+			rewards: []
 			size: 0.75d
 			subtitle: "Separating anything you can think of"
 			tasks: [{
@@ -1390,7 +1367,7 @@
 		{
 			dependencies: ["648BCF486E16CCB2"]
 			description: [
-				"It's recommended that you &6put this machine off&r until you actually require it for for progression - explore elsewhere if you're fresh into &7LV&r."
+				"It's recommended that you &6put this machine off&r until you actually require it for progression - explore elsewhere if you're fresh into &7LV&r."
 				""
 				"Some alloys previously made by hand can also be made in the mixer, except at &ahigher yield&r."
 			]
@@ -1457,17 +1434,6 @@
 			]
 			id: "63CD0236B337EAAD"
 			rewards: [
-				{
-					count: 4
-					id: "15CB6A60C5C891BB"
-					item: "gtceu:basic_electronic_circuit"
-					type: "item"
-				}
-				{
-					id: "3AF49D4A68D17C1A"
-					item: "gtceu:lv_machine_hull"
-					type: "item"
-				}
 			]
 			shape: "gear"
 			size: 1.2d
@@ -1492,7 +1458,7 @@
 				""
 				"You can attach a &aFilter&r for more precise voiding."
 				"{@pagebreak}"
-				"An advanced version also exists, which requires a &dMV Circuit&r. It enables voiding above a set threshold - great for for overflow control."
+				"An advanced version also exists, which requires an &dMV Circuit&r. It enables voiding above a set threshold - great for overflow control."
 				""
 				"&9Note:&r They default to being switched off, to prevent accidental voiding. Right-click them with a &5Soft Mallet&r to activate them."
 				""
@@ -1501,7 +1467,7 @@
 			icon: "gtceu:item_voiding_cover"
 			id: "249B9E104CAF5FE6"
 			rewards: [{
-				count: 32
+				count: 8
 				id: "7B4720913F7D4D6E"
 				item: "minecraft:cactus"
 				type: "item"
@@ -1573,11 +1539,7 @@
 				"&l&3Lore:&r&o The Circuit Assembler has made appearances in and out of GregTech versions. GT5 did not have it, and it was reimplemented in GT5 Unofficial. GTCE decided not to port it, and the tug-of-war continues with its inclusion in GTCEu."
 			]
 			id: "199361B5FEC959EA"
-			rewards: [{
-				id: "0418E257FEDA52B7"
-				item: "gtceu:good_electronic_circuit"
-				type: "item"
-			}]
+			rewards: []
 			size: 0.75d
 			subtitle: "Hopefully, your first MV Circuit expense"
 			tasks: [{
@@ -1629,7 +1591,7 @@
 			]
 			id: "0DAD0A6360448B39"
 			rewards: [{
-				count: 64
+				count: 16
 				id: "754F6E206D20BC31"
 				item: "minecraft:bricks"
 				type: "item"
@@ -1694,7 +1656,7 @@
 			icon: "gtceu:glue_bucket"
 			id: "0EAC071414AEC07E"
 			rewards: [{
-				count: 4
+				count: 2
 				id: "3134ECF63472A855"
 				item: "gtceu:rubber_log"
 				type: "item"
@@ -1843,7 +1805,7 @@
 			]
 			id: "7BE7DE4C0109D788"
 			rewards: [{
-				count: 8
+				count: 2
 				id: "7E08419FB2E4B575"
 				item: "gtceu:gallium_dust"
 				type: "item"
@@ -1876,7 +1838,7 @@
 			id: "0DBC148D92A9F69F"
 			progression_mode: "linear"
 			rewards: [{
-				count: 4
+				count: 2
 				id: "052E7DFC7E0B9EEF"
 				item: "gtceu:basic_electronic_circuit"
 				type: "item"
@@ -1903,7 +1865,7 @@
 			hide_dependent_lines: true
 			id: "45B71324028F6E68"
 			rewards: [{
-				count: 4
+				count: 2
 				id: "31AC09707A10129B"
 				item: "gtceu:aluminium_dust"
 				random_bonus: 4
@@ -2507,7 +2469,7 @@
 				"581CDF545E1EA1FD"
 			]
 			description: [
-				"&3Concrete&r and &3Studs&r are two decorative block families added that increse your speed when walking on them, with &3Concrete&r increasing your speed more."
+				"&3Concrete&r and &3Studs&r are two decorative block families added that increase your speed when walking on them, with &3Concrete&r increasing your speed more."
 				""
 				"Get &9either&r of them to complete this quest."
 			]

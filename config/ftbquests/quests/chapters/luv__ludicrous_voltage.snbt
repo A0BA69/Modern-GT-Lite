@@ -125,7 +125,7 @@
 				"5ED7707B0ECF2207"
 			]
 			description: [
-				"The &3Active Transformer&r is a multiblock used to transform energy on a much larger scale. For example, you can convert &6HV&r to &7LV&r power directly by using the apropriate energy hatches."
+				"The &3Active Transformer&r is a multiblock used to transform energy on a much larger scale. For example, you can convert &6HV&r to &7LV&r power directly by using the appropriate energy hatches."
 				""
 				"It also has a second function, detailed in the above quest."
 				"{@pagebreak}"
@@ -155,7 +155,7 @@
 				""
 				"After that, you'll need power, and then a way to connect it to your Assembly Line! This is done through &3Optical Fiber Cables&r, which can be used to link &3Optical Data Hatches together&r."
 				"{@pagebreak}"
-				"An &9Optical Transmission Hatch&r is used to send data (like an output), and an &9Optical Reception Hatch&r to recieve the data (like an input). "
+				"An &9Optical Transmission Hatch&r is used to send data (like an output), and an &9Optical Reception Hatch&r to receive the data (like an input). "
 				""
 				"Optical cables have some restrictions however. They can only connect &eone input to one output&r. The Data Bank is your answer to this, since you can place many hatches on them to route your data anywhere."
 				""
@@ -415,7 +415,7 @@
 				""
 				"It also requires an &dLuV&r EBF to smelt! Perhaps dedicate a setup solely for cooking this, unless you're confident that your infrastructure can deal with it."
 				"{@pagebreak}"
-				"&l&3Lore:&r&o In Stargate, Trinium was strong enough to block a point-blank C4 explosion. It's considered to be a hundred times stronger than steel, at only one-hundreth the weight."
+				"&l&3Lore:&r&o In Stargate, Trinium was strong enough to block a point-blank C4 explosion. It's considered to be a hundred times stronger than steel, at only one-hundredth the weight."
 			]
 			icon: "gtceu:trinium_ingot"
 			id: "0DC999F79A685194"
@@ -548,7 +548,7 @@
 				""
 				"Producing these is quite a bit different from the previous circuit components. Instead of standard silicon wafers, these rely on &9Emerald&r or &9Olivine&r."
 				""
-				"Getting your first Crystal Chips will be difficult, so you may wish to invest in a high-tier Autoclave. If you use a &6HV&r Autoclave... well, we didn't take you for the gambling sort."
+				"Getting your first Crystal Chips will be difficult, so you may wish to invest in a high-tier Autoclave. If you use an &6HV&r Autoclave... well, we didn't take you for the gambling sort."
 				""
 				"After you get your first Chip, you can duplicate them with &9Europium&r. Don't worry about those other recipes yet, they're for later on in &cZPM&r."
 				"{@pagebreak}"
@@ -1091,7 +1091,7 @@
 				"{@pagebreak}"
 				"&2Item Search and Replace:&r"
 				""
-				"Right-clicking the tool and clicking the &aChange Mode button&r will bring up a new GUI. This GUI will allow you to replace all occurances of one item with another for the &9Encoded Patterns&r stored within the tool."
+				"Right-clicking the tool and clicking the &aChange Mode button&r will bring up a new GUI. This GUI will allow you to replace all occurrences of one item with another for the &9Encoded Patterns&r stored within the tool."
 				""
 				"This is particularly useful for &eupgrading GT circuits&r, such as transitioning from Nano to Quantum &5EV&r circuits."
 				"{@pagebreak}"
@@ -1104,7 +1104,7 @@
 			icon: "expatternprovider:pattern_modifier"
 			id: "5CE0B928479D8535"
 			rewards: [{
-				count: 64
+				count: 16
 				id: "597FE2E43C76B1E0"
 				item: "ae2:blank_pattern"
 				type: "item"

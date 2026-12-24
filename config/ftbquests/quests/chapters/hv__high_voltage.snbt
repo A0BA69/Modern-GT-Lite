@@ -49,16 +49,11 @@
 			]
 			icon: "gtceu:hv_machine_casing"
 			id: "2D01E80DE837F6A6"
-			rewards: [{
-				count: 6
-				id: "4D352625AE6D5757"
-				item: "gtceu:advanced_integrated_circuit"
-				type: "item"
-			}]
+			rewards: []
 			shape: "square"
 			size: 0.75d
 			tasks: [{
-				count: 6L
+				count: 8L
 				id: "09C7FB07CF7A1B49"
 				item: "gtceu:hv_machine_hull"
 				type: "item"
@@ -392,7 +387,7 @@
 			description: [
 				"The &aLow Power Integrated Circuit&r requires an &3HV Cutting Machine&r inside your &3Cleanroom&r."
 				""
-				"&3HV Energy Hatches&r will be nice additions so you can run your Multiblocks (mainly your Electric Blast Furnace and Large Chemical Reactor) directly off a &6HV&r line."
+				"&3HV Energy Hatches&r will be nice additions so you can run your Multiblocks (mainly your Electric Blast Furnace and Large Chemical Reactor) directly off an &6HV&r line."
 				""
 				"You'll need to upgrade your EBF with &32 Energy Hatches&r to obtain &eNichrome coils&r - fun!"
 			]
@@ -462,12 +457,12 @@
 				""
 				"&9Tip:&r Ore processing for &aBauxite&r is ridiculously good! Including the &3Thermal Centrifuge&r step easily &6triples&r your &aRutile&r yield."
 				""
-				"&9Bonus Tip:&r There is also an alternate route you can process &aPurified Bauxite&r in a &3Mixer&r and process into a greater return of &aRutile&r, however this is much harder to initally batch so it is more ideal to use when you set up a dedicated Titanium processing line."
+				"&9Bonus Tip:&r There is also an alternate route you can process &aPurified Bauxite&r in a &3Mixer&r and process into a greater return of &aRutile&r, however this is much harder to initially batch so it is more ideal to use when you set up a dedicated Titanium processing line."
 			]
 			icon: "gtceu:rutile_dust"
 			id: "59DFC4DA7D29C315"
 			rewards: [{
-				count: 8
+				count: 2
 				id: "6752E5675B45883A"
 				item: "gtceu:bauxite_ore"
 				type: "item"
@@ -477,7 +472,7 @@
 			subtitle: "...means it WASN'T Titanium!"
 			tasks: [
 				{
-					count: 15L
+					count: 16L
 					id: "7046AD026C55153C"
 					item: "gtceu:bauxite_dust"
 					optional_task: true
@@ -706,7 +701,7 @@
 				"4024C831C77101CA"
 			]
 			description: [
-				"Regardless of whether you're playing on Peaceful or not, you will have to defeat the &4Ender Dragon&r to return to the Overworld safely."
+				"You will have to defeat the &4Ender Dragon&r to return to the Overworld safely."
 				""
 				"Prepare yourself with a bow, a few arrows, a blade, and some beds &7(speedrunner strats!)&r."
 				""
@@ -728,7 +723,7 @@
 			size: 0.75d
 			subtitle: "...but not the end of your playthrough"
 			tasks: [{
-				count: 12L
+				count: 14L
 				id: "30A89DD2A22EE314"
 				item: "minecraft:ender_eye"
 				type: "item"
@@ -891,7 +886,7 @@
 			icon: "gtceu:polytetrafluoroethylene_plate"
 			id: "7CC79617A4965F25"
 			rewards: [{
-				count: 24
+				count: 6
 				id: "314C46623E72CFA4"
 				item: "gtceu:netherrack_topaz_ore"
 				type: "item"
@@ -1087,14 +1082,14 @@
 			description: [
 				"If you've killed a Blaze before, you may have noticed it dropped &eSulfur Dust&r instead of a &cBlaze Rod&r."
 				""
-				"In order to get &6Blaze Powder&r, you must instead combine &7Carbon Dust&r and &eSulfur Dust&r in a &3HV Chemical Reactor&r."
+				"In order to get &6Blaze Powder&r, you must instead combine &7Carbon Dust&r and &eSulfur Dust&r in an &3HV Chemical Reactor&r."
 			]
 			icon: "minecraft:blaze_powder"
 			id: "16E3465CF94E2BDD"
 			size: 0.75d
 			subtitle: "Took a while to get some of this, right?"
 			tasks: [{
-				count: 12L
+				count: 14L
 				id: "00CC416ACB6CA99F"
 				item: "minecraft:blaze_powder"
 				type: "item"
@@ -1167,11 +1162,7 @@
 			]
 			icon: "gtceu:phosphorus_boule"
 			id: "017019EB38F7A18C"
-			rewards: [{
-				id: "69C519E1CE7B94F0"
-				item: "gtceu:hv_lithium_battery"
-				type: "item"
-			}]
+			rewards: []
 			size: 0.75d
 			subtitle: "That's dope, bro!"
 			tasks: [
@@ -1350,7 +1341,7 @@
 				""
 				"Macerating Ores costs &a32 EU/t&r with &5two overclocks&r, which makes this machine able to fit in &7LV&r lines - very, very convenient."
 				""
-				"Despite the signicant improvements this machine provides, it still isn't completely worth it to set up advanced processing for every single ore. Energy and time are still things to consider, so only process the ores that produce &6Byproducts&r you care for."
+				"Despite the significant improvements this machine provides, it still isn't completely worth it to set up advanced processing for every single ore. Energy and time are still things to consider, so only process the ores that produce &6Byproducts&r you care for."
 				"{@pagebreak}"
 				"&l&3Lore:&r&o In GregTech 5u, the &6HV&r&o Macerator only gave two slots. Urgh... we weren't planning on using that Stone Dust, anyway..."
 			]

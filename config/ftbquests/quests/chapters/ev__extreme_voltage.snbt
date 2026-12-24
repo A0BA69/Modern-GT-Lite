@@ -278,7 +278,7 @@
 			description: [
 				"How do you get Platinum?"
 				""
-				"&9-&r As a byproduct of &aNickel Ore&r processing, either with a &3Chemical Bath&r, or a &3HV Macerator&r"
+				"&9-&r As a byproduct of &aNickel Ore&r processing, either with a &3Chemical Bath&r, or an &3HV Macerator&r"
 				"&9-&r From &aSheldonite veins&r in the End"
 				"&9-&r From &aPlatinum Group Sludge&r, a complicated chain granting all Platinum Group metals. Highly &cunrecommended until IV&r, but eventually required."
 				""
@@ -413,13 +413,13 @@
 			id: "271CE5C2B78A1EDC"
 			rewards: [
 				{
-					count: 6
+					count: 2
 					id: "7987EDE1771A5BEE"
 					item: "gtceu:endstone_scheelite_ore"
 					type: "item"
 				}
 				{
-					count: 6
+					count: 2
 					id: "45F295D16818D055"
 					item: "gtceu:endstone_tungstate_ore"
 					type: "item"
@@ -825,7 +825,7 @@
 			subtitle: "Nanomachines, son!"
 			tasks: [
 				{
-					count: 16L
+					count: 20L
 					id: "1276318CB2F198F7"
 					item: "gtceu:carbon_fibers"
 					optional_task: true
@@ -1130,7 +1130,7 @@
 			description: [
 				"&aUranium&r has very few uses in &2GTCEu&r right now, as we're &4yet to&r implement our &3Nuclear Reactor&r (it's planned!)."
 				""
-				"Make &dUranium Hexafluoride&r from &aUraninite&r. This will allow you to seperate the isotopes between U-238 and U-235."
+				"Make &dUranium Hexafluoride&r from &aUraninite&r. This will allow you to separate the isotopes between U-238 and U-235."
 				"{@pagebreak}"
 				"&9Fluorine&r is fully recycled in the reaction, but you will need around maybe 40 buckets to bootstrap."
 				""
@@ -1144,7 +1144,7 @@
 			subtitle: "Let's hope this quest doesn't put you on a list"
 			tasks: [
 				{
-					count: 3L
+					count: 4L
 					id: "1BE01DA0E8A143FB"
 					item: {
 						Count: 1
@@ -1194,7 +1194,7 @@
 			subtitle: "200 seconds?! WHAT?!"
 			tasks: [
 				{
-					count: 8L
+					count: 10L
 					id: "767C47FF351DAE3B"
 					item: {
 						Count: 1
@@ -1926,7 +1926,7 @@
 				""
 				"To &denable charging&r, sneak right-click with it in your hand, then equip it (There may be an occasional bug where it refuses to charge, but you'll forgive us, right?)."
 				""
-				"Note that this stores &oa lot&r of energy, and uses it fairly fast. You may want to invest in a &3HV Turbo Charger&r."
+				"Note that this stores &oa lot&r of energy, and uses it fairly fast. You may want to invest in an &3HV Turbo Charger&r."
 			]
 			icon: {
 				Count: 1

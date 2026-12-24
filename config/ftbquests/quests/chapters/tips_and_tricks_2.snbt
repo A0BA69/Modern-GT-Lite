@@ -78,9 +78,9 @@
 				"{@pagebreak}"
 				"In summary, Energy is transported in &apackets&r of &132EU&r for &7LV&r, &1128EU&r for &bMV&r... so on and so forth. The amount of energy that is actually received by a machine can end up being lower than energy sent, due to cable loss."
 				""
-				"Machine Energy Input is limited by &2Voltage&r (too high and, well, &6boom&r!), and by &dAmperage&r. Thus, a &bMV&r Machine with &d2A&r Input connected to a &7LV&r line will never accept more than &964EU/t&r."
+				"Machine Energy Input is limited by &2Voltage&r (too high and, well, &6boom&r!), and by &dAmperage&r. Thus, an &bMV&r Machine with &d2A&r Input connected to an &7LV&r line will never accept more than &964EU/t&r."
 				""
-				"It is still possible to run &bMV&r Machines on &7LV&r lines, but only if the recipes are low enough &9Power&r, or if you have a &3MV Battery&r in the charging slot. The machine will only accept &d1A&r when idle, and so the &3Battery&r will recharge at a maximum rate of &932EU/t&r."
+				"It is still possible to run &bMV&r Machines on &7LV&r lines, but only if the recipes are low enough &9Power&r, or if you have an &3MV Battery&r in the charging slot. The machine will only accept &d1A&r when idle, and so the &3Battery&r will recharge at a maximum rate of &932EU/t&r."
 			]
 			icon: "gtceu:lv_battery_hull"
 			id: "61FED75EFA6555EC"
@@ -257,7 +257,7 @@
 				"{@pagebreak}"
 				"Alternatively, you can circumvent these problems by placing a &9Tape&r in the Maintenance Hatch, but a lot of people would jump at the chance to tell you that Tape is &o\"unethical\"&r - plus, tape is gated behind some polymers starting from &bMV&r."
 				"{@pagebreak}"
-				"Maintenance problems have a &d5%&r chance of occuring every &dhour of multiblock activity&r. Needless to say, they are &6very&r rare. Each maintenance problem increases the recipe duration by &c10%&r. Fixing these problems is done the same way as above."
+				"Maintenance problems have a &d5%&r chance of occurring every &dhour of multiblock activity&r. Needless to say, they are &6very&r rare. Each maintenance problem increases the recipe duration by &c10%&r. Fixing these problems is done the same way as above."
 				""
 				"At &6HV&r, you'll unlock other Maintenance Hatches that do not require manual repairs."
 			]
@@ -399,7 +399,7 @@
 				""
 				"Placing &3Generators&r or &3Mufflers&r inside is &cnot allowed&r. They're too dirty, so the Cleanroom will unform."
 				"{@pagebreak}"
-				"Upon assembly, the Cleanroom starts &4contaminated&r. While contamined, contained machines will not be able to operate."
+				"Upon assembly, the Cleanroom starts &4contaminated&r. While contaminated, contained machines will not be able to operate."
 				""
 				"The Cleanroom will drain 30 EU/t and slowly increase the cleanliness until its cleanliness is at 100%."
 				""
@@ -648,13 +648,13 @@
 			id: "189612F2C7C60E81"
 			rewards: [
 				{
-					count: 16
+					count: 4
 					id: "6B12F2544F281A32"
 					item: "gtceu:iron_ore"
 					type: "item"
 				}
 				{
-					count: 32
+					count: 8
 					id: "00CB754FC48F6203"
 					item: "gtceu:chalcopyrite_ore"
 					type: "item"

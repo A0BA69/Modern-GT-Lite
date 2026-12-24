@@ -55,7 +55,7 @@
 			size: 0.75d
 			subtitle: "It's got \"rare\" in the name... oh no."
 			tasks: [{
-				count: 64L
+				count: 72L
 				id: "0BC7D23CA52A619D"
 				item: "gtceu:rare_earth_dust"
 				type: "item"

@@ -46,13 +46,13 @@
 			optional: true
 			rewards: [
 				{
-					count: 64
+					count: 16
 					id: "01DA9E28ADAD19B3"
 					item: "minecraft:coal"
 					type: "item"
 				}
 				{
-					count: 64
+					count: 16
 					id: "3F4EFE922903E799"
 					item: "minecraft:oak_log"
 					type: "item"
@@ -194,9 +194,9 @@
 				"6A304E453D74C57C"
 			]
 			description: [
-				"Put your previously made &aBiomass&r into a &3MV Distillery&r to make &aEthanol&r."
+				"Put your previously made &aBiomass&r into an &3MV Distillery&r to make &aEthanol&r."
 				""
-				"You will need this for &dEthylene&r by reacting it with &aSulfuric Acid&r in a &3MV Chemical Reactor&r... unless you chose to go down the Oil path."
+				"You will need this for &dEthylene&r by reacting it with &aSulfuric Acid&r in an &3MV Chemical Reactor&r... unless you chose to go down the Oil path."
 				""
 				"Once you have a hefty starting stock of Ethanol, consider making and distilling &9Fermented Biomass&r in a &3Distillation Tower&r (when you get there!) for extra chemicals."
 				""
@@ -494,7 +494,7 @@
 			description: [
 				"All four output Dusts obtained from Clay electrolysis are immensely useful."
 				""
-				"We'll ask you to give us a total of &a416 Clay Dust&r for this quest. You may also want to look into other sources of similar materials, such as &aSodalite&r. Check EMI for some ideas."
+				"We'll ask you to give us a total of &a468 Clay Dust&r for this quest. You may also want to look into other sources of similar materials, such as &aSodalite&r. Check EMI for some ideas."
 				""
 				"You should use the Sodium and/or Lithium to make some &6MV Batteries&r."
 				""
@@ -503,7 +503,7 @@
 			icon: "minecraft:clay_ball"
 			id: "2273DD7E5CD49017"
 			rewards: [{
-				count: 4
+				count: 2
 				id: "52A043C0F3795CC8"
 				item: "gtceu:mv_battery_hull"
 				type: "item"
@@ -512,25 +512,25 @@
 			subtitle: "Clay is an extremely &mbalanced&r useful material for electrolysis"
 			tasks: [
 				{
-					count: 64L
+					count: 72L
 					id: "0BE33D992F7761EA"
 					item: "gtceu:sodium_dust"
 					type: "item"
 				}
 				{
-					count: 32L
+					count: 36L
 					id: "3C7B4B2F850620FB"
 					item: "gtceu:lithium_dust"
 					type: "item"
 				}
 				{
-					count: 64L
+					count: 72L
 					id: "531FE43ADBEE689B"
 					item: "gtceu:aluminium_dust"
 					type: "item"
 				}
 				{
-					count: 64L
+					count: 72L
 					id: "0048C85BB03C4811"
 					item: "gtceu:silicon_dust"
 					type: "item"
@@ -606,16 +606,16 @@
 		{
 			dependencies: ["4A92AFD2532EED26"]
 			description: [
-				"Vanadiumsteel is required in small quantities in progression. It's &6nearly four times as durable&r as Steel if used in GregTech tools. The Vanadium comes from &aVanadium Magnetite&r, which you may have encountered in Magnetite veins."
+				"Vanadium Steel is required in small quantities in progression. It's &6nearly four times as durable&r as Steel if used in GregTech tools. The Vanadium comes from &aVanadium Magnetite&r, which you may have encountered in Magnetite veins."
 				""
 				"Other Steel alloys include Blue Steel, Red Steel, and Black Steel!"
 				""
-				"Take some Blue Steel free of charge - it's twice as durable as Steel."
+				"Take a few Blue Steel Ingots to try out - it's twice as durable as Steel."
 			]
 			icon: "gtceu:vanadium_steel_ingot"
 			id: "682C26579EDDCA76"
 			rewards: [{
-				count: 16
+				count: 4
 				id: "2000E0E550142D12"
 				item: "gtceu:blue_steel_ingot"
 				type: "item"
@@ -624,7 +624,7 @@
 			size: 0.75d
 			subtitle: "Steel Your Heart"
 			tasks: [{
-				count: 4L
+				count: 6L
 				id: "2E6C71CB2E5EEAC7"
 				item: "gtceu:vanadium_steel_ingot"
 				type: "item"
@@ -767,12 +767,12 @@
 			description: [
 				"A &7LV&r Battery Buffer and two &7LV&r Energy Hatches likely won't cut it anymore. Let's remedy that!"
 				""
-				"Upgrade your Electric Blast Furnace with a &3MV Energy Hatch&r. Now, you can run it with &bMV&r Generators without having to mess around with &3Transformers&r."
+				"Upgrade your Electric Blast Furnace with an &3MV Energy Hatch&r. Now, you can run it with &bMV&r Generators without having to mess around with &3Transformers&r."
 			]
 			icon: "gtceu:mv_energy_input_hatch"
 			id: "2AD44111B9B39C90"
 			rewards: [{
-				count: 24
+				count: 8
 				id: "42B5E0E29F987E16"
 				item: "gtceu:annealed_copper_single_wire"
 				type: "item"
@@ -840,7 +840,7 @@
 			icon: "minecraft:oak_sapling"
 			id: "2655B72C9FF3B372"
 			rewards: [{
-				count: 10
+				count: 4
 				id: "7DCCFC3ADD071D57"
 				item: "gtceu:ulv_machine_casing"
 				type: "item"
@@ -952,7 +952,7 @@
 			description: [
 				"Alright... technically, obtaining &6HV&r Circuits and Stainless Steel lets you progress to &6HV&r - but let's not rush things."
 				""
-				"The first thing you should make with these is a &3MV Circuit Assembler&r to unlock the new tier of Circuits right away; cheaper recipes is the &dreal payoff&r here."
+				"The first thing you should make with these is an &3MV Circuit Assembler&r to unlock the new tier of Circuits right away; cheaper recipes is the &dreal payoff&r here."
 			]
 			icon: "gtceu:advanced_integrated_circuit"
 			id: "26394C1290D70AB6"
@@ -989,7 +989,7 @@
 					type: "item"
 				}
 				{
-					count: 32L
+					count: 36L
 					id: "28AC6209CFD8345C"
 					item: "gtceu:ram_chip"
 					type: "item"
@@ -1087,7 +1087,7 @@
 			icon: "gtceu:mv_circuit_assembler"
 			id: "0DE5C3FBC9A6A690"
 			rewards: [{
-				count: 40
+				count: 8
 				id: "484745BF48673036"
 				item: "gtceu:soldering_alloy_dust"
 				type: "item"
@@ -1115,11 +1115,7 @@
 			]
 			icon: "gtceu:multi_smelter"
 			id: "6DDDE2268B691F74"
-			rewards: [{
-				id: "006F83AC08E87057"
-				item: "gtceu:advanced_integrated_circuit"
-				type: "item"
-			}]
+			rewards: []
 			shape: "square"
 			size: 0.75d
 			subtitle: "Possibly the most powerful furnace you've seen"
@@ -1470,7 +1466,7 @@
 			icon: "gtceu:iron_iii_chloride_bucket"
 			id: "4353AB0E20601AEC"
 			rewards: [{
-				count: 20
+				count: 4
 				id: "5A23AC1DA33FDC71"
 				item: "gtceu:salt_ore"
 				type: "item"
@@ -1580,7 +1576,7 @@
 			icon: "gtceu:acid_hazard_sign_block"
 			id: "079442C113D54856"
 			rewards: [{
-				count: 8
+				count: 4
 				id: "5CF50AE30DCD7E68"
 				item: "gtceu:glass_vial"
 				type: "item"
@@ -1647,11 +1643,6 @@
 			icon: "gtceu:mv_extruder"
 			id: "22B5AD670496C02D"
 			rewards: [
-				{
-					id: "0E6CAED1ED976D9E"
-					item: "gtceu:small_gear_extruder_mold"
-					type: "item"
-				}
 				{
 					id: "0A0BD551FFBC2E1C"
 					item: "gtceu:gear_extruder_mold"
@@ -1895,9 +1886,9 @@
 			description: [
 				"Before we start, here's some important information if you're aiming to make Ethylene:"
 				""
-				"Taking the &aOil&r route will require &oat least&r a &3LV Distillery&r."
+				"Taking the &aOil&r route will require &oat least&r an &3LV Distillery&r."
 				""
-				"With the &aBiomass&r route, you will &lneed&r a &3MV Distillery&r."
+				"With the &aBiomass&r route, you will &lneed&r an &3MV Distillery&r."
 				""
 				"Get &eeither&r to complete this quest."
 				"{@pagebreak}"
@@ -1918,11 +1909,7 @@
 			icon: "gtceu:mv_distillery"
 			id: "6A304E453D74C57C"
 			min_required_dependencies: 2
-			rewards: [{
-				id: "3F6532E5CE210907"
-				item: "gtceu:basic_electronic_circuit"
-				type: "item"
-			}]
+			rewards: []
 			shape: "gear"
 			size: 1.1d
 			subtitle: "The Illusion of Free Choice"
@@ -2282,7 +2269,7 @@
 			icon: "travelanchors:travel_anchor"
 			id: "350E8A014DD8C838"
 			rewards: [{
-				count: 3
+				count: 2
 				id: "45B4F45CE10CD806"
 				item: "travelanchors:travel_anchor"
 				type: "item"

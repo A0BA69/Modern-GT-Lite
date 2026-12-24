@@ -61,7 +61,7 @@
 			subtitle: "Oh, we're only just getting started."
 			tasks: [{
 				consume_items: false
-				count: 64L
+				count: 72L
 				id: "72A52930F1754ABF"
 				item: "minecraft:cobblestone"
 				title: "Cobblestone"
@@ -101,7 +101,7 @@
 			description: [
 				"Just Forge Hammer that Cobblestone and you'll get some &dGravel&r."
 				""
-				"Gravel macerates into &6Stone Dust&r, but with a low chance of Flint when the recipe is performed in a &6HV Macerator&r or above. You probably want to sift for Flint, anyway!"
+				"Gravel macerates into &6Stone Dust&r, but with a low chance of Flint when the recipe is performed in an &6HV Macerator&r or above. You probably want to sift for Flint, anyway!"
 				""
 				"Flint Dust centrifuges into &aSilicon Dioxide&r, which is then electrolysed for Silicon and Oxygen."
 			]
