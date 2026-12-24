@@ -2,10 +2,29 @@
   "configVersion": 1,
   "overrides": [
     {
-      "target": "gtceu:(.+_)?(magnetite|vanadium_magnetite|pyrite|hematite|goethite|limonite|basaltic_mineral_sand|granitic_mineral_sand)_ore",
+      "target": "gtceu:(.+_)?(pyrochlore)_ore",
+      "type": "regex",
+      "requiredTier": "wood"
+    },
+    {
+      "target": "gtceu:(.+_)?(almandine|apatite|asbestos|basaltic_mineral_sand|bauxite|bornite|calcite|cassiterite_sand|certus_quartz|chalcocite|chalcopyrite|chromite|cinnabar|coal|cobaltite|cooperite|copper|diatomite|electrotine|garnet_sand|goethite|granitic_mineral_sand|grossular|gypsum|lapis|lazurite|lead|malachite|mica|monazite|nether_quartz|oilsands|pyrite|quartzite|realgar|rock_salt|salt|saltpeter|soapstone|sodalite|sphalerite|trona)_ore",
       "type": "regex",
       "requiredTier": "stone"
+    },
+    {
+      "target": "gtceu:(.+_)?(aluminium|alunite|barite|bastnasite|bentonite|beryllium|fullers_earth|glauconite_sand|gold|graphite|green_sapphire|hematite|iron|kyanite|lepidolite|lithium|magnesite|magnetite|molybdenite|molybdenum|neodymium|nickel|olivine|opal|pentlandite|pollucite|powellite|pyrolusite|pyrope|red_garnet|ruby|sapphire|silver|spessartine|spodumene|stibnite|sulfur|talc|tetrahedrite|thorium|tricalcium_phosphate|vanadium_magnetite|yellow_garnet|yellow_limonite|zeolite)_ore",
+      "type": "regex",
+      "requiredTier": "iron"
+    },
+    {
+      "target": "gtceu:(.+_)?(amethyst|blue_topaz|cassiterite|cobalt|galena|garnierite|ilmenite|pitchblende|plutonium|scheelite|tantalite|tin|topaz|tungstate|uraninite|wulfenite)_ore",
+      "type": "regex",
+      "requiredTier": "diamond"
+    },
+    {
+      "target": "gtceu:(.+_)?(diamond|emerald|naquadah|palladium|platinum|redstone)_ore",
+      "type": "regex",
+      "requiredTier": "diamond"
     }
   ]
 }
- 
