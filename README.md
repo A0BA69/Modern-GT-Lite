@@ -9,7 +9,7 @@ Pam's HarvestCraft 2, Apotheosis) woven into GregTech's voltage tiers instead of
 
 > **Status:** in active development. A new major version (2.0, 3.0, ...) means start a new world.
 
-**[Download](../../releases/latest)** · **[Changelog](../../releases)** · **[Report a bug](../../issues/new)** · **[Known issues](../../issues)** · **[GregTech wiki](https://gregtechceu.github.io/gregtech-modern/)**
+**[Download](../../releases/latest)** · **[Changelog](../../releases)** · **[Report a bug](../../issues/new/choose)** · **[Known issues](../../issues)** · **[GregTech wiki](https://gregtechceu.github.io/gregtech-modern/)**
 
 ## Playing
 
@@ -34,7 +34,7 @@ folder and set the pre-launch command to:
 
 ## Bugs and feedback
 
-Found a bug, a soft lock or a broken recipe? [Open an issue](../../issues/new) with your pack version,
+Found a bug, a soft lock or a broken recipe? [Open an issue](../../issues/new/choose) with your pack version,
 what you were doing, and a screenshot or `latest.log` if the game crashed. Check the
 [open issues](../../issues) first in case it's already reported.
 
