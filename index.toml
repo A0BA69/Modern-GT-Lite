@@ -70,7 +70,7 @@ hash = "a474ea7af5a5f1e5b18ebf6838cf75db9fbad4227460e4572f2bfd9838d276d9"
 
 [[files]]
 file = "config/fancymenu/customization/title_screen_layout.txt"
-hash = "3eb2de32fc785e136d89339dd6439eb2bbf0caf9ee08d4dbf3dc2dbbf8953082"
+hash = "bc742b28a84dce428014ebb8a5ab854f393c8843c1e214d6ba5a20a3440945b5"
 
 [[files]]
 file = "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget"
