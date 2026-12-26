@@ -1,10 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "AI_POLICY.md"
-hash = "e0505b0c2cc7d43233438878113cc6d8aec199306fed03ce8e92c69b1eb1c3b0"
-
-[[files]]
 file = "LICENSE"
 hash = "7ffe1954587c77dfba1cf8eb9b2ea743671fa6e63f9e7a2f258119d42e14eefe"
 
@@ -563,18 +559,6 @@ hash = "9e5046ac0b9f6d27945b689657835bff24310aec7b11f7461c972b514d0e0658"
 [[files]]
 file = "defaultconfigs/sophisticatedbackpacks-server.toml"
 hash = "16064257078b72734d0d52c8c85333f06d9f017bbaf6646c366f3803a510962d"
-
-[[files]]
-file = "docs/CHANGES.md"
-hash = "5374e5cd9953dbcc2e09a282d0ae79c2c062ae16d8662e75f56e701a943bc7d4"
-
-[[files]]
-file = "docs/GTNH_VANILLA.md"
-hash = "e06ad592923086b829a9e3e6a462c8c01998f568de48d831e2663d16ea384dc8"
-
-[[files]]
-file = "docs/QUEST_CHANGES.md"
-hash = "cf800ebac729bb33afd6fc512608cfb4da1311883a8dd0306eacab748d437207"
 
 [[files]]
 file = "kubejs/assets/emi/category/properties/categories.json"
