@@ -9,12 +9,19 @@ Pam's HarvestCraft 2, Apotheosis) woven into GregTech's voltage tiers instead of
 
 > **Status:** in active development. A new major version (2.0, 3.0, ...) means start a new world.
 
-**[Download](../../releases/latest)** · **[Changelog](../../releases)** · **[Report a bug](../../issues/new)** · **[Known issues](../../issues)** · **[GregTech wiki](https://gregtechceu.github.io/GregTech-Modern/1.20.1/)**
+**[Download](../../releases)** · **[Changelog](../../releases)** · **[Report a bug](../../issues/new)** · **[Known issues](../../issues)** · **[GregTech wiki](https://gregtechceu.github.io/GregTech-Modern/1.20.1/)**
 
 ## Playing
 
-Releases are published on the [Releases page](../../releases). Each release's notes are the changelog for that version.
-Download the CurseForge zip and import it into Prism Launcher or the CurseForge app.
+> **Early access:** 1.3.0 is the first public version. Back up your world, and expect rough edges past the Steam Age.
+
+1. Download the newest `Modern-GT-Lite-1.3.0.zip` from the [Releases page](../../releases). Don't unzip it.
+2. In [Prism Launcher](https://prismlauncher.org/), choose **Add Instance**, then **Import**, and pick the zip.
+3. If Prism lists mods it isn't allowed to download for you, open each link, download the file, and let Prism pick it up from your Downloads folder.
+4. Right-click the instance and choose **Edit**, then **Settings**. Set the maximum memory to **8192 MB** and use **Java 17**.
+5. Launch and start a new world.
+
+Each release's notes are the changelog for that version. **To update,** back up your world first, then read the notes. A new major version (2.0, 3.0, ...) needs a new world.
 
 ## Building and testing
 
