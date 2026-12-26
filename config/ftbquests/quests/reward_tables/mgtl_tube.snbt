@@ -1,0 +1,16 @@
+{
+	id: "62314FBB3D0ECAEF"
+	loot_size: 1
+	order_index: 21
+	rewards: [
+		{
+			count: 4
+			item: "gtceu:vacuum_tube"
+		}
+		{
+			item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_steam" } }
+		}
+	]
+	title: "Tubes or a Crate"
+	use_title: true
+}

@@ -1,0 +1,34 @@
+name: Suggestion or balance feedback
+description: Something feels too easy, too grindy or missing.
+labels: [enhancement]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Pack version
+      description: Shown on the title screen, bottom left.
+      placeholder: 1.2.0
+    validations:
+      required: true
+
+  - type: dropdown
+    id: stage
+    attributes:
+      label: How far into the pack are you?
+      options:
+        - Stone age
+        - Steam age
+        - LV
+        - MV
+        - HV
+        - EV or later
+    validations:
+      required: true
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you change, and why?
+      description: For a recipe, say what it costs now and what you think it should cost.
+    validations:
+      required: true

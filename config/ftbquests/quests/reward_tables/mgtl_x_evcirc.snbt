@@ -1,0 +1,15 @@
+{
+	id: "5BAAE14CAFBF78B3"
+	loot_size: 1
+	order_index: 62
+	rewards: [
+		{
+			item: "gtceu:micro_processor_computer"
+		}
+		{
+			item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_hv" } }
+		}
+	]
+	title: "EV Circuit or a Crate"
+	use_title: true
+}

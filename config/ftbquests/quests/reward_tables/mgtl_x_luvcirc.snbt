@@ -1,0 +1,15 @@
+{
+	id: "6DF6AB0E017B38A4"
+	loot_size: 1
+	order_index: 64
+	rewards: [
+		{
+			item: "gtceu:nano_processor_mainframe"
+		}
+		{
+			item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_ev" } }
+		}
+	]
+	title: "LuV Circuit or a Crate"
+	use_title: true
+}

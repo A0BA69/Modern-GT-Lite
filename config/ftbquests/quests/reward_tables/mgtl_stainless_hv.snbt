@@ -1,0 +1,16 @@
+{
+	id: "709FA6923A56E29A"
+	loot_size: 1
+	order_index: 34
+	rewards: [
+		{
+			count: 8
+			item: "gtceu:stainless_steel_ingot"
+		}
+		{
+			item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_hv" } }
+		}
+	]
+	title: "Stainless or a Crate"
+	use_title: true
+}

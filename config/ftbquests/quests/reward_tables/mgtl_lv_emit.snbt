@@ -1,0 +1,18 @@
+{
+	id: "353CDB63FD1B1177"
+	loot_size: 1
+	order_index: 23
+	rewards: [
+		{
+			item: "gtceu:lv_emitter"
+		}
+		{
+			item: "gtceu:lv_sensor"
+		}
+		{
+			item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_lv" } }
+		}
+	]
+	title: "Eyes, Ears or a Crate"
+	use_title: true
+}

@@ -128,20 +128,20 @@ worldgen:
   # WARNING: Currently unimplemented.
   increaseDungeonLoot: true
 
-  # Allow GregTech to add additional GregTech Items as loot in various structures.
+  # Allow GregTech to add additional GregTech Items as loot in various structures. 
   # Default: true
   addLoot: true
 
   oreVeins:
     # The grid size (in chunks) for ore vein generation
     # Default: 3
-    oreVeinGridSize: 5
+    oreVeinGridSize: 3
 
     # The maximum random offset (in blocks) from the grid for generating an ore vein.
     # Default: 12
     oreVeinRandomOffset: 0
 
-    # Prevents regular vanilla ores from being generated outside GregTech ore veins
+    # Prevents regular vanilla ores from being generated outside GregTech ore veins 
     # Default: true
     removeVanillaOreGen: true
 

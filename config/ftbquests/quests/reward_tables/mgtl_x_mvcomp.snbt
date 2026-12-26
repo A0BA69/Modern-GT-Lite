@@ -1,0 +1,31 @@
+{
+	id: "0357705D3B57EB24"
+	loot_size: 1
+	order_index: 56
+	rewards: [
+		{
+			count: 2
+			item: "gtceu:mv_electric_motor"
+		}
+		{
+			item: "gtceu:mv_electric_piston"
+		}
+		{
+			item: "gtceu:mv_electric_pump"
+		}
+		{
+			item: "gtceu:mv_conveyor_module"
+		}
+		{
+			item: "gtceu:mv_robot_arm"
+		}
+		{
+			item: "gtceu:mv_emitter"
+		}
+		{
+			item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_mv" } }
+		}
+	]
+	title: "First MV Parts"
+	use_title: true
+}

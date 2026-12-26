@@ -6,7 +6,7 @@
 	group: "693226878D58638A"
 	icon: "gtceu:ev_electric_motor"
 	id: "7FB9F636D95820A3"
-	order_index: 4
+	order_index: 5
 	quest_links: [
 		{
 			id: "2E99A771FCA40E15"
@@ -65,6 +65,12 @@
 			]
 			icon: "gtceu:steam_large_turbine"
 			id: "189F84D6C76CDC8B"
+			rewards: [{
+				count: 12
+				id: "237C9D50D9D3E45D"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "If you're still running off Steam... boy, do we have a solution for you!"
@@ -121,6 +127,12 @@
 			]
 			icon: "gtceu:ev_energy_input_hatch"
 			id: "7820DF52516344F4"
+			rewards: [{
+				count: 12
+				id: "42B21B55A96F4A4A"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "Perfectly regular progression"
@@ -146,6 +158,12 @@
 			]
 			icon: "gtceu:gas_large_turbine"
 			id: "0F539EC8D2361791"
+			rewards: [{
+				count: 12
+				id: "318D1A32A803399C"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "Gassed Up"
@@ -177,6 +195,12 @@
 			]
 			icon: "gtceu:mpic_chip"
 			id: "35E7E45987D9B1F6"
+			rewards: [{
+				count: 12
+				id: "090A7D591EE74C4F"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "No one machine should have all this power!"
 			tasks: [
@@ -216,6 +240,12 @@
 			]
 			icon: "gtceu:large_combustion_engine"
 			id: "1AD309112ADD8D8D"
+			rewards: [{
+				count: 12
+				id: "30BF73A3AB4213DC"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			tasks: [
 				{
@@ -256,6 +286,12 @@
 			]
 			icon: "gtceu:hv_fluid_drilling_rig"
 			id: "10987A49F647279E"
+			rewards: [{
+				count: 12
+				id: "269ADF4BE0B0F499"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "\"Extreme\" is an apt descriptor"
@@ -278,7 +314,7 @@
 			description: [
 				"How do you get Platinum?"
 				""
-				"&9-&r As a byproduct of &aNickel Ore&r processing, either with a &3Chemical Bath&r, or a &3HV Macerator&r"
+				"&9-&r As a byproduct of &aNickel Ore&r processing, either with a &3Chemical Bath&r, or an &3HV Macerator&r"
 				"&9-&r From &aSheldonite veins&r in the End"
 				"&9-&r From &aPlatinum Group Sludge&r, a complicated chain granting all Platinum Group metals. Highly &cunrecommended until IV&r, but eventually required."
 				""
@@ -288,6 +324,12 @@
 			]
 			icon: "gtceu:platinum_ingot"
 			id: "3398FC108D9DCB46"
+			rewards: [{
+				count: 12
+				id: "61A1F11B55A0BEB7"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "Diamond and Pearl"
 			tasks: [
@@ -325,6 +367,12 @@
 			]
 			icon: "gtceu:ev_large_miner"
 			id: "16E7CAC7BC8BFD8E"
+			rewards: [{
+				count: 12
+				id: "705E79232E5C4F07"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			tasks: [{
@@ -345,6 +393,12 @@
 			description: ["You know the drill by now. It's an Assembler - what else do you need to know?"]
 			icon: "gtceu:ev_assembler"
 			id: "7A55CC71442CC854"
+			rewards: [{
+				count: 12
+				id: "1BA30F20019A815D"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "Pushing into EV"
 			tasks: [{
@@ -365,6 +419,12 @@
 			]
 			icon: "gtceu:lapotron_crystal"
 			id: "69E384F389B0D07B"
+			rewards: [{
+				count: 12
+				id: "046B935E824DAECB"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			tasks: [
@@ -413,15 +473,21 @@
 			id: "271CE5C2B78A1EDC"
 			rewards: [
 				{
-					count: 6
+					count: 2
 					id: "7987EDE1771A5BEE"
 					item: "gtceu:endstone_scheelite_ore"
 					type: "item"
 				}
 				{
-					count: 6
+					count: 2
 					id: "45F295D16818D055"
 					item: "gtceu:endstone_tungstate_ore"
+					type: "item"
+				}
+				{
+					count: 12
+					id: "6BFC82DCB2816FDD"
+					item: "kubejs:mgt_coin"
 					type: "item"
 				}
 			]
@@ -447,6 +513,12 @@
 			hide_dependent_lines: true
 			icon: "gtceu:ev_mixer"
 			id: "478B0D55369C0F7F"
+			rewards: [{
+				count: 12
+				id: "3E5B2DA9844940DD"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "Beginning to notice a pattern?"
 			tasks: [{
@@ -471,6 +543,20 @@
 			]
 			icon: "gtceu:tungsten_steel_ingot"
 			id: "30A6EDDF25A5E5F8"
+			rewards: [
+				{
+					count: 2
+					id: "2D9F6B4E0619D530"
+					item: "gtceu:tungsten_steel_ingot"
+					type: "item"
+				}
+				{
+					count: 28
+					id: "38F7830DB025116E"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "gear"
 			size: 1.3d
 			subtitle: "The main &9IV&r Material!"
@@ -500,6 +586,12 @@
 			]
 			icon: "gtceu:tungsten_ingot"
 			id: "0B25A282F677744B"
+			rewards: [{
+				count: 12
+				id: "3D6276467565779B"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "Wolfram Alpha"
 			tasks: [{
@@ -522,6 +614,12 @@
 			]
 			icon: "ae2:me_p2p_tunnel"
 			id: "39E7997F3080250A"
+			rewards: [{
+				count: 12
+				id: "6A1B774CD6513346"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "square"
 			size: 0.75d
 			subtitle: "Fear not, channels are gone"
@@ -577,6 +675,12 @@
 			]
 			icon: "gtceu:rtm_alloy_coil_block"
 			id: "069FD86133D7D582"
+			rewards: [{
+				count: 12
+				id: "0BA5A1B29FBE0B35"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "What happened to my Tungstensteel!?"
 			tasks: [{
@@ -607,6 +711,12 @@
 			]
 			icon: "gtceu:ev_diode"
 			id: "4B8D66A65F102D7E"
+			rewards: [{
+				count: 12
+				id: "58C180721959F089"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			tasks: [{
@@ -690,6 +800,20 @@
 			]
 			icon: "gtceu:ev_electric_motor"
 			id: "26575D4FEB3D3F62"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "754EE68B8580B03D"
+					table_id: 3714947058825130117L
+					type: "choice"
+				}
+				{
+					count: 12
+					id: "11E598B2F8C2A217"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "Wait, no, don't leave!"
@@ -742,6 +866,12 @@
 				"&l&3Lore:&r&o This feature originally comes from GTNH!"
 			]
 			id: "681F1423A36FD4FF"
+			rewards: [{
+				count: 12
+				id: "4C21CFB5CF42295A"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "No more interfaces on buses"
@@ -768,6 +898,12 @@
 				"The &3EV Circuit Assembling&r \"unlocks\" the next tier of Circuits, &5Nano&r."
 			]
 			id: "383B789B654C4094"
+			rewards: [{
+				count: 12
+				id: "7C1EA3C9A63C0D82"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "Consider yourself firmly in EV!"
 			tasks: [{
@@ -792,6 +928,12 @@
 				"&8Honestly, if making one of these is a huge problem material-wise, take a look at your infrastructure."
 			]
 			id: "7D15EEE81B1A3100"
+			rewards: [{
+				count: 12
+				id: "68889D434D34D595"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "square"
 			size: 0.75d
 			subtitle: "Chemistry gets even harder"
@@ -821,11 +963,17 @@
 			]
 			icon: "gtceu:nano_cpu_wafer"
 			id: "63A87C9303D54487"
+			rewards: [{
+				count: 12
+				id: "4C1C1CCF51458AA0"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "Nanomachines, son!"
 			tasks: [
 				{
-					count: 16L
+					count: 20L
 					id: "1276318CB2F198F7"
 					item: "gtceu:carbon_fibers"
 					optional_task: true
@@ -862,6 +1010,12 @@
 				"Each tier until &cZPM&r will show its own challenges when acquiring new and better Circuits."
 			]
 			id: "196FC518F744B983"
+			rewards: [{
+				count: 12
+				id: "1F4FF9B2D16D3C79"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "The Pinnacle... the Zenith"
 			tasks: [{
@@ -884,6 +1038,12 @@
 				"- Consider using the &3Chemical Bath&r with &dMercury&r for &eGold&r, from a wide variety of ores."
 			]
 			id: "5E6BA54E8A5BEBDE"
+			rewards: [{
+				count: 12
+				id: "513E7955F40A158D"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "Quite the gold cost..."
 			tasks: [{
@@ -905,6 +1065,12 @@
 				"Each SoC-based circuit recipe requires a different minimum tier of &aAssembling Machine&r, with the Nano Circuits requiring you to hit &dLuV&r. &aSystem on Chip&r unlocks the best recipe for &dLV Circuits&r."
 			]
 			id: "6781213726919716"
+			rewards: [{
+				count: 12
+				id: "7C1836C7FD861596"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "Where's the Chip on System?"
@@ -928,6 +1094,12 @@
 				"Nice work, we suppose."
 			]
 			id: "0017FFFAD7CD2EFE"
+			rewards: [{
+				count: 12
+				id: "06DD46F14E56155E"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "Harder, Better, Faster, Stronger"
 			tasks: [{
@@ -946,6 +1118,12 @@
 			]
 			description: ["Entering &1IV&r with these Circuits shouldn't be too painful."]
 			id: "5CC9B0E832545569"
+			rewards: [{
+				count: 12
+				id: "70FF17F864846423"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "Set sail, IV is on the horizon"
 			tasks: [{
@@ -966,6 +1144,12 @@
 				"It is used for the &aData Orb&r (a key component for when you get into &3Research&r), and in &5Nano&r Circuit production."
 			]
 			id: "2D5BECC0AC0E316B"
+			rewards: [{
+				count: 12
+				id: "2DE73D83057B9048"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			tasks: [{
@@ -981,6 +1165,20 @@
 			dependencies: ["5CC9B0E832545569"]
 			description: ["Save two of these for the &3IV Circuit Assembler&r."]
 			id: "58BBD540D7D4FF01"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5EFB8459827867E9"
+					table_id: 7923708671047710884L
+					type: "choice"
+				}
+				{
+					count: 12
+					id: "5A13BE98B18F60F2"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			size: 0.75d
 			subtitle: "I LuV GregTech"
 			tasks: [{
@@ -999,6 +1197,12 @@
 			]
 			description: ["Amperage goes up - we're now at a whopping &e6A&r per Superconductor."]
 			id: "4A96337843BAC13A"
+			rewards: [{
+				count: 12
+				id: "2120E62CC1B18F2C"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "Power Creep"
@@ -1030,6 +1234,12 @@
 				"&l&3Lore:&r&o Before these were added to GTm, we had &dEnder Storage&r&o in the pack. If you are still using them we &lhighly&r&o recommend changing them over to the &aGregTech covers&r&o, which can be done in a crafting table."
 			]
 			id: "23A7E6D95549B1F8"
+			rewards: [{
+				count: 12
+				id: "1E0BA3851FF7BD4C"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "Ender? I ha- Ok, this joke is old"
@@ -1072,6 +1282,12 @@
 				"This is a must to automate inertia-based power generators such as Boilers, or more importantly &3Large Turbines&r."
 			]
 			id: "7F2FE3AF6F0C1190"
+			rewards: [{
+				count: 12
+				id: "34EF4039E038DDC3"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "Save on Redstone contraptions"
@@ -1096,6 +1312,12 @@
 			]
 			icon: "ae2:quantum_link"
 			id: "46C7E1D5E37B1ED2"
+			rewards: [{
+				count: 12
+				id: "1CF0CBDF393E4EFB"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "[-h^2/2m∇^2 + V(x,t)]ψ(x,t) = iht'ψ(x,t)"
 			tasks: [
@@ -1130,7 +1352,7 @@
 			description: [
 				"&aUranium&r has very few uses in &2GTCEu&r right now, as we're &4yet to&r implement our &3Nuclear Reactor&r (it's planned!)."
 				""
-				"Make &dUranium Hexafluoride&r from &aUraninite&r. This will allow you to seperate the isotopes between U-238 and U-235."
+				"Make &dUranium Hexafluoride&r from &aUraninite&r. This will allow you to separate the isotopes between U-238 and U-235."
 				"{@pagebreak}"
 				"&9Fluorine&r is fully recycled in the reaction, but you will need around maybe 40 buckets to bootstrap."
 				""
@@ -1140,11 +1362,17 @@
 			]
 			icon: "gtceu:uranium_dust"
 			id: "06B4AAC7DD796182"
+			rewards: [{
+				count: 12
+				id: "7320FB9DC7F79DA3"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "Let's hope this quest doesn't put you on a list"
 			tasks: [
 				{
-					count: 3L
+					count: 4L
 					id: "1BE01DA0E8A143FB"
 					item: {
 						Count: 1
@@ -1189,12 +1417,18 @@
 			]
 			icon: "gtceu:radon_bucket"
 			id: "73E8283634E5E33A"
+			rewards: [{
+				count: 12
+				id: "23962DA3427D9D9B"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "200 seconds?! WHAT?!"
 			tasks: [
 				{
-					count: 8L
+					count: 10L
 					id: "767C47FF351DAE3B"
 					item: {
 						Count: 1
@@ -1243,6 +1477,20 @@
 				"In general, closed loop setups are nice to prevent overproduction or overconsumption, but go for whatever's more fun for you."
 			]
 			id: "117FBB18DEE6F08B"
+			rewards: [
+				{
+					count: 8
+					id: "65C81012326FB6B8"
+					item: "gtceu:epoxy_plate"
+					type: "item"
+				}
+				{
+					count: 28
+					id: "7326F7C958E443A8"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "gear"
 			size: 1.2d
 			subtitle: "Prime circuit board material"
@@ -1267,6 +1515,12 @@
 				"Last of all, if you haven't noticed, you can loop the &dSalt Water&r byproduct to bootstrap the &dSodium Hydroxide&r."
 			]
 			id: "1F571B9E1555DA04"
+			rewards: [{
+				count: 12
+				id: "3990E2A7C0CAD138"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "Putting the \"Epic\" in \"Epichlorohydrin\""
@@ -1305,6 +1559,12 @@
 				"&l&3Lore:&r&o The Benzene + Oxygen recipe was added in GTCE with the intent of fixing missing chemical recipes, as the Large Chemical Reactor didn't exist. Now that CEu provides more realistic options, we may remove the recipe in future."
 			]
 			id: "4CD9F6D1B4CC7D81"
+			rewards: [{
+				count: 12
+				id: "7FE78ED1F4E005DF"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "But that's just how I Phenol"
@@ -1331,6 +1591,12 @@
 				"&aAcetic Acid&r can be synthesized in the &3Chemical Reactor&r. Our favorite recipe is from &dEthylene&r."
 			]
 			id: "40018C0546454CD9"
+			rewards: [{
+				count: 12
+				id: "6315646D987773C8"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			tasks: [{
@@ -1355,6 +1621,12 @@
 			]
 			icon: "gtceu:silicone_rubber_plate"
 			id: "1A4AD56965407DC5"
+			rewards: [{
+				count: 12
+				id: "078AA021DC943F8B"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "An alternate rubber"
 			tasks: [
@@ -1402,6 +1674,12 @@
 				"Both these rubbers will be required once you make it to &dLuV&r."
 			]
 			id: "77070668969E31BF"
+			rewards: [{
+				count: 12
+				id: "75047AC0D1F49865"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "Steel Ball Run"
 			tasks: [{
@@ -1426,6 +1704,12 @@
 				"It's completely &doptional&r, so we'll let you figure out how to obtain it, without any further tips."
 			]
 			id: "00E2BAEDB8199E4E"
+			rewards: [{
+				count: 12
+				id: "1BD46774D18E7EB5"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			tasks: [{
@@ -1447,6 +1731,12 @@
 				"If you have a base successfully running on &aHOG&r, feel free to brag and share some screenshots on our &8Discord&r."
 			]
 			id: "046B4A0B2639B16A"
+			rewards: [{
+				count: 12
+				id: "3D6F019850C64092"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "Fetch me my Draconium!"
@@ -1480,12 +1770,20 @@
 				"However, the DT is &6very valuable&r when extracting Cracked Fuels and Pyrolyse products."
 			]
 			id: "48141DBA683F6B5A"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "2893ECAD2905293A"
-				table_id: 4190763620137969664L
-				type: "choice"
-			}]
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2893ECAD2905293A"
+					table_id: 4190763620137969664L
+					type: "choice"
+				}
+				{
+					count: 28
+					id: "37ECCC7A9C6AA5D7"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "gear"
 			size: 1.3d
 			subtitle: "Time for a real oil refinery!"
@@ -1512,6 +1810,12 @@
 			]
 			icon: "gtceu:air_bucket"
 			id: "1030A9F4AAC685ED"
+			rewards: [{
+				count: 12
+				id: "529C86B0F9991865"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			tasks: [
@@ -1581,6 +1885,12 @@
 			]
 			icon: "gtceu:oil_bucket"
 			id: "46367A76755866D9"
+			rewards: [{
+				count: 12
+				id: "445BBE53F4006721"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			tasks: [
@@ -1633,6 +1943,12 @@
 			]
 			icon: "gtceu:seed_oil_bucket"
 			id: "5742702B8021B1F5"
+			rewards: [{
+				count: 12
+				id: "385B9C2BA10F1CD0"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			tasks: [
@@ -1686,6 +2002,12 @@
 				"Higher Coil tiers provide a small energy discount - up to 70% with the best Coils available."
 			]
 			id: "24866E83B280C9AB"
+			rewards: [{
+				count: 12
+				id: "45076ECF442424D5"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "You Crack Me Up"
@@ -1712,6 +2034,12 @@
 				"&l&3Lore:&r&o This multiblock was inspired by GT++. It didn't use any heating coils, had no temperature requirements, and only produced regular liquids for all materials. It was pretty OP back in the day, but it eventually got restricted to only a single Energy Hatch to balance it out. For some reason, it also allowed you to melt any dust... into liquid...?"
 			]
 			id: "5979B0E13A1EDC9C"
+			rewards: [{
+				count: 12
+				id: "1ACE1D77ED209D09"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "square"
 			size: 0.75d
 			subtitle: "Visions of GT++"
@@ -1735,6 +2063,12 @@
 			]
 			icon: "gtceu:iv_arc_furnace"
 			id: "6FEF59B8F571359D"
+			rewards: [{
+				count: 12
+				id: "5B592B9006BDB130"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "I never liked them anyway..."
@@ -1774,6 +2108,12 @@
 				"These cannot be used in a &bDistillation Tower&r, but may be particularly useful in &5Large Chemical Reactors&r."
 			]
 			id: "6BB13E775A579F2E"
+			rewards: [{
+				count: 12
+				id: "0CB60697EA97FFB1"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "One-To-Many, Many-To-One"
@@ -1836,13 +2176,21 @@
 			]
 			icon: "gtceu:platinum_group_sludge_dust"
 			id: "57D4E09A9CAB150C"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "766886CFFF5CDC23"
-				table_id: 1971029833527055160L
-				title: "Platinum-bearing Ores"
-				type: "choice"
-			}]
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "766886CFFF5CDC23"
+					table_id: 1971029833527055160L
+					title: "Platinum-bearing Ores"
+					type: "choice"
+				}
+				{
+					count: 12
+					id: "30281CD6CCA65699"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			size: 0.75d
 			subtitle: "Platline in 50 hours"
 			tasks: [{
@@ -1870,6 +2218,12 @@
 			hide_dependency_lines: false
 			icon: "gtceu:ruthenium_ingot"
 			id: "2F9D9AAB27E6534D"
+			rewards: [{
+				count: 12
+				id: "58D467A93978A04E"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "Ru-Rho, Rhaggy"
 			tasks: [
@@ -1926,7 +2280,7 @@
 				""
 				"To &denable charging&r, sneak right-click with it in your hand, then equip it (There may be an occasional bug where it refuses to charge, but you'll forgive us, right?)."
 				""
-				"Note that this stores &oa lot&r of energy, and uses it fairly fast. You may want to invest in a &3HV Turbo Charger&r."
+				"Note that this stores &oa lot&r of energy, and uses it fairly fast. You may want to invest in an &3HV Turbo Charger&r."
 			]
 			icon: {
 				Count: 1
@@ -1937,6 +2291,12 @@
 			}
 			id: "2423918C4C6A18A5"
 			min_required_dependencies: 1
+			rewards: [{
+				count: 12
+				id: "0E7EF852A873D30D"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "Quite the microcrafting project... but worth it"
@@ -1968,6 +2328,12 @@
 			]
 			icon: "mae2:pattern_p2p_tunnel"
 			id: "1722813F617DF39B"
+			rewards: [{
+				count: 12
+				id: "2E16B1C530AB61D4"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.5d
 			subtitle: "Pattern 2 Pattern"
@@ -1986,6 +2352,12 @@
 			icon: "gtceu:reservoir_hatch"
 			id: "117926D919A97E73"
 			min_required_dependencies: 1
+			rewards: [{
+				count: 12
+				id: "7965BCDE3A05BEBB"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "Water, water, everywhere!"
@@ -2009,6 +2381,12 @@
 			]
 			icon: "mae2:pattern_p2p_tunnel"
 			id: "40FB56274D296BFC"
+			rewards: [{
+				count: 12
+				id: "3FB06826A40F7454"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.5d
 			subtitle: "Unfortunately, unavailable to any British players"
@@ -2020,6 +2398,337 @@
 			title: "EU P2P Tunnels"
 			x: 8.418367346938766d
 			y: 2.7806122448979593d
+		}
+		{
+			dependencies: [
+				"7FA0ACB7F161F378"
+				"4AFD3073C731A1E4"
+			]
+			description: [
+				"Eight Titanium Plates a piece, and now you see where that stack went."
+				""
+				"EV is where multiblocks take over. Build single-block EV machines only when a recipe needs one, and put the rest of your Titanium into the big stuff."
+			]
+			hide_dependency_lines: true
+			id: "40C178BB0D823C84"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4CE64679D426D773"
+					table_id: 7731000232880036728L
+					type: "choice"
+				}
+				{
+					count: 12
+					id: "17E1A1E7193FE83B"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 0.75d
+			subtitle: "Purple is a mood"
+			tasks: [{
+				count: 4L
+				id: "7312BAE3C8E2040E"
+				item: "gtceu:ev_machine_hull"
+				type: "item"
+			}]
+			title: "Hull of Fame"
+			x: 0.0d
+			y: 12.5d
+		}
+		{
+			dependencies: ["26575D4FEB3D3F62"]
+			description: [
+				"Fourth verse, same as the first, except the magnets are Neodymium and the wire is thicker."
+				""
+				"If you automated HV parts, this is a new set of patterns and one evening. If you didn't, this quest is going to take a while."
+			]
+			hide_dependency_lines: true
+			icon: "gtceu:ev_electric_motor"
+			id: "43FCDA86977D2F28"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0EE9A6F7BDCDF507"
+					table_id: 9130069600383787739L
+					type: "choice"
+				}
+				{
+					count: 28
+					id: "6B74FD20783AABE8"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 0.9d
+			subtitle: "Autocrafting is self-care"
+			tasks: [
+				{
+					count: 8L
+					id: "4B05288C705D61BC"
+					item: "gtceu:ev_electric_motor"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "577F7A7622477072"
+					item: "gtceu:ev_electric_pump"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "0617B2D09B5DCDD2"
+					item: "gtceu:ev_robot_arm"
+					type: "item"
+				}
+			]
+			title: "Motor City IV"
+			x: 1.125d
+			y: 12.5d
+		}
+		{
+			dependencies: ["30A6EDDF25A5E5F8"]
+			description: [
+				"&9Tungstensteel&r is the backbone of IV: hulls, coils, HSS alloys and the biggest boilers."
+				""
+				"It cooks hot and slow, so make it the job your best EBF does all night. Set the line up once, then let the Vacuum Freezer catch up while you deal with Platinum."
+			]
+			hide_dependency_lines: true
+			id: "5E31966EE3861217"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "702F6310D7BF6744"
+					table_id: 533805565128408041L
+					type: "choice"
+				}
+				{
+					count: 12
+					id: "1F6301F9C94F1A93"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 0.75d
+			subtitle: "Play it loud"
+			tasks: [{
+				count: 36L
+				id: "58E6A9D1BFAC1CFC"
+				item: "gtceu:tungsten_steel_ingot"
+				type: "item"
+			}]
+			title: "Heavy Metal"
+			x: 2.25d
+			y: 12.5d
+		}
+		{
+			dependencies: [
+				"3398FC108D9DCB46"
+				"7FA0ACB7F161F378"
+			]
+			description: [
+				"Twenty ingots of proof that your Platinum line runs without you standing next to it."
+				""
+				"Everything it throws off on the side matters: Palladium, then Ruthenium and Rhodium, and in IV, Iridium and Osmium. Void none of the sludge. You'll come back for it."
+			]
+			hide_dependency_lines: true
+			id: "4418FB61B5DC8CAF"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0B6551D5FB621396"
+					table_id: 243498751487983268L
+					type: "choice"
+				}
+				{
+					count: 12
+					id: "7D4943AFA374A700"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 0.75d
+			subtitle: "Certified"
+			tasks: [{
+				count: 20L
+				id: "0DE6AD427FD1BAC5"
+				item: "gtceu:platinum_ingot"
+				type: "item"
+			}]
+			title: "Going Platinum"
+			x: 3.375d
+			y: 12.5d
+		}
+		{
+			dependencies: ["117FBB18DEE6F08B"]
+			description: [
+				"Boards for every EV circuit come out of this. Epichlorohydrin on one side, Bisphenol A on the other, and most of your chemical reactors tied up in the middle."
+				""
+				"Run it passively into a tank. Making it on demand means waiting on five fluids at once."
+			]
+			hide_dependency_lines: true
+			id: "1E87D095FC304298"
+			rewards: [{
+				count: 12
+				id: "192A8A5DF413E1B5"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 0.66d
+			subtitle: "Resin, but it went to university"
+			tasks: [{
+				count: 32L
+				id: "174AC65ADC605237"
+				item: "gtceu:epoxy_plate"
+				type: "item"
+			}]
+			title: "Stick With It"
+			x: 4.5d
+			y: 12.5d
+		}
+		{
+			dependencies: [
+				"5CF4C5C835248838"
+				"5DBBD9B1F5B01F4E"
+				"4AFD3073C731A1E4"
+			]
+			description: [
+				"&7LPIC&r chips and an EV circuit, plus three 16k components."
+				""
+				"A handful of these holds everything a normal base makes. From here on, AE2 isn't your bottleneck. Power is."
+			]
+			hide_dependency_lines: true
+			id: "5DFE9CBF2E8E1F63"
+			rewards: [{
+				count: 12
+				id: "796888849248BC68"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 0.66d
+			subtitle: "Sixty-four thousand and counting"
+			tasks: [{
+				id: "4E3EE70687859418"
+				item: "ae2:cell_component_64k"
+				type: "item"
+			}]
+			title: "Cell Division"
+			x: 5.625d
+			y: 12.5d
+		}
+		{
+			dependencies: ["3B2D2C47BEBCFFA7"]
+			description: [
+				"The &3Large&r versions of ordinary machines run several recipes at the same time once you add a &eParallel Hatch&r."
+				""
+				"Pick the machine you're always waiting for. For most bases that's the Centrifuge or the Electrolyzer. One of these takes the place of a whole corridor."
+			]
+			hide_dependency_lines: true
+			id: "5E0253900D7105C7"
+			rewards: [
+				{
+					id: "342440352F6BA644"
+					item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_ev" } }
+					type: "item"
+				}
+				{
+					count: 28
+					id: "72FC7444AEB1D73F"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 0.75d
+			subtitle: "Do more of it at once"
+			tasks: [{
+				icon: "gtceu:large_centrifuge"
+				id: "02325FFD7F2DFAAC"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "gtceu:large_maceration_tower"
+							}
+							{
+								Count: 1b
+								id: "gtceu:large_centrifuge"
+							}
+							{
+								Count: 1b
+								id: "gtceu:large_electrolyzer"
+							}
+							{
+								Count: 1b
+								id: "gtceu:large_mixer"
+							}
+							{
+								Count: 1b
+								id: "gtceu:large_chemical_bath"
+							}
+							{
+								Count: 1b
+								id: "gtceu:large_autoclave"
+							}
+							{
+								Count: 1b
+								id: "gtceu:large_wiremill"
+							}
+							{
+								Count: 1b
+								id: "gtceu:large_extruder"
+							}
+							{
+								Count: 1b
+								id: "gtceu:large_material_press"
+							}
+							{
+								Count: 1b
+								id: "gtceu:large_sifting_funnel"
+							}
+							{
+								Count: 1b
+								id: "gtceu:large_electromagnet"
+							}
+							{
+								Count: 1b
+								id: "gtceu:large_extractor"
+							}
+							{
+								Count: 1b
+								id: "gtceu:large_solidifier"
+							}
+							{
+								Count: 1b
+								id: "gtceu:large_packer"
+							}
+							{
+								Count: 1b
+								id: "gtceu:large_brewer"
+							}
+							{
+								Count: 1b
+								id: "gtceu:large_distillery"
+							}
+						]
+					}
+				}
+				title: "Any large processing multiblock"
+				type: "item"
+			}]
+			title: "Bigger Boxes"
+			x: 6.75d
+			y: 12.5d
 		}
 	]
 	subtitle: ["Improve your infrastructure and parallelise your setups"]

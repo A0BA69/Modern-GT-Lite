@@ -1,0 +1,22 @@
+{
+	id: "1E6D8388DD457F61"
+	loot_size: 1
+	order_index: 44
+	rewards: [
+		{
+			count: 2
+			item: "gtceu:luv_electric_motor"
+		}
+		{
+			item: "gtceu:luv_electric_pump"
+		}
+		{
+			item: "gtceu:luv_robot_arm"
+		}
+		{
+			item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_iv" } }
+		}
+	]
+	title: "LuV Parts"
+	use_title: true
+}

@@ -1,0 +1,364 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "pack_guide"
+	group: "288DA1F92F7C0A7A"
+	icon: "kubejs:greg_icon"
+	id: "5CF308549949FF6F"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["25289F9E8AE01C29"]
+			description: [
+				"This tab collects everything that works &cdifferently here&r than in vanilla, in the Community Pack or in the wikis. Each page unlocks when it starts to matter."
+				""
+				"If a quest, a wiki and &2EMI&r disagree, trust EMI. It reads the actual recipes in the pack."
+				"{@pagebreak}"
+				"&lThe short version&r"
+				"&7-&r 1 Log gives 2 Planks by hand, 4 with a Saw, 6 in a Cutter"
+				"&7-&r 2 Planks give 2 Sticks, or 4 with a Saw"
+				"&7-&r No wooden tools, no village beds, no fossils"
+				"&7-&r 3 Gravel make 1 Flint, and Gravel itself never drops any"
+				"&7-&r Water sources don't multiply"
+				"&7-&r One Bone makes one Bone Meal"
+				"&7-&r Charcoal needs a Coke Oven or a Charcoal Pile, not a Furnace"
+				"&7-&r Tinkers' armour is switched off for now"
+			]
+			hide_dependency_lines: true
+			icon: "kubejs:greg_icon"
+			id: "7DDBB81F0F019D3C"
+			shape: "rsquare"
+			size: 1.3d
+			subtitle: "Read me first"
+			tasks: [{
+				id: "6DFA00714E0302F0"
+				title: "Got it, nothing is vanilla"
+				type: "checkmark"
+			}]
+			title: "How This Pack Is Different"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3599734517D38EBD"]
+			description: [
+				"&7Flint&r (1) > &6Iron, Bronze&r (2) > &9Steel&r (3)"
+				""
+				"The first page of the &6Stone Age&r tab lists the ores for every level. A few details that trip people up:"
+				""
+				"&7-&r GT &bDiamond&r tools are level 3, the same as Steel. They're for durability, not for depth."
+				"&7-&r Tinkers' tools follow the same levels, by the material of the head."
+				"&7-&r Jade shows what tool a block needs when you look at it. If there's a red cross, it won't drop."
+				"&7-&r Mining with a tool that's too weak &cdestroys&r the ore, so check before you swing."
+			]
+			hide_dependency_lines: true
+			icon: "gtceu:steel_pickaxe"
+			id: "6C7413036C8BBC1B"
+			shape: "rsquare"
+			size: 0.85d
+			subtitle: "Why did that ore vanish?"
+			tasks: [{
+				id: "63B6B1269555B385"
+				title: "I checked the tooltip"
+				type: "checkmark"
+			}]
+			title: "Mining Levels"
+			x: 1.8d
+			y: -1.2d
+		}
+		{
+			dependencies: ["039AAC84844C1F1C"]
+			description: [
+				"The Bronze Age has a trap in it: Tin Ore needs Steel, and Steel needs machines made of Bronze."
+				""
+				"&lTin&r comes from &6Cassiterite Sand&r (Flint). Look for the vein with Garnet Sand, Asbestos and Diatomite. The surface rocks or ore indicators will tell you."
+				""
+				"&lIron&r comes from &6Goethite&r, &6Pyrite&r or &6Mineral Sands&r (Flint). Mineral Sand veins also hold &fGypsum&r, which you need for Firebricks, so that's the best one to find early."
+				"{@pagebreak}"
+				"Between them, those two veins carry you all the way to the Primitive Blast Furnace. Once you hold a Steel Pickaxe, switch to real Cassiterite. It's a far better Tin source."
+			]
+			hide_dependency_lines: true
+			icon: "gtceu:raw_cassiterite_sand"
+			id: "761DDCB990E3F7F0"
+			shape: "rsquare"
+			size: 0.85d
+			subtitle: "Two veins, one whole age"
+			tasks: [{
+				id: "34D70CFDEBABEE9C"
+				title: "Sand. Of course it's sand."
+				type: "checkmark"
+			}]
+			title: "Early Tin and Early Iron"
+			x: 3.6d
+			y: -1.2d
+		}
+		{
+			dependencies: ["243B24ED9C77D321"]
+			description: [
+				"Water source blocks don't copy themselves, so a bucket from a pond leaves a hole in the pond."
+				""
+				"&lStone Age&r  Build by an ocean or river. Oceans are deep enough that you won't run out by bucket."
+				"&lSteam Age&r  The &6Primitive Water Pump&r makes water for free, more in wet biomes. Boilers will need it."
+				"&lLV and MV&r  A machine pump on a lake, or a second Primitive Pump. Drums carry the rest."
+				"&lHV&r  The &dInfinite Water Cover&r ends the problem for good."
+				"{@pagebreak}"
+				"For farms, one source block still waters 4 blocks in every direction, so a 9x9 field costs one bucket. Cover it with a slab so nobody falls in or scoops it out."
+			]
+			hide_dependency_lines: true
+			icon: "minecraft:water_bucket"
+			id: "0CB16DB8214819CD"
+			shape: "rsquare"
+			size: 0.85d
+			subtitle: "Every bucket counts"
+			tasks: [{
+				id: "5FBDAE7E47BCC5BB"
+				title: "I miss my 2x2"
+				type: "checkmark"
+			}]
+			title: "Living With Finite Water"
+			x: 5.4d
+			y: -1.2d
+		}
+		{
+			dependencies: ["07037F2F2FE66737"]
+			description: [
+				"&dSpice of Life&r remembers what you've eaten lately. Repeat a food and it restores less each time. Eat other things and it recovers."
+				""
+				"So don't look for the best meal. Look for &efive decent ones&r, and rotate them."
+				"{@pagebreak}"
+				"&lWhat unlocks when&r"
+				"&7Flint&r  Cooked meat and fish, baked potatoes, wild fruit"
+				"&6Iron Plates&r  Skillet, Pot, Saucepan and Bakeware: soups, pies, bread, burgers"
+				"&9Steel Plates&r  The Juicer: juices, smoothies, jellies, cooking oil"
+				""
+				"&dPam's&r gardens drop random crop seeds, so punch every one you walk past. Salt can come from GT Salt Dust as well."
+			]
+			hide_dependency_lines: true
+			icon: "pamhc2foodcore:stewitem"
+			id: "35D443E80E18AF99"
+			shape: "rsquare"
+			size: 0.85d
+			subtitle: "Why am I still hungry?"
+			tasks: [{
+				id: "2F1CEF22CDA0467C"
+				title: "Rotating my tyres and my dinners"
+				type: "checkmark"
+			}]
+			title: "Food and Spice of Life"
+			x: 1.8d
+			y: 0.0d
+		}
+		{
+			dependencies: ["07BB49B3BB6B8764"]
+			description: [
+				"&5Apotheosis&r makes some mobs much stronger and gives them gear worth taking. Its workbenches are tied to GregTech materials here:"
+				""
+				"&6Bronze&r  Simple Reforging Table, for low rarities"
+				"&9Steel&r  Salvaging Table, Gem Cutting Table, Enchanting Table"
+				"&bMV&r  Reforging Table, for every rarity"
+				"&6HV&r  Augmenting Table, to change one affix at a time"
+				"{@pagebreak}"
+				"Early on, keep any coloured gear you find even if you can't use it. Salvaging it pays for rerolls later."
+				""
+				"If a fight goes badly, your things wait in a &egrave&r where you died. Mark it on the map and go back with a shield."
+			]
+			hide_dependency_lines: true
+			icon: "apotheosis:reforging_table"
+			id: "38137D45742F3E78"
+			shape: "rsquare"
+			size: 0.85d
+			subtitle: "Mobs with names, tables with tiers"
+			tasks: [{
+				id: "21575C7728DF030B"
+				title: "I keep the purple ones"
+				type: "checkmark"
+			}]
+			title: "Apotheosis, by Tier"
+			x: 3.6d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1BB9A8E619879149"]
+			description: [
+				"&dTinkers' Construct&r with &dA Tinkers' New Horizon&r is a second toolbox, not a second tech tree."
+				""
+				"&7-&r The &eSmeltery Controller&r needs Bronze Plates and a Hammer"
+				"&7-&r The &eFoundry Controller&r needs Invar Plates and an LV circuit"
+				"&7-&r Grout is 2 per craft by hand, and 4 in an LV Mixer"
+				"&7-&r Armour from Tinkers' is switched off until a later update"
+				"{@pagebreak}"
+				"Use it for one great pickaxe or sword. For plates, rods, wires and alloys, GregTech machines are always the intended route, and recipes ask for GT Hammers, Files and Saws anyway."
+			]
+			hide_dependency_lines: true
+			icon: "tconstruct:tinker_station"
+			id: "79BE7166D4072761"
+			shape: "rsquare"
+			size: 0.85d
+			subtitle: "One pickaxe, many upgrades"
+			tasks: [{
+				id: "1004DD8948CE1D89"
+				title: "I named mine"
+				type: "checkmark"
+			}]
+			title: "Tinkers' in a GregTech World"
+			x: 5.4d
+			y: 0.0d
+		}
+		{
+			dependencies: ["13354F24F80F65FB"]
+			description: [
+				"Wood is worth more than you're used to."
+				""
+				"&lPlanks&r per Log: 2 by hand, 4 with a Saw, 6 in a &3Cutter&r"
+				"&lSticks&r per 2 Planks: 2 by hand, 4 with a Saw"
+				"&lWood Plates&r: 1 per Plank with a Saw, 2 in a Cutter"
+				""
+				"So the first &9Saw&r doubles your forest and the first Cutter triples it."
+				"{@pagebreak}"
+				"Furnaces burn planks, but it's a waste. Move to Coal as soon as you find some, then to Creosote buckets (32 items each), and keep the Logs for Charcoal and the Pyrolyse Oven."
+				""
+				"A GT Axe fells the whole tree. Sneak to cut a single block."
+			]
+			hide_dependency_lines: true
+			icon: "gtceu:iron_saw"
+			id: "6757CC2EA303A988"
+			shape: "rsquare"
+			size: 0.85d
+			subtitle: "Saw first, think later"
+			tasks: [{
+				id: "139D2C987C15A1FF"
+				title: "I respect the plank"
+				type: "checkmark"
+			}]
+			title: "Wood Economics"
+			x: 1.8d
+			y: 1.2d
+		}
+		{
+			dependencies: ["0E72017800A9766C"]
+			description: [
+				"The Inscriber, the Charger and the whole crystals-in-a-puddle routine are gone. GregTech machines do that work:"
+				""
+				"&7Mixer&r  Quartz, Certus and Redstone dust to Fluix Dust"
+				"&7Autoclave&r  Fluix Dust and Water to Fluix Crystals"
+				"&7Canner&r  housing and component to a Storage Cell"
+				"&bMV Laser Engraver&r  Steel Plate and a coloured lens to each Press"
+				"&7Forming Press&r  Plate and Press to a printed circuit"
+				"&7Circuit Assembler&r  two prints, an LV circuit, a resistor and tin wire to &a4 Processors&r"
+				"{@pagebreak}"
+				"&lWhat comes when&r"
+				"&7LV&r  Fluix, cables, Terminal, ME Chest, 1k cells, Energy Acceptor"
+				"&bMV&r  Presses, processors, Drive, Controller, 4k cells, Pattern Providers for machines"
+				"&6HV&r  Molecular Assembler, 16k cells, then wireless with Titanium"
+				"&5EV&r and &9IV&r  64k and 256k cells, P2P tunnels, Quantum Rings"
+				""
+				"Silicon Ingots need Kanthal Coils, so that's usually what you're waiting on. Channels are switched off, so cable however you like."
+			]
+			hide_dependency_lines: true
+			icon: "ae2:controller"
+			id: "2B9A77546B63A34E"
+			shape: "rsquare"
+			size: 0.85d
+			subtitle: "No meteor hunting either"
+			tasks: [{
+				id: "3954C4364F9B3882"
+				title: "GregTech all the way down"
+				type: "checkmark"
+			}]
+			title: "AE2 Without an Inscriber"
+			x: 3.6d
+			y: 1.2d
+		}
+		{
+			dependencies: ["290BD61462DCEF98"]
+			description: [
+				"&lCoins&r  Every tier pays more per quest than the last. Gear-shaped quests and the &6Goals&r tab pay best."
+				""
+				"&lCrates&r  Raw materials, food and coins from tiers you've already cleared. There's never a machine or component inside."
+				""
+				"&lChoices&r  On component quests you often pick between a few more of what you just made, or a Crate."
+				""
+				"&lThe rule&r  You never get a component or a machine part as a reward before you've crafted that exact item once."
+				"{@pagebreak}"
+				"The &6Coin Exchange&r follows the same rule. A trade opens when you finish the quest for that item, and it can be repeated. Click the coin task to hand the coins in, then claim."
+				""
+				"Coins are the only currency in the pack, so don't leave them in a chest forever."
+			]
+			hide_dependency_lines: true
+			icon: "kubejs:mgt_coin"
+			id: "502BAFFB76430C79"
+			shape: "rsquare"
+			size: 0.85d
+			subtitle: "Capitalism, but gated"
+			tasks: [{
+				id: "63A04B3883AFDFE2"
+				title: "Take my money"
+				type: "checkmark"
+			}]
+			title: "Coins, Crates and the Reward Rule"
+			x: 5.4d
+			y: 1.2d
+		}
+		{
+			dependencies: ["6E186F9C57155BFA"]
+			description: [
+				"What most bases run on, tier by tier:"
+				""
+				"&7LV&r  Steam Turbines on a few boilers. Creosote or Charcoal for fuel."
+				"&bMV&r  Gas Turbines on Wood Gas, Methane or LPG, or Combustion on Light Fuel and Diesel."
+				"&6HV&r  Diesel or Cetane-boosted Diesel, or Naphtha if you crack a lot of oil."
+				"&5EV&r and up  Large Turbines and the Large Combustion Engine."
+				"{@pagebreak}"
+				"Three habits that prevent most disasters:"
+				"&7-&r Put a &eBattery Buffer&r between generators and machines."
+				"&7-&r Never connect a cable to a machine of a &clower&r tier. It explodes."
+				"&7-&r Every block of cable loses voltage, so carry power at a higher tier and step it down with a &eTransformer&r."
+			]
+			hide_dependency_lines: true
+			icon: "gtceu:lv_battery_buffer_4x"
+			id: "5314086CE2C1A41A"
+			shape: "rsquare"
+			size: 0.85d
+			subtitle: "It's always the power"
+			tasks: [{
+				id: "0C972DFA541BEE1A"
+				title: "I own a transformer"
+				type: "checkmark"
+			}]
+			title: "A Power Plan"
+			x: 7.2d
+			y: -1.2d
+		}
+		{
+			dependencies: ["63CD0236B337EAAD"]
+			description: [
+				"You don't have to automate everything. You have to automate the thing you're tired of."
+				""
+				"&7LV&r  Plates, rods and wire with a chain of machines and Conveyors"
+				"&bMV&r  Steel, Aluminium, Polyethylene. Then motors with AE2"
+				"&6HV&r  All components, Stainless, Titanium, HV circuits"
+				"&5EV&r  Platinum line, Tungstensteel, Epoxy, ore processing"
+				"&9IV&r and up  Every fluid you use twice, kept topped up in Super Tanks"
+				"{@pagebreak}"
+				"Good order for any product: make it by hand once, make it in bulk once, then build the line. You'll know exactly how much you need by then."
+			]
+			hide_dependency_lines: true
+			icon: "gtceu:lv_robot_arm"
+			id: "21C5993A80B7BFE4"
+			shape: "rsquare"
+			size: 0.85d
+			subtitle: "Laziness is a virtue"
+			tasks: [{
+				id: "4B28C006471A1567"
+				title: "Working on being lazy"
+				type: "checkmark"
+			}]
+			title: "When to Automate What"
+			x: 7.2d
+			y: 0.0d
+		}
+	]
+	subtitle: ["Everything this pack does differently, in one place"]
+	title: "Playing Modern GT Lite"
+}

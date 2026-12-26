@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: GregTech wiki
+    url: https://gregtechceu.github.io/gregtech-modern/
+    about: How machines, multiblocks and power work. Check here first if you're not sure something is a bug.

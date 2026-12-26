@@ -1,0 +1,15 @@
+{
+	id: "44F85396173BCD0C"
+	loot_size: 1
+	order_index: 66
+	rewards: [
+		{
+			item: "gtceu:crystal_processor_mainframe"
+		}
+		{
+			item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_iv" } }
+		}
+	]
+	title: "UV Circuit or a Crate"
+	use_title: true
+}

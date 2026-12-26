@@ -1,0 +1,33 @@
+{
+	id: "78F87E490D17E2A5"
+	loot_size: 1
+	order_index: 60
+	rewards: [
+		{
+			item: "gtceu:zpm_electric_motor"
+		}
+		{
+			item: "gtceu:zpm_electric_piston"
+		}
+		{
+			item: "gtceu:zpm_electric_pump"
+		}
+		{
+			item: "gtceu:zpm_conveyor_module"
+		}
+		{
+			item: "gtceu:zpm_robot_arm"
+		}
+		{
+			item: "gtceu:zpm_emitter"
+		}
+		{
+			item: "gtceu:zpm_sensor"
+		}
+		{
+			item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_iv" } }
+		}
+	]
+	title: "First ZPM Parts"
+	use_title: true
+}

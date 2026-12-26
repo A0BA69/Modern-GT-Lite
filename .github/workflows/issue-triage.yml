@@ -1,0 +1,113 @@
+# Sorts new bug reports by adding labels, and asks for a log when a crash report has none.
+name: issue-triage
+
+on:
+  issues:
+    types: [opened, edited]
+  issue_comment:
+    types: [created]
+
+permissions:
+  issues: write
+
+concurrency:
+  group: issue-triage-${{ github.event.issue.number }}
+
+jobs:
+  triage:
+    # Comments on pull requests also arrive as issue_comment, so skip those.
+    if: ${{ !github.event.issue.pull_request }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@v9
+        with:
+          script: |
+            const NEEDS_LOG = 'needs log';
+
+            // Label name -> colour and description. Missing labels are created when first used.
+            const LABELS = {
+              'crash':             ['b60205', 'The game crashes or will not start'],
+              'soft lock':         ['d93f0b', 'Progress is blocked'],
+              'text or texture':   ['c5def5', 'Wrong or missing text or texture'],
+              'area: recipes':     ['1d76db', 'KubeJS and other recipe changes'],
+              'area: quests':      ['1d76db', 'Quest book'],
+              'area: machines':    ['1d76db', 'Machines and multiblocks'],
+              'area: worldgen':    ['1d76db', 'World generation and ores'],
+              'area: mobs':        ['1d76db', 'Mobs and gear'],
+              'area: performance': ['1d76db', 'Lag, memory, loading time'],
+              [NEEDS_LOG]:         ['fbca04', 'Waiting for the reporter to attach a log'],
+            };
+
+            // Bug report dropdown option -> label.
+            const KIND = {
+              "The game crashes or won't start": 'crash',
+              "I can't progress (soft lock)": 'soft lock',
+              'Wrong or missing text or texture': 'text or texture',
+            };
+            const AREA = {
+              'Recipes': 'area: recipes',
+              'Quests': 'area: quests',
+              'Machines and multiblocks': 'area: machines',
+              'World generation and ores': 'area: worldgen',
+              'Mobs and gear': 'area: mobs',
+              'Performance': 'area: performance',
+            };
+
+            const { issue, comment, action } = context.payload;
+            const target = { ...context.repo, issue_number: issue.number };
+            const body = (issue.body || '').replace(/\r\n/g, '\n');
+
+            // GitHub turns each form answer into "### Question", a blank line, then the answer.
+            const answer = (question) => {
+              const section = body.split(/^### /m).find((s) => s.startsWith(question + '\n'));
+              return section ? section.slice(question.length).trim() : '';
+            };
+
+            // An attached .log/.txt/.gz/.zip, a paste site link, or a pasted stack trace.
+            const hasLog = (text) =>
+              /github\.com\/user-attachments\/files\/|mclo\.gs\/|pastebin\.com\/|gist\.github\.com\/|Minecraft Crash Report|^\s*at [\w.$\/]+\(/m.test(text || '');
+
+            const addLabels = async (names) => {
+              for (const name of names) {
+                const [color, description] = LABELS[name];
+                try {
+                  await github.rest.issues.createLabel({ ...context.repo, name, color, description });
+                } catch (error) {
+                  if (error.status !== 422) throw error; // 422 means it already exists
+                }
+              }
+              if (names.length) await github.rest.issues.addLabels({ ...target, labels: names });
+            };
+
+            if (context.eventName === 'issues' && action === 'opened') {
+              const kind = KIND[answer('What kind of bug is it?')];
+              const area = AREA[answer('Which part of the pack?')];
+              const labels = [kind, area].filter(Boolean);
+              const needsLog = kind === 'crash' && !hasLog(body);
+              if (needsLog) labels.push(NEEDS_LOG);
+              await addLabels(labels);
+
+              if (needsLog) {
+                await github.rest.issues.createComment({
+                  ...target,
+                  body: [
+                    'Thanks for the report! Crashes are very hard to track down without a log.',
+                    '',
+                    'Please drag `logs/latest.log` into a comment here, plus the newest file in `crash-reports/` if there is one.',
+                    'In Prism Launcher, right-click the instance and choose Folder, then open the `minecraft` folder.',
+                  ].join('\n'),
+                });
+              }
+              return;
+            }
+
+            // Later edits and comments only clear "needs log", so labels you change by hand stay as they are.
+            const waiting = issue.labels.some((label) => label.name === NEEDS_LOG);
+            const text = comment ? comment.body : body;
+            if (waiting && hasLog(text)) {
+              try {
+                await github.rest.issues.removeLabel({ ...target, name: NEEDS_LOG });
+              } catch (error) {
+                if (error.status !== 404) throw error; // 404 means it is already gone
+              }
+            }

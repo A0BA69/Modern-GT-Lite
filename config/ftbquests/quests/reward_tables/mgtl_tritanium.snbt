@@ -1,0 +1,16 @@
+{
+	id: "7D86B6FFAE400D09"
+	loot_size: 1
+	order_index: 49
+	rewards: [
+		{
+			count: 2
+			item: "gtceu:tritanium_ingot"
+		}
+		{
+			item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_iv" } }
+		}
+	]
+	title: "Tritanium or a Crate"
+	use_title: true
+}

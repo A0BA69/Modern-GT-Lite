@@ -1,0 +1,33 @@
+{
+	id: "301ED93D49B6D435"
+	loot_size: 1
+	order_index: 59
+	rewards: [
+		{
+			item: "gtceu:luv_electric_motor"
+		}
+		{
+			item: "gtceu:luv_electric_piston"
+		}
+		{
+			item: "gtceu:luv_electric_pump"
+		}
+		{
+			item: "gtceu:luv_conveyor_module"
+		}
+		{
+			item: "gtceu:luv_robot_arm"
+		}
+		{
+			item: "gtceu:luv_emitter"
+		}
+		{
+			item: "gtceu:luv_sensor"
+		}
+		{
+			item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_iv" } }
+		}
+	]
+	title: "First LuV Parts"
+	use_title: true
+}

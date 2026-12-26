@@ -1,0 +1,16 @@
+{
+	id: "710E064B11BA9BEA"
+	loot_size: 1
+	order_index: 28
+	rewards: [
+		{
+			count: 8
+			item: "gtceu:aluminium_ingot"
+		}
+		{
+			item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_mv" } }
+		}
+	]
+	title: "Aluminium or a Crate"
+	use_title: true
+}

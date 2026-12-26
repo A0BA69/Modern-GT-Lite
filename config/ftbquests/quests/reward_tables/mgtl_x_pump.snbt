@@ -1,0 +1,16 @@
+{
+	id: "2619FFB7A3E5B0D4"
+	loot_size: 1
+	order_index: 53
+	rewards: [
+		{
+			item: "gtceu:lv_electric_pump"
+		}
+		{
+			count: 4
+			item: "gtceu:rubber_plate"
+		}
+	]
+	title: "Pump or Rubber"
+	use_title: true
+}

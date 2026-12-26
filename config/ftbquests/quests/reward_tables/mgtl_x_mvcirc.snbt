@@ -1,0 +1,19 @@
+{
+	id: "2740450F33400400"
+	loot_size: 1
+	order_index: 68
+	rewards: [
+		{
+			item: "gtceu:good_electronic_circuit"
+		}
+		{
+			count: 2
+			item: "gtceu:basic_electronic_circuit"
+		}
+		{
+			item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_lv" } }
+		}
+	]
+	title: "First MV Circuit"
+	use_title: true
+}
