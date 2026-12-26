@@ -1,0 +1,16 @@
+{
+	id: "4C97E547728D2E9B"
+	loot_size: 1
+	order_index: 35
+	rewards: [
+		{
+			count: 4
+			item: "gtceu:titanium_ingot"
+		}
+		{
+			item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_hv" } }
+		}
+	]
+	title: "Titanium or a Crate"
+	use_title: true
+}

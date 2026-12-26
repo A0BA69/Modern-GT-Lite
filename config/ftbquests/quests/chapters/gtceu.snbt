@@ -25,7 +25,7 @@
 				"{@pagebreak}"
 				"This questbook is your guide from the first flint tool onwards. Most of it was written by the &bGregTech Community Pack&r team and reworked to match this pack's recipes and rewards."
 				""
-				"Rewards are &esmall on purpose&r: a quest will point you in the right direction, but it won't do the work for you."
+				"Rewards are &esmall on purpose&r. You'll earn &6MGT Coins&r and raw materials, and you'll &enever be handed a component you haven't crafted yourself first&r."
 				"{@pagebreak}"
 				"&lCredits"
 				"&6Modern GT Lite&r is a fork of the &bGregTech Community Pack&r (&7GregTechCEu/GregTech-Modern-Community-Pack&r), used under the &aLGPL-2.1&r licence. Its configs, scripts and this questbook are the foundation everything here is built on - thank you!"
@@ -62,9 +62,17 @@
 				"Your first &eCrafting Table&r and &eFurnace&r also need &7Flint&r. Gravel no longer drops it, so craft &e3 Gravel&r into 1 Flint instead."
 				""
 				"&o&8\"My adventure starts with some tree punching!? Huh, I thought GregTech was supposed to shake things up a bit...\"&r"
+				""
+				"&6The climb itself starts in the Stone Age tab. This page keeps the basics you'll want to look back at.&r"
 			]
 			icon: "minecraft:oak_log"
 			id: "0EAF2C5B5EB755C5"
+			rewards: [{
+				count: 2
+				id: "4938B47901E611D8"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "square"
 			size: 0.75d
 			subtitle: "Begin your playthrough as before"
@@ -98,18 +106,26 @@
 			description: [
 				"Here's a &6nifty&r list of some resources that you'll need in bulk for early-game. Collect more than we're asking for in this quest - you'll end up running out before you know it, and it's always a good habit to gather more than you need in &aGregTech&r."
 				""
-				"We'd actually advise that you &etackle this quest first&r, so that you can claim its &breward&r - a few Iron Ingots to get your first tools going. Don't expect more than that: you'll still need to &4&lgo mining&r soon."
+				"It's worth &etackling this quest first&r, so that you can claim its &breward&r - a little Raw Iron to get your first tools going. Don't expect more than that: you'll still need to &4&lgo mining&r soon."
 				""
 				"Ten furnaces might seem &cexcessive&r if you're new to &aGregTech,&r but trust us... you can never have too many."
 			]
 			icon: "minecraft:sugar_cane"
 			id: "0436F7B60BDEB091"
-			rewards: [{
-				count: 4
-				id: "2D2C971E9E651C2C"
-				item: "minecraft:iron_ingot"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 4
+					id: "0DE74BCB4F26E577"
+					item: "minecraft:raw_iron"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3A42CD9DAC305389"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "Gather some resources!"
@@ -196,12 +212,20 @@
 				}
 			}
 			id: "13354F24F80F65FB"
-			rewards: [{
-				count: 4
-				id: "60E07F9D0763E8E1"
-				item: "minecraft:spruce_sapling"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 4
+					id: "60E07F9D0763E8E1"
+					item: "minecraft:spruce_sapling"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "701C01084859C228"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "Who needs Veinminer?"
@@ -681,580 +705,7 @@
 			y: -4.5d
 		}
 		{
-			dependencies: ["36DD94945D5B4A80"]
-			dependency_requirement: "one_completed"
-			description: [
-				"Wrought Iron has a very low carbon content, but that's enough to make it &btougher&r than regular Iron."
-				""
-				"&aGregTech&r tools made of Wrought Iron are &650% more durable&r than their Iron cousins. You might want to consider using Wrought Iron until you unlock &2something better&r."
-				""
-				"To obtain Wrought Iron, you can &6smelt&r Iron Nuggets into Wrought Iron Nuggets, then recombine them into an ingot. Make sure you don't convert all of your Iron supply, as the two &4&laren't&r interchangeable."
-				""
-				"This may be time-consuming, but rest assured, you'll unlock a &ebetter way&r to produce Wrought Iron before long."
-			]
-			icon: "gtceu:wrought_iron_ingot"
-			id: "563C96885A227C9F"
-			rewards: [{
-				count: 2
-				id: "3CDB383AFEBDB519"
-				item: "gtceu:wrought_iron_ingot"
-				type: "item"
-			}]
-			shape: "rsquare"
-			size: 0.66d
-			subtitle: "Murder, she Wrought"
-			tasks: [{
-				id: "3DAB1D757B3B049D"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:ingots/wrought_iron"
-					}
-				}
-				title: "Wrought Iron Ingot"
-				type: "item"
-			}]
-			title: "Better Than Iron"
-			x: 0.75d
-			y: 0.0d
-		}
-		{
-			dependencies: ["1ECBA1CBFFB9F625"]
-			description: [
-				"Alright - your first &oproper&r &aGregTech&r tool. The first of &dmany&r."
-				""
-				"GT tools can be made out of many different materials. When used in crafting recipes, they &baren't consumed&r, instead losing durability. You'll want to start with an Iron tool - but you could opt for Wrought Iron if you already tackled that quest."
-				""
-				"&9&lHammer&f:&r A crafting tool that shows up in a lot of earlygame recipes. Its secondary function is muting machines by &msmacking&r right-clicking them."
-				""
-				"As a sidenote on all &aGregTech&r tools, you can repair them in an Anvil using the material of the tool itself, just like any vanilla tool. If you are finding yourself short on experience, &eBottles o' Enchanting&r are now craftable."
-			]
-			id: "7DEB73FD649BDFB6"
-			rewards: [{
-				id: "6C50A2A3D43D3FEE"
-				item: "gtceu:iron_plate"
-				random_bonus: 2
-				type: "item"
-			}]
-			shape: "square"
-			size: 0.75d
-			subtitle: "Your first GT Tool!"
-			tasks: [{
-				icon: {
-					Count: 1
-					id: "gtceu:steel_hammer"
-					tag: {
-						Damage: 0
-						GT.Tool: { }
-					}
-				}
-				id: "1A4DDB914D7D2F3C"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:tools/hammers"
-					}
-				}
-				title: "Any Hammer!"
-				type: "item"
-			}]
-			title: "STOP! Hammer time!"
-			x: 2.25d
-			y: -3.0d
-		}
-		{
-			dependencies: ["2001CB4968D3E0A2"]
-			description: [
-				"This hammer isn't quite like the ones you'll use for crafting. It actually works as a &d3x3 pickaxe&r!"
-				""
-				"If you're familiar with &a&lTinker's Construct&r, it behaves &esimilarly&r to hammers from that mod."
-				""
-				"Shift-right-click with a mining hammer in your hand to adjust the area of effect."
-				""
-				"Make &bgood use&r of these hammers! They'll help you to clear out an entire vein in &6record time&r."
-				""
-				"&eNote:&r Any quest with GregTech tools can be completed with tools crafted from any material - not just the one displayed."
-			]
-			icon: {
-				Count: 1
-				id: "gtceu:steel_mining_hammer"
-				tag: {
-					Damage: 0
-					GT.Tool: { }
-				}
-			}
-			id: "4A365A7CC9E374F9"
-			shape: "rsquare"
-			size: 0.66d
-			subtitle: "Mining just became efficient"
-			tasks: [{
-				icon: {
-					Count: 1
-					id: "gtceu:steel_mining_hammer"
-					tag: {
-						Damage: 0
-						GT.Tool: { }
-					}
-				}
-				id: "4F372C393ADC6CE2"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:tools/mining_hammers"
-					}
-				}
-				title: "Any Mining Hammer will do."
-				type: "item"
-			}]
-			title: "Hammer down!"
-			x: 2.25d
-			y: -4.5d
-		}
-		{
-			dependencies: ["0EAF2C5B5EB755C5"]
-			description: [
-				"In the real world, iron isn't &oonly&r found as pure Iron Ore. Instead, it's found in a &avariety&r of &eoxide forms&r or &eminerals&r."
-				""
-				"You'll want to go and collect quite a bit of Iron, because you're going to need &9a bunch&r very soon. If you're struggling to find some, the &aOre Generation&r quest tab contains a lot of information on &eore veins&r. You may also want to check the Ore Spawn Information and Ore Byproduct List tabs in &2EMI&r."
-				""
-				"Any of the raw ores we're asking for can be directly smelted into Iron, and all of them can be mined with a &7Stone Pickaxe&r. That comes to &dfour different veins&r that can give you Iron."
-				""
-				"Lastly, Fortune &cdoes not&r work on GregTech ores, &7unfortunately&r."
-				"{@pagebreak}"
-				"Whilst it may be common habit to hoard ore in &bmodded Minecraft&r prior to unlocking some kind of &aore multiplication&r, don't worry about ore processing yet. Direct smelting remains the most efficient method for a long, &olong&r while, given how easy it is to obtain a lot of ore in a &emining trip&r."
-				""
-				"Gather &l&cany&r of the requested &dRaw Ores&r to complete this quest!"
-			]
-			icon: "minecraft:iron_ingot"
-			id: "1ECBA1CBFFB9F625"
-			rewards: [{
-				count: 8
-				id: "6A8A7B57C7372740"
-				item: "gtceu:raw_magnetite"
-				type: "item"
-			}]
-			size: 0.75d
-			subtitle: "Isn't it ironic... don't you think?"
-			tasks: [{
-				id: "063705687ED657F5"
-				item: {
-					Count: 1
-					id: "itemfilters:or"
-					tag: {
-						items: [
-							{
-								Count: 1b
-								id: "minecraft:raw_iron"
-							}
-							{
-								Count: 1b
-								id: "gtceu:raw_yellow_limonite"
-							}
-							{
-								Count: 1b
-								id: "gtceu:raw_magnetite"
-							}
-							{
-								Count: 1b
-								id: "gtceu:raw_basaltic_mineral_sand"
-							}
-							{
-								Count: 1b
-								id: "gtceu:raw_granitic_mineral_sand"
-							}
-							{
-								Count: 1b
-								id: "gtceu:raw_pyrite"
-							}
-							{
-								Count: 1b
-								id: "gtceu:raw_goethite"
-							}
-							{
-								Count: 1b
-								id: "gtceu:raw_hematite"
-							}
-						]
-					}
-				}
-				title: "Iron-bearing Ores"
-				type: "item"
-			}]
-			title: "Iron, Iron, Iron!"
-			x: 0.75d
-			y: -3.0d
-		}
-		{
-			dependencies: ["7DEB73FD649BDFB6"]
-			description: [
-				"More GregTech tools are required for progression - here are the ones to lay eyes on."
-				""
-				"&9&lWrench:&r A crafting tool, but also the correct tool for GregTech machines... perfect if you think using pickaxes is unethical. It can also double as a &6wrench for other mods&r. Right-click allows you to set the output side of GregTech machines, and sneak-right-clicking rotates machines."
-				""
-				"&9&lFile:&r A crafting tool... and that's it. Yay!"
-				""
-				"&9&lSaw:&r Yet another crafting tool. We &care&r that evil: by hand a Log only gives 2 Planks, while a Saw gets you &a4 Planks per Log&r."
-				"{@pagebreak}"
-				"&eNote:&r Any Quest with GregTech tools can be completed with the tool crafted from any material, not just the one displayed."
-			]
-			icon: {
-				Count: 1
-				id: "gtceu:iron_wrench"
-				tag: {
-					Damage: 0
-					GT.Tool: { }
-				}
-			}
-			id: "2001CB4968D3E0A2"
-			shape: "square"
-			size: 0.75d
-			tasks: [
-				{
-					id: "54E092F42DA65B86"
-					item: {
-						Count: 1
-						id: "itemfilters:tag"
-						tag: {
-							value: "forge:tools/wrenches"
-						}
-					}
-					title: "Any Wrench!"
-					type: "item"
-				}
-				{
-					id: "4D6B7E2B4C8E5747"
-					item: {
-						Count: 1
-						id: "itemfilters:tag"
-						tag: {
-							value: "forge:tools/files"
-						}
-					}
-					title: "Any File!"
-					type: "item"
-				}
-				{
-					id: "23D6CF49FC7E82A9"
-					item: {
-						Count: 1
-						id: "itemfilters:tag"
-						tag: {
-							value: "forge:tools/saws"
-						}
-					}
-					title: "Any Saw!"
-					type: "item"
-				}
-			]
-			title: "Important Tools"
-			x: 3.75d
-			y: -3.0d
-		}
-		{
-			dependencies: ["2001CB4968D3E0A2"]
-			description: [
-				"More tools - they're not critically important right now, but you'll need to make these at some point."
-				""
-				"&9&lScrewdriver:&r A crafting tool. It's used for special configuration of machines and covers."
-				""
-				"&9&lWire Cutter:&r A crafting tool. You'll need it if you want to configure wire connections. Right-clicking on wires will enable or disable connection to other blocks."
-				""
-				"&9&lMortar:&r A crafting tool, used to grind various things down into dust form."
-				""
-				"&9&lKnife:&r A pretty mediocre weapon, better suited as - &oyou guessed it&r - a crafting tool!"
-				""
-				"&9&lSoft Mallet:&r A tool to toggle machine operation with a simple right-click."
-				"{@pagebreak}"
-				"There are a couple of other tools that are quite niche, but deserve a mention."
-				""
-				"&9&lCrowbar:&r A helpful tool that can remove covers from &aGregTech&r machines by right-clicking the side."
-				""
-				"&9&lScythe:&r A powerful farming tool that can automatically replant your crops in a large area. It's also a surprisingly good weapon!"
-				""
-				"&9&lPlunger:&r A tool to clear stuck fluids from GregTech&a machines."
-				"{@pagebreak}"
-				"&e&lNote:&r Take a couple of &eWrought Iron Ingots&r for your trouble. Better tool materials have to be earned."
-			]
-			icon: {
-				Count: 1
-				id: "gtceu:iron_screwdriver"
-				tag: {
-					Damage: 0
-					GT.Tool: {
-						DefaultEnchantments: [ ]
-					}
-				}
-			}
-			id: "5C3501DD3B4788FA"
-			rewards: [{
-				count: 2
-				id: "433F0ED89B586383"
-				item: "gtceu:wrought_iron_ingot"
-				type: "item"
-			}]
-			size: 0.75d
-			tasks: [
-				{
-					id: "4055931FAD6A5087"
-					item: {
-						Count: 1
-						id: "itemfilters:tag"
-						tag: {
-							value: "forge:tools/screwdrivers"
-						}
-					}
-					title: "Any Screwdriver!"
-					type: "item"
-				}
-				{
-					id: "0CB546DCA11BB335"
-					item: {
-						Count: 1
-						id: "itemfilters:tag"
-						tag: {
-							value: "forge:tools/wire_cutters"
-						}
-					}
-					title: "Any Wire Cutter!"
-					type: "item"
-				}
-				{
-					id: "4DF1C23D7DD1FAD6"
-					item: {
-						Count: 1
-						id: "itemfilters:tag"
-						tag: {
-							value: "forge:tools/mortars"
-						}
-					}
-					title: "Any Mortar!"
-					type: "item"
-				}
-				{
-					id: "397DD831CA0665E7"
-					item: {
-						Count: 1
-						id: "itemfilters:tag"
-						tag: {
-							value: "forge:tools/knives"
-						}
-					}
-					title: "Any Knife!"
-					type: "item"
-				}
-				{
-					id: "1BFE642ED0595A93"
-					item: {
-						Count: 1
-						id: "itemfilters:tag"
-						tag: {
-							value: "forge:tools/mallets"
-						}
-					}
-					title: "Any Soft Mallet!"
-					type: "item"
-				}
-			]
-			title: "More Tools"
-			x: 5.25d
-			y: -3.0d
-		}
-		{
-			dependencies: ["2001CB4968D3E0A2"]
-			description: [
-				"The &e&lCoke Oven&r will likely be your first &aGregTech&r multiblock. Congratulations!"
-				""
-				"It is used to make &aCoke&r from &eCoal&r, or &aCharcoal&r from &eWood&r, in addition to &dliquid Creosote&r as a &3bonus&r output."
-				""
-				"Take a look at the &6Multiblock Preview&r tab in EMI (press &dU&r over the controller block of any Multiblock!) to see the structure pattern."
-				"{@pagebreak}"
-				"&9Note:&r &lAny&r Brick block can be replaced with a &3Coke Oven Hatch&r. You can have up to five of them."
-				""
-				"The Hatch allows for automation - it'll &dauto-export&r both Fluid and Items! It also works for insertion into the Coke Oven (you can use Hoppers)."
-				""
-				"If the Coke Oven happens to fully fill up on &eCreosote&r that you are not using, break and replace the Coke Oven block. &3Automated fluid voiding&r is available later in the game."
-				""
-				"&lTip:&r A bucket of Creosote fuels a furnace for &c32&r items! Take full advantage of this to stop burning planks."
-				"{@pagebreak}"
-				"&l&3Lore:&r&o The concept of multiblocks is a modded Minecraft classic. Think of IC2's Nuclear Reactor, or Railcraft's Coke Oven - truly revolutionary at the time!&r"
-			]
-			icon: "gtceu:coke_oven"
-			id: "4946FC5BCA4CCA88"
-			min_required_dependencies: 1
-			rewards: [{
-				id: "60891A0DEF29E9A1"
-				item: "gtceu:exquisite_coke_gem"
-				random_bonus: 2
-				type: "item"
-			}]
-			shape: "gear"
-			size: 1.2d
-			subtitle: "Your first big project... hopefully"
-			tasks: [{
-				id: "3545479A7C09CDFC"
-				item: "gtceu:coke_oven"
-				type: "item"
-			}]
-			title: "Coke Oven"
-			x: 5.25d
-			y: -4.5d
-		}
-		{
-			dependencies: ["2001CB4968D3E0A2"]
-			description: [
-				"More resources are always nice. You're getting close to entering the &6age of Steam&r - Copper and Tin are required in many &6Steam Age&r machines, so check the ore tab to find out what veins they can be found in, and get mining!"
-				""
-				"If the different ore names are &bconfusing&r, you can tell which elements an ore holds at a glance by reading the &dmolecular formula&r in its tooltip. Copper is &oCu&r, Tin is &oSn&r, Iron is &oFe&r, and you can consult a &3periodic table&r for the rest. It's time to brush up on your chemistry - you'll need it for &llater&r."
-				""
-				"This quest can be completed with &9either metal&r, so you can claim a few ingots of the metal you're missing as the reward. It won't be enough on its own. Be sure to find a source of both soon, as a &a&ocertain&r&a Copper-Tin alloy&r will be needed to get through the &6Steam Age&r."
-			]
-			icon: "minecraft:copper_ingot"
-			id: "45969FFBF88F4FBB"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "2C28FA1A5275D24E"
-				table_id: 1702176335602373230L
-				type: "choice"
-			}]
-			size: 0.75d
-			subtitle: "Gather more resources!"
-			tasks: [{
-				count: 40L
-				id: "616556ECE4DB6103"
-				item: {
-					Count: 32
-					id: "itemfilters:or"
-					tag: {
-						items: [
-							{
-								Count: 1b
-								id: "minecraft:copper_ingot"
-							}
-							{
-								Count: 1b
-								id: "gtceu:tin_ingot"
-							}
-						]
-					}
-				}
-				title: "32 Copper or Tin"
-				type: "item"
-			}]
-			title: "Onwards to the Age of Bronze!"
-			x: 3.75d
-			y: -1.5d
-		}
-		{
-			dependencies: ["45969FFBF88F4FBB"]
-			description: [
-				"&6Bronze&r is an &2alloy&r of Copper and Tin. Grind down 3 parts Copper and 1 part Tin into dust, then combine and smelt them. If you are confused on how this is done, take a look at the &o\"&dMore Tools&r&o\"&r quest."
-				""
-				"Don't spend your entire supply of Copper and Tin on Bronze right now! You'll soon be able to get a better ratio for your Bronze."
-				""
-				"&6&lThe progression now continues in the Steam Age chapter.&r"
-				"{@pagebreak}"
-				"&l&3Lore:&r&o Bronze in real life is closer to a ratio of 7:1 for Copper to Tin. Here (and in most of modded Minecraft) this is &4not&f the case for the sake of game balance. There are a lot of things like this that need to be tweaked - &eno realism here&f."
-			]
-			icon: "gtceu:bronze_ingot"
-			id: "315DBB3B23F95E0D"
-			rewards: [{
-				count: 16
-				id: "5F229B651404DF0E"
-				item: "minecraft:clay_ball"
-				type: "item"
-			}]
-			shape: "gear"
-			size: 1.2d
-			subtitle: "Humanity's first alloy - and yours too!"
-			tasks: [{
-				count: 28L
-				id: "39AEA2923971A2B5"
-				item: "gtceu:bronze_ingot"
-				type: "item"
-			}]
-			title: "Bronze Age? No, &6Steam Age&r!"
-			x: 5.25d
-			y: -1.5d
-		}
-		{
-			dependencies: ["7DEB73FD649BDFB6"]
-			description: [
-				"The bucket recipe has been &d&lchanged.&r It now requires plates - &owahoo&r."
-				""
-				"Plates are used absolutely &beverywhere&r in &aGregTech&r. Combining two ingots with your new &9hammer&r in a crafting table will make a plate. This ratio is kind of &cexpensive,&r but better recipes for plates will come later."
-				""
-				"Take this &6Wooden Barrel&r full of &bWater&r as a reward. Huh... isn't that an odd reward? We just wanted to show you that all &aGTCEu&r tanks are portable."
-			]
-			icon: "minecraft:bucket"
-			id: "592BD683A48C2AA2"
-			rewards: [{
-				id: "68D4ECFA9AD5349A"
-				item: {
-					Count: 1
-					id: "gtceu:wood_drum"
-					tag: {
-						Fluid: {
-							Amount: 16000L
-							FluidName: "minecraft:water"
-						}
-					}
-				}
-				type: "item"
-			}]
-			shape: "rsquare"
-			size: 0.66d
-			subtitle: "#realism"
-			tasks: [{
-				id: "5DD165E4EB34C022"
-				item: "minecraft:bucket"
-				type: "item"
-			}]
-			title: "Greg has struck"
-			x: 2.25d
-			y: -1.5d
-		}
-		{
-			dependencies: ["0EAF2C5B5EB755C5"]
-			description: [
-				"You've already noticed Wood-to-Plank ratios are &cnerfed&r, and this is GregTech - charcoal smelting is &4&lnot possible&r in a Furnace either. You'll need to make a &d&lCoke Oven&r to get your grubby hands on some &6charcoal&r."
-				""
-				"Wooden planks still work as &6furnace fuel&r, but with only &c2&r per log by hand (4 with a Saw) you'll want Coal or Creosote soon."
-				""
-				"&8&oThere's no going back. Welcome to GregTech.&r"
-			]
-			icon: "minecraft:charcoal"
-			id: "36DD94945D5B4A80"
-			rewards: [{
-				count: 8
-				id: "5408859E43668198"
-				item: "minecraft:coal"
-				type: "item"
-			}]
-			shape: "rsquare"
-			size: 0.66d
-			subtitle: "Not here!"
-			tasks: [{
-				count: 56L
-				id: "3DF01E4FACBB1D53"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "minecraft:logs"
-					}
-				}
-				title: "We demand more logs."
-				type: "item"
-			}]
-			title: "Charcoal?"
-			x: 0.75d
-			y: -1.5d
-		}
-		{
-			dependencies: ["45969FFBF88F4FBB"]
+			dependencies: ["25289F9E8AE01C29"]
 			description: [
 				"Every mod in this pack has been &echosen and balanced&r around GregTech progression."
 				""
@@ -1266,11 +717,6 @@
 			]
 			icon: "minecraft:structure_void"
 			id: "1283B4D7B5D82193"
-			rewards: [{
-				id: "460EC827273306A5"
-				item: "storagedrawers:quantify_key"
-				type: "item"
-			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "Hand-picked and GregTech-gated"
@@ -1280,121 +726,7 @@
 				type: "checkmark"
 			}]
 			title: "What's in this pack?"
-			x: 2.25d
-			y: 0.0d
-		}
-		{
-			dependencies: ["45969FFBF88F4FBB"]
-			description: [
-				"Don't worry, these crafts are actually useful - you'll be required to make &ehundreds more&r of these components. It's good to start building the habit."
-				""
-				"It's generally wise to get familiar with the idea of &o\"&bbulk-crafting&r&o\"&r - if you need 1 plate, try making 8, etc. This means you'll have lots of these &dintermediates&r ready for future crafts. It might seem unreasonable to craft &astacks of rods&r or &ascrews&r especially this early on, but they will always end up being used, saving you a lot of micro-crafting in the future."
-				""
-				"If you needed &6any more&r convincing, take a peek at the &drewards&r for this quest."
-			]
-			icon: "minecraft:bone_meal"
-			id: "49A04E63F40D65C0"
-			rewards: [
-				{
-					count: 16
-					id: "6292C644EE1ACA59"
-					item: "minecraft:bone_meal"
-					type: "item"
-				}
-				{
-					count: 6
-					id: "380C42204033B5C4"
-					item: "minecraft:potato"
-					type: "item"
-				}
-				{
-					count: 32
-					id: "725FA988559A2A06"
-					item: "minecraft:sand"
-					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.66d
-			subtitle: "Put your micro-crafting talent to the task!"
-			tasks: [
-				{
-					count: 20L
-					id: "36052E42DE641787"
-					item: "gtceu:iron_bolt"
-					type: "item"
-				}
-				{
-					count: 10L
-					id: "63F1C7989ADF097F"
-					item: "gtceu:iron_plate"
-					type: "item"
-				}
-			]
-			title: "A Minor Test of Strength"
-			x: 3.75d
-			y: 0.0d
-		}
-		{
-			dependencies: ["45969FFBF88F4FBB"]
-			description: [
-				"Iron, Copper and Tin will only get you so far. &4Redstone&r and &bDiamond&r will occasionally be required during the &6Steam Age&r, whereas Nickel, Lead and Silver are also nice to have. All will come in handy &asoon enough&r."
-				""
-				"&o&8Consult the ore tab if you're struggling to find these materials!&r"
-			]
-			icon: "gtceu:silver_ingot"
-			id: "62212F2B51AC779E"
-			rewards: [
-				{
-					count: 32
-					id: "2C6F42288FF9B7DA"
-					item: "minecraft:sand"
-					type: "item"
-				}
-				{
-					count: 32
-					id: "5242721C19BCC092"
-					item: "minecraft:clay_ball"
-					type: "item"
-				}
-			]
-			shape: "rsquare"
-			size: 0.66d
-			subtitle: "Sometimes, you gotta be inefficient... to be efficient!"
-			tasks: [
-				{
-					count: 72L
-					id: "37A7D2DE2F82E529"
-					item: "minecraft:redstone"
-					type: "item"
-				}
-				{
-					count: 28L
-					id: "68684E4712C05221"
-					item: "gtceu:nickel_ingot"
-					type: "item"
-				}
-				{
-					count: 28L
-					id: "59AA0604B02D17EF"
-					item: "gtceu:lead_ingot"
-					type: "item"
-				}
-				{
-					count: 28L
-					id: "0384FDE2E9B1414F"
-					item: "gtceu:silver_ingot"
-					type: "item"
-				}
-				{
-					count: 10L
-					id: "46C1361E3C1678C4"
-					item: "minecraft:diamond"
-					type: "item"
-				}
-			]
-			title: "Early Investments"
-			x: 5.25d
+			x: 0.75d
 			y: 0.0d
 		}
 		{
@@ -1428,31 +760,8 @@
 			y: -1.5d
 		}
 		{
-			dependencies: ["2001CB4968D3E0A2"]
 			description: [
-				"Crafting can quickly get &etiresome&r. How about making use of your &2new saw&r to make this Crafting table?"
-				""
-				"It allows you to craft from adjacent inventories, making classic &aGregTech&r microcrafting so much less &4tedious&r."
-				""
-				"Saw the table again for a lower-profile Slab version."
-			]
-			icon: "craftingstation:crafting_station"
-			id: "411AB552514EA14C"
-			shape: "rsquare"
-			size: 0.66d
-			subtitle: "No, Tinkers' is not in this modpack"
-			tasks: [{
-				id: "30D40010C8E6E115"
-				item: "craftingstation:crafting_station"
-				type: "item"
-			}]
-			title: "Crafting Station"
-			x: 3.75d
-			y: -4.5d
-		}
-		{
-			description: [
-				"New to this updated pack is a &dGuides + More&r section. The information inside is available to view at any time, but whenever it becomes relevant, you will be &6directed towards it&r for some light reading."
+				"The &dGuides + More&r section starts with &6Playing Modern GT Lite&r, which covers everything this pack does differently. The tabs under it explain GregTech itself. The information inside is available to view at any time, but whenever it becomes relevant, you will be &6directed towards it&r for some light reading."
 				""
 				"The information found inside may interest you if you would like &amore of an insight&r into some of &bGTCEu's mechanics&r - and in some cases, is absolutely indispensable."
 				""
@@ -1484,12 +793,20 @@
 				"The logs also offer &duseful resources&r when processed in future."
 			]
 			id: "5193DD03C0742548"
-			rewards: [{
-				id: "4D70B6467A188FDD"
-				item: "gtceu:sticky_resin"
-				random_bonus: 3
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "4D70B6467A188FDD"
+					item: "gtceu:sticky_resin"
+					random_bonus: 3
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5A13E146E203C2EB"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "No, this isn't IC2"
@@ -1585,7 +902,353 @@
 			x: -2.25d
 			y: -2.25d
 		}
+		{
+			dependencies: ["25289F9E8AE01C29"]
+			description: [
+				"Gravel in this pack drops &cgravel&r. Every time. No amount of digging will change its mind."
+				""
+				"Put &e3 Gravel&r anywhere in your crafting grid to get &a1 Flint&r. It works in the 2x2 inventory grid, which matters, because the Crafting Table itself needs 2 Flint."
+				""
+				"You'll also want Flint for your first tools, Furnaces (3 each) and Chests, so grab a stack or two of Gravel while you're at the river."
+			]
+			id: "41273300235BC2CC"
+			rewards: [{
+				count: 2
+				id: "71EB123871EACDDD"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.75d
+			subtitle: "The real first tier"
+			tasks: [{
+				count: 8L
+				id: "168BF7EA0F5BE2DC"
+				item: "minecraft:flint"
+				type: "item"
+			}]
+			title: "Three Gravel, One Flint"
+			x: 0.75d
+			y: -1.5d
+		}
+		{
+			dependencies: ["41273300235BC2CC"]
+			description: [
+				"Wooden tools &ccan't be crafted&r here, so your first Pickaxe is a &aFlint&r one."
+				""
+				"It's better than it sounds. A Flint Pickaxe mines everything at the &7Stone&r level: Copper, Coal, Lead, Goethite, Pyrite, and the all-important &6Cassiterite Sand&r. The Axe fells whole trees."
+				""
+				"What it &cwon't&r mine is Iron Ore, Magnetite or anything shinier. The &6Stone Age&r tab has the full list of what needs which pickaxe."
+			]
+			id: "521ED07B6E75F692"
+			rewards: [
+				{
+					count: 4
+					id: "76DFF9ED9B9003FB"
+					item: "minecraft:apple"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "08344DABDA83FD6A"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 0.75d
+			subtitle: "Wood is for burning"
+			tasks: [
+				{
+					id: "2429FA59FC37CA9D"
+					item: {
+						Count: 1
+						id: "gtceu:flint_pickaxe"
+						tag: {
+							Damage: 0
+							GT.Tool: { }
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "41CD9BF22ECC4276"
+					item: {
+						Count: 1
+						id: "gtceu:flint_axe"
+						tag: {
+							Damage: 0
+							GT.Tool: { }
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "527E407315ADC5CF"
+					item: {
+						Count: 1
+						id: "gtceu:flint_shovel"
+						tag: {
+							Damage: 0
+							GT.Tool: { }
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "4EB9FE9FA0FE167E"
+					item: {
+						Count: 1
+						id: "gtceu:flint_sword"
+						tag: {
+							Damage: 0
+							GT.Tool: { }
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "334D3CED3BBF87EF"
+					item: {
+						Count: 1
+						id: "gtceu:flint_knife"
+						tag: {
+							Damage: 0
+							GT.Tool: { }
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "Flint It Is"
+			x: 2.25d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5193DD03C0742548"]
+			description: [
+				"Your first torches come from a tree: &eString&r, &eSticky Resin&r and a &eStick&r, stacked in a column, make &a2 Torches&r."
+				""
+				"Break natural &2Rubber Logs&r for Resin. Only about one in eight drops any, so clear a few trees."
+				""
+				"Once you find Coal it gets much better: &e3&r per Coal, and later &e5&r per Coke. Light up your base properly. &5Apotheosis&r mobs are not the polite kind."
+			]
+			id: "268AD9FD6CF96F50"
+			rewards: [
+				{
+					count: 4
+					id: "3809BCA58BDC7DF8"
+					item: "minecraft:string"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3A76B3DD3FB231B3"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 0.66d
+			subtitle: "Resin, string, stick"
+			tasks: [{
+				count: 16L
+				id: "4D1C4E25C2C6CA40"
+				item: "minecraft:torch"
+				type: "item"
+			}]
+			title: "Let There Be Light"
+			x: 2.25d
+			y: -4.5d
+		}
+		{
+			dependencies: ["521ED07B6E75F692"]
+			description: [
+				"Villages in this world have &cno beds&r to borrow, so you'll have to make your own."
+				""
+				"You need &e3 Carpets&r (2 Wool each by hand), &e3 Planks&r, &e2 Fences&r and a &eSoft Mallet&r. A wooden mallet is fine."
+				""
+				"It's a proper little project for day one, and it skips a night full of things that want you dead. Worth it."
+			]
+			id: "2E38C1A4ACDCD849"
+			rewards: [
+				{
+					count: 2
+					id: "10E1F093F724ED09"
+					item: "minecraft:white_wool"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "07FE506BAAAAA645"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 0.66d
+			subtitle: "Eight hours of not being chased"
+			tasks: [{
+				icon: "minecraft:white_bed"
+				id: "7A869F5BDD720EA9"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "minecraft:beds"
+					}
+				}
+				title: "Any Bed"
+				type: "item"
+			}]
+			title: "A Place to Sleep"
+			x: 2.25d
+			y: -3.0d
+		}
+		{
+			dependencies: ["0EAF2C5B5EB755C5"]
+			description: [
+				"&dSpice of Life&r is watching your diet. Eat the same thing over and over and it fills you &cless and less&r, so keep two or three kinds of food on you."
+				""
+				"Bread won't save you yet: three Wheat no longer makes a loaf, it has to be baked from &eDough&r. For now, cook meat and fish, and pick fruit from the wild trees and gardens around you."
+				""
+				"A real kitchen shows up in the &6Stone Age&r tab."
+			]
+			id: "07037F2F2FE66737"
+			rewards: [
+				{
+					count: 8
+					id: "183B91F3C2847730"
+					item: "minecraft:wheat_seeds"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6434A1128ACB74B6"
+					item: "minecraft:carrot"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6464F682AF3D170B"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 0.66d
+			subtitle: "Variety is not optional"
+			tasks: [{
+				count: 16L
+				icon: "minecraft:cooked_beef"
+				id: "3988DE1210F64D8A"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "minecraft:cooked_beef"
+							}
+							{
+								Count: 1b
+								id: "minecraft:cooked_porkchop"
+							}
+							{
+								Count: 1b
+								id: "minecraft:cooked_chicken"
+							}
+							{
+								Count: 1b
+								id: "minecraft:cooked_mutton"
+							}
+							{
+								Count: 1b
+								id: "minecraft:cooked_rabbit"
+							}
+							{
+								Count: 1b
+								id: "minecraft:cooked_cod"
+							}
+							{
+								Count: 1b
+								id: "minecraft:cooked_salmon"
+							}
+							{
+								Count: 1b
+								id: "minecraft:baked_potato"
+							}
+						]
+					}
+				}
+				title: "16 cooked food of any kind"
+				type: "item"
+			}]
+			title: "Something to Chew On"
+			x: 0.75d
+			y: -3.0d
+		}
+		{
+			dependencies: ["25289F9E8AE01C29"]
+			description: [
+				"Most quests with real work in them pay &6MGT Coins&r. The harder the tier, the more you get."
+				""
+				"Spend them in the &6Coin Exchange&r tab. It sells more of things &eyou've already made&r: motors, pumps, circuits, plates, raw materials. Each trade unlocks once you've crafted that item yourself, and you can repeat it as often as you can pay."
+				"{@pagebreak}"
+				"&lThe one reward rule&r"
+				"No quest hands you a component you haven't crafted yet. The first one is always yours to earn. After that, some quests let you &epick&r between extra copies and a &dCrate&r."
+				""
+				"&dCrates&r hold raw materials, food and a few coins from tiers you've already cleared. Right-click to open one."
+			]
+			hide_dependency_lines: true
+			id: "290BD61462DCEF98"
+			rewards: [{
+				count: 4
+				id: "2DF47CD591A7E8C4"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 0.75d
+			subtitle: "Payday, GregTech style"
+			tasks: [{
+				id: "38D0E08368917B87"
+				title: "Show me the money"
+				type: "checkmark"
+			}]
+			title: "Coins and Crates"
+			x: -2.25d
+			y: 1.5d
+		}
+		{
+			dependencies: ["25289F9E8AE01C29"]
+			description: [
+				"Two water sources side by side &cdon't&r make a third one in this pack. Every bucket you take is gone for good."
+				""
+				"So build near an ocean or a river, and don't drain the pond by your farm. One source still waters crops up to 4 blocks away."
+				""
+				"Later on, the &6Primitive Water Pump&r in the Steam Age gives you a steady supply, and a proper pump follows in LV."
+			]
+			hide_dependency_lines: true
+			icon: "minecraft:water_bucket"
+			id: "243B24ED9C77D321"
+			shape: "circle"
+			size: 0.75d
+			subtitle: "No infinite 2x2 here"
+			tasks: [{
+				id: "38DC2EA668841BB3"
+				title: "I'll look after my bucket"
+				type: "checkmark"
+			}]
+			title: "Water Runs Out"
+			x: -0.75d
+			y: 1.5d
+		}
 	]
-	subtitle: ["Welcome to &6GTCP&r! Glad to have you here."]
-	title: "Introduction"
+	subtitle: ["Welcome to &6Modern GT Lite&r! Glad to have you here."]
+	title: "Getting Started"
 }

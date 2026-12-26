@@ -1,0 +1,17 @@
+{
+	id: "523EDFFB70B6C5EA"
+	loot_size: 1
+	order_index: 51
+	rewards: [
+		{
+			count: 2
+			item: "gtceu:lv_electric_motor"
+		}
+		{
+			count: 16
+			item: "minecraft:copper_ingot"
+		}
+	]
+	title: "Motors or Copper"
+	use_title: true
+}

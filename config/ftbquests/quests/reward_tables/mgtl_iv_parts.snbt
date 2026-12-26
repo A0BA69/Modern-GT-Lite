@@ -1,0 +1,22 @@
+{
+	id: "03DE4ED60ADE7B95"
+	loot_size: 1
+	order_index: 41
+	rewards: [
+		{
+			count: 2
+			item: "gtceu:iv_electric_motor"
+		}
+		{
+			item: "gtceu:iv_electric_pump"
+		}
+		{
+			item: "gtceu:iv_robot_arm"
+		}
+		{
+			item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_iv" } }
+		}
+	]
+	title: "IV Parts"
+	use_title: true
+}

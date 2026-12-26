@@ -1,0 +1,28 @@
+{
+	id: "244A6A332846043B"
+	loot_size: 1
+	order_index: 24
+	rewards: [
+		{
+			count: 4
+			item: "gtceu:lv_electric_motor"
+		}
+		{
+			count: 2
+			item: "gtceu:lv_electric_pump"
+		}
+		{
+			count: 2
+			item: "gtceu:lv_electric_piston"
+		}
+		{
+			count: 2
+			item: "gtceu:lv_conveyor_module"
+		}
+		{
+			item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_lv" } }
+		}
+	]
+	title: "LV Parts"
+	use_title: true
+}

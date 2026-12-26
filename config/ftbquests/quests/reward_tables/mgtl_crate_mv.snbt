@@ -1,0 +1,72 @@
+{
+	icon: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_mv" } }
+	id: "6D1C1B79E831B0E4"
+	loot_crate: {
+		color: 5636095
+		drops: { boss: 0, monster: 0, passive: 0 }
+		glow: false
+		item_name: "MV Crate"
+		string_id: "mgtl_mv"
+	}
+	loot_size: 3
+	order_index: 13
+	rewards: [
+		{
+			count: 16
+			item: "gtceu:raw_tin"
+			weight: 4.0f
+		}
+		{
+			count: 12
+			item: "gtceu:raw_nickel"
+			weight: 4.0f
+		}
+		{
+			count: 8
+			item: "gtceu:raw_galena"
+			weight: 3.0f
+		}
+		{
+			count: 8
+			item: "gtceu:raw_green_sapphire"
+			weight: 3.0f
+		}
+		{
+			count: 8
+			item: "gtceu:raw_ruby"
+			weight: 3.0f
+		}
+		{
+			count: 16
+			item: "minecraft:redstone"
+			weight: 4.0f
+		}
+		{
+			count: 8
+			item: "gtceu:certus_quartz_gem"
+			weight: 3.0f
+		}
+		{
+			count: 2
+			item: "minecraft:diamond"
+			weight: 1.0f
+		}
+		{
+			count: 8
+			item: "gtceu:steel_ingot"
+			weight: 3.0f
+		}
+		{
+			count: 6
+			item: "minecraft:golden_carrot"
+			weight: 2.0f
+		}
+		{
+			count: 12
+			item: "kubejs:mgt_coin"
+			weight: 2.0f
+		}
+	]
+	title: "MV Crate"
+	use_title: true
+}

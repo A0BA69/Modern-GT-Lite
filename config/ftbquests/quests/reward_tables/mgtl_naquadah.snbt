@@ -1,0 +1,16 @@
+{
+	id: "2A37788847A6759A"
+	loot_size: 1
+	order_index: 45
+	rewards: [
+		{
+			count: 4
+			item: "gtceu:naquadah_ingot"
+		}
+		{
+			item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_iv" } }
+		}
+	]
+	title: "Naquadah or a Crate"
+	use_title: true
+}

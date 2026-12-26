@@ -1,0 +1,34 @@
+{
+	id: "338E24AAD8A77085"
+	loot_size: 1
+	order_index: 57
+	rewards: [
+		{
+			count: 2
+			item: "gtceu:ev_electric_motor"
+		}
+		{
+			item: "gtceu:ev_electric_piston"
+		}
+		{
+			item: "gtceu:ev_electric_pump"
+		}
+		{
+			item: "gtceu:ev_conveyor_module"
+		}
+		{
+			item: "gtceu:ev_robot_arm"
+		}
+		{
+			item: "gtceu:ev_emitter"
+		}
+		{
+			item: "gtceu:ev_sensor"
+		}
+		{
+			item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_ev" } }
+		}
+	]
+	title: "First EV Parts"
+	use_title: true
+}

@@ -5,7 +5,7 @@
 	group: "693226878D58638A"
 	icon: "gtceu:iv_electric_motor"
 	id: "32EF20533F323E02"
-	order_index: 5
+	order_index: 6
 	quest_links: [{
 		id: "050247AED8C803F9"
 		linked_quest: "30A6EDDF25A5E5F8"
@@ -23,6 +23,12 @@
 			description: ["This Superconductor will be required for progression during &dLuV&r... when you delve deeper into &bResearch&r."]
 			icon: "gtceu:samarium_iron_arsenic_oxide_double_wire"
 			id: "52D952ADBEB67454"
+			rewards: [{
+				count: 14
+				id: "5F1A4F651737E0BE"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "So you're telling me an Ivy conducted this Super?"
 			tasks: [{
@@ -52,6 +58,12 @@
 				"&l&3Lore:&r&o Rare Earth Elements (REE) contain a lot more metals than these, but we're struggling as is to give them use."
 			]
 			id: "300348B1238BCB9A"
+			rewards: [{
+				count: 14
+				id: "109F85C6CD978F6C"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "It's got \"rare\" in the name... oh no."
 			tasks: [{
@@ -81,10 +93,19 @@
 			]
 			icon: "gtceu:hssg_coil_block"
 			id: "7A1E3C3A2D699C5B"
+			rewards: [{
+				count: 14
+				id: "4E7F569B9CEF2BA2"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "Approaching solar temperatures"
 			tasks: [{
-				icon: { Count: 16, id: "gtceu:hssg_coil_block" }
+				icon: {
+					Count: 16
+					id: "gtceu:hssg_coil_block"
+				}
 				id: "544762609C1B9613"
 				item: "gtceu:hssg_coil_block"
 				type: "item"
@@ -104,6 +125,12 @@
 			]
 			hide_dependency_lines: true
 			id: "1776FA1F3255731E"
+			rewards: [{
+				count: 14
+				id: "2FD84C017A5099B1"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "This time, we're going at HIGH speed!"
 			tasks: [{
@@ -125,6 +152,12 @@
 				"This alloy has great durability and damage property for tools. It has the best Power multiplier (until Neutronium!) as a &dRotor&r for &3Large Turbines&r, though it's slightly less efficient than &aHSS-S&r."
 			]
 			id: "1783D89CE81C8E2E"
+			rewards: [{
+				count: 14
+				id: "18031BB3CA6B5801"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "Turbine Upgrade, perhaps?"
@@ -163,6 +196,12 @@
 				"&oThe GT:NH team eventually decided to rework the ECE among other power options... phew!"
 			]
 			id: "466AC4DD902115EF"
+			rewards: [{
+				count: 14
+				id: "019E16AAD183611B"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "The ultimate Combustion generator!"
@@ -190,6 +229,12 @@
 			]
 			icon: "gtceu:polybenzimidazole_plate"
 			id: "7CFC112B8F460549"
+			rewards: [{
+				count: 14
+				id: "350DB181050A34A6"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "GTCEu's toughest polymer!"
 			tasks: [
@@ -223,6 +268,12 @@
 			]
 			icon: "gtceu:advanced_smd_transistor"
 			id: "195E5BFDE4C5A0DE"
+			rewards: [{
+				count: 14
+				id: "7533FD3F498D738F"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			tasks: [
 				{
@@ -271,6 +322,12 @@
 			]
 			icon: "gtceu:iv_assembler"
 			id: "5CA86A333670A55C"
+			rewards: [{
+				count: 14
+				id: "6B955A109DE6D3C3"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			tasks: [
 				{
@@ -337,6 +394,12 @@
 				"&9Note:&r &dPolyvinyl Acetate&r (required for the Glass) can also be used for &aGlue&r!"
 			]
 			id: "12B4423F055BFBF5"
+			rewards: [{
+				count: 14
+				id: "36CE5E0A2EDCA664"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "Another Polymer Rises From The Darkness"
 			tasks: [{
@@ -361,6 +424,12 @@
 				"This alloy has a great mining speed, which translates into extremely good &6efficiency&r when used as a &dRotor&r in &3Large Turbines&r."
 			]
 			id: "3A7491323AC5C70C"
+			rewards: [{
+				count: 14
+				id: "485FE809F7EB6220"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "We made this one up"
 			tasks: [{
@@ -385,6 +454,12 @@
 			]
 			icon: "gtceu:indium_dust"
 			id: "0F192D1F44B9B599"
+			rewards: [{
+				count: 14
+				id: "3A7714E7DDB21C60"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "Superconductor Supreme"
 			tasks: [{
@@ -412,6 +487,12 @@
 				"If you wish to automate your LCR with patterns, circle back to the P2P Tunnel Quest for more information."
 			]
 			id: "0425179329ED1B72"
+			rewards: [{
+				count: 14
+				id: "57BBED0A89517E91"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			tasks: [{
 				id: "3550E45267942DE8"
@@ -433,6 +514,20 @@
 			]
 			icon: "gtceu:iv_electric_motor"
 			id: "01AB252C72B565FE"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "42087E721085D9B7"
+					table_id: 4444489186721865945L
+					type: "choice"
+				}
+				{
+					count: 14
+					id: "0BCC79F25EBCB314"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "...and if you disagree, you'll see the light soon enough"
@@ -493,6 +588,12 @@
 				"The next Quest will kick things off!"
 			]
 			id: "05003665368F5A57"
+			rewards: [{
+				count: 14
+				id: "4D37992697ABBDAD"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "No more being Ore-poor!"
 			tasks: [{
@@ -547,6 +648,19 @@
 				"&6This quest unlocks two new tutorials on the Assembly Line and Research in the &lTips and Tricks&r&6 tab - check them out to learn more!&r"
 			]
 			id: "77B7B1EDD19831E0"
+			rewards: [
+				{
+					id: "12FC843DE9D97346"
+					item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_iv" } }
+					type: "item"
+				}
+				{
+					count: 32
+					id: "6D861FA5EF11A3D8"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "gear"
 			size: 1.3d
 			subtitle: "AKA the \"Assline\""
@@ -576,6 +690,12 @@
 			]
 			icon: "gtceu:lapotronic_energy_orb"
 			id: "5B07279B08BF8DDE"
+			rewards: [{
+				count: 14
+				id: "0D790888D2AF358F"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "It's amazing!"
 			tasks: [
@@ -599,6 +719,20 @@
 			dependencies: ["145F71A817C5996E"]
 			description: ["The &aZPM Mainframe&r is used to make the &3LuV Circuit Assembler&r (of course), but also allows you to step into &3Fusion&r."]
 			id: "327C3E02CD751453"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1768535C668A9840"
+					table_id: 2775465892853747L
+					type: "choice"
+				}
+				{
+					count: 14
+					id: "147C1E7E20547666"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			size: 0.75d
 			subtitle: "Zero Point Module is (almost) mine!"
 			tasks: [{
@@ -628,6 +762,12 @@
 			]
 			icon: "minecraft:nether_star"
 			id: "6B128610C7D2825D"
+			rewards: [{
+				count: 14
+				id: "2AA6219D1A169425"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "Jump Up, Superstar"
 			tasks: [
@@ -671,6 +811,12 @@
 			]
 			icon: "gtceu:iridium_ingot"
 			id: "216E5A3574AC08BF"
+			rewards: [{
+				count: 14
+				id: "2DDC8D0BC27BCB3A"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			tasks: [
 				{
@@ -707,12 +853,20 @@
 				"If your power generation relies on &3Large Turbines&r, you can pick up the &3LuV Rotor Holder&r."
 			]
 			id: "4F6E351C5F676618"
-			rewards: [{
-				id: "02E9F7E9FF906F4E"
-				item: "gtceu:rhodium_dust"
-				random_bonus: 3
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "02E9F7E9FF906F4E"
+					item: "gtceu:rhodium_dust"
+					random_bonus: 3
+					type: "item"
+				}
+				{
+					count: 32
+					id: "2B95B669B4D47267"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "gear"
 			size: 1.3d
 			subtitle: "The main &dLuV&r material"
@@ -734,6 +888,12 @@
 				"It's an optional upgrade - one you might not even need!"
 			]
 			id: "07906458E1A15683"
+			rewards: [{
+				count: 14
+				id: "71FC7A6A50B75D5C"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			tasks: [{
@@ -759,6 +919,12 @@
 				"You can also use &9Substation Hatches&r to transmit many more amps. These hatches only work in Substations, and do not work in regular multiblocks."
 			]
 			id: "04E9D2F484702965"
+			rewards: [{
+				count: 14
+				id: "4A11C5E781FA4470"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "Centralised power, at last"
 			tasks: [{
@@ -782,6 +948,12 @@
 				"&aQubit CPUs&r are used in the production of &1Quantum&r Processors."
 			]
 			id: "225F57C95C6D7650"
+			rewards: [{
+				count: 14
+				id: "191E5F0A1F62DF1D"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "This actually has no relation to Quantum"
 			tasks: [{
@@ -808,6 +980,12 @@
 				"This also unlocks the &6best recipe&r for &dMV Circuits&r."
 			]
 			id: "2BB16260A76718B8"
+			rewards: [{
+				count: 14
+				id: "756F510C764889AD"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			tasks: [{
 				id: "230762F7951EB866"
@@ -830,6 +1008,12 @@
 				"&9-&r One &3LCR&r should be making both the &acoated Boards&r and the &aempty Circuit Boards&r to make future &ecrafting requests&r with AE2 extremely easy. Keeping an Input Hatch full of Sulfuric Acid shouldn't be a problem, either."
 			]
 			id: "0988B5FB795FF7DA"
+			rewards: [{
+				count: 14
+				id: "75C49D94FEC5D86E"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			tasks: [{
 				id: "4EB5F93570DAE79B"
@@ -854,6 +1038,12 @@
 				"Doing so will require &9PBI&r... and Alloys that require &aHSS-G Coils&r in your EBF."
 			]
 			id: "49C1D61741AA288E"
+			rewards: [{
+				count: 14
+				id: "2B65F1894F86C9A4"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "Quantum Processing"
 			tasks: [{
@@ -877,6 +1067,12 @@
 				"Automating it may be a big hit to your resources, but you can safely batch craft using an overclocked &3Large Chemical Reactor&r."
 			]
 			id: "1B520580219AFAE9"
+			rewards: [{
+				count: 14
+				id: "759F2545D6EA9F33"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "Honey, where are my Microverse Projectors?"
@@ -899,6 +1095,12 @@
 				"&8Anyone in favor of this getting reworked?"
 			]
 			id: "0338C9219DC2F819"
+			rewards: [{
+				count: 14
+				id: "3B2A868862950EB5"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "The biggest upgrade you've ever seen"
 			tasks: [{
@@ -914,6 +1116,12 @@
 			dependencies: ["698B5F65F2DE4439"]
 			description: ["Good news for any mainframe haters out there - &dLuV&r Circuits that aren't mainframes!"]
 			id: "145F71A817C5996E"
+			rewards: [{
+				count: 14
+				id: "60D389795DAE5987"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "Spread the LuV"
 			tasks: [{
@@ -933,6 +1141,12 @@
 				"Your march through &9IV&r continues. Stay strong, soldier."
 			]
 			id: "698B5F65F2DE4439"
+			rewards: [{
+				count: 14
+				id: "6C8483B071B577F4"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "IV, but it's green now"
 			tasks: [{
@@ -958,6 +1172,12 @@
 			]
 			icon: "gtceu:iv_energy_input_hatch"
 			id: "48DEABA155605D23"
+			rewards: [{
+				count: 14
+				id: "3C1B9CB3B1DD6E55"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "This is second nature at this point"
@@ -995,6 +1215,12 @@
 			]
 			icon: "gtceu:iv_cutter"
 			id: "7CC40BDAA803D044"
+			rewards: [{
+				count: 14
+				id: "00A117ACBD803015"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			tasks: [
 				{
@@ -1034,6 +1260,12 @@
 				}
 			}
 			id: "2EFC07A4615B8B12"
+			rewards: [{
+				count: 14
+				id: "3CC7B3C805358D52"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.75d
 			subtitle: "No, we didn't trademark this one"
@@ -1104,6 +1336,12 @@
 				}
 			}
 			id: "502836411CA028B9"
+			rewards: [{
+				count: 14
+				id: "619D4ABACD3432E8"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "circle"
 			size: 0.5d
 			subtitle: "Life would be boring without silly quests..."
@@ -1127,6 +1365,197 @@
 			title: "The Mallet to End All Other Mallets"
 			x: -1.6492346938775455d
 			y: 3.7466326530612264d
+		}
+		{
+			dependencies: [
+				"30A6EDDF25A5E5F8"
+				"14D277A164202FF8"
+			]
+			description: ["Tungstensteel hulls with Platinum cables. Expensive, heavy, and there's an &3Assembly Line&r at the end of this road that makes them look cheap."]
+			hide_dependency_lines: true
+			id: "0EEAAF28BDF2BC91"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "48C4EC0A068C1109"
+					table_id: 9175590214040750442L
+					type: "choice"
+				}
+				{
+					count: 14
+					id: "379CAC1F8570BFA4"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 0.75d
+			subtitle: "Loud and insane"
+			tasks: [{
+				count: 2L
+				id: "502D83C29E2A224F"
+				item: "gtceu:iv_machine_hull"
+				type: "item"
+			}]
+			title: "Hullabaloo"
+			x: -0.75d
+			y: 7.2d
+		}
+		{
+			dependencies: ["01AB252C72B565FE"]
+			description: [
+				"The last generation of components you build in a normal Assembler. LuV motors come off the &3Assembly Line&r with a fluid bill attached."
+				""
+				"Stock up. IV parts are ingredients for LuV parts, so nothing here goes to waste."
+			]
+			hide_dependency_lines: true
+			icon: "gtceu:iv_electric_motor"
+			id: "7016A5FA001A85BB"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4AB5620FD932DEFB"
+					table_id: 278746908155870101L
+					type: "choice"
+				}
+				{
+					count: 32
+					id: "3B8D0ADF64719826"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 0.9d
+			subtitle: "The last easy ones"
+			tasks: [
+				{
+					count: 8L
+					id: "2EEC48839053BE7B"
+					item: "gtceu:iv_electric_motor"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "4E683AD5E9501951"
+					item: "gtceu:iv_electric_pump"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "710F68693B516DD8"
+					item: "gtceu:iv_robot_arm"
+					type: "item"
+				}
+			]
+			title: "Motor City V"
+			x: 0.375d
+			y: 7.2d
+		}
+		{
+			dependencies: ["1776FA1F3255731E"]
+			description: [
+				"Sixteen Coil Blocks at eight ingots' worth of wire each. You can do the maths, or you can start the line now and not look."
+				""
+				"HSS-G also feeds HSS-E and HSS-S later on, so don't switch it off once the coils are up."
+			]
+			hide_dependency_lines: true
+			id: "33112049780E3B6F"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "45FCE3AB8C811054"
+					table_id: 6968952141332787634L
+					type: "choice"
+				}
+				{
+					count: 14
+					id: "7E0EFAD91EB9B93D"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 0.75d
+			subtitle: "High speed, low patience"
+			tasks: [{
+				count: 20L
+				id: "2985A21003F4F7BA"
+				item: "gtceu:hssg_ingot"
+				type: "item"
+			}]
+			title: "Need for Speed Steel"
+			x: 1.5d
+			y: 7.2d
+		}
+		{
+			dependencies: ["216E5A3574AC08BF"]
+			description: [
+				"Hundreds of ores in, a pocketful of ingots out. That's &9Iridium&r and &bOsmium&r."
+				""
+				"Both go into &9Osmiridium&r and &7HSS-S&r, and everything in LuV is waiting behind those two. If the numbers look tiny, scale the front of the Platinum line and not the end of it."
+			]
+			hide_dependency_lines: true
+			icon: "gtceu:iridium_ingot"
+			id: "55C45672CB04D28A"
+			rewards: [{
+				count: 14
+				id: "1AAB8CAD10D0C1B5"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.75d
+			subtitle: "Worth the sludge"
+			tasks: [
+				{
+					count: 8L
+					id: "6947263D50D7C30F"
+					item: "gtceu:iridium_ingot"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "6A1382E5F7738DAD"
+					item: "gtceu:osmium_ingot"
+					type: "item"
+				}
+			]
+			title: "The Rarest of Them All"
+			x: 2.625d
+			y: 7.2d
+		}
+		{
+			dependencies: [
+				"5DFE9CBF2E8E1F63"
+				"225F57C95C6D7650"
+				"14D277A164202FF8"
+			]
+			description: [
+				"A Qubit CPU, an IV circuit and three 64k components, for a quarter of a million bytes."
+				""
+				"You don't need it. You want it. That's allowed."
+			]
+			hide_dependency_lines: true
+			id: "0C738FB5304F3B5B"
+			optional: true
+			rewards: [{
+				count: 14
+				id: "2D65B2622D4A8A7F"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 0.66d
+			subtitle: "Where does it all go?"
+			tasks: [{
+				id: "0A24F0103D425C47"
+				item: "ae2:cell_component_256k"
+				type: "item"
+			}]
+			title: "Quantum of Storage"
+			x: 3.75d
+			y: 7.2d
 		}
 	]
 	subtitle: ["Automate everything and learn how to assemble"]

@@ -9,7 +9,7 @@ Pam's HarvestCraft 2, Apotheosis) woven into GregTech's voltage tiers instead of
 
 > **Status:** in active development. A new major version (2.0, 3.0, ...) means start a new world.
 
-**[Download](../../releases/latest)** · **[Changelog](../../releases)** · **[Report a bug](../../issues/new/choose)** · **[Known issues](../../issues)** · **[GregTech wiki](https://gregtechceu.github.io/gregtech-modern/)**
+**[Download](../../releases/latest)** · **[Changelog](../../releases)** · **[Report a bug](../../issues/new/choose)** · **[Known issues](../../issues)** · **[GregTech wiki](https://gregtechceu.github.io/GregTech-Modern/1.20.1/)**
 
 ## Playing
 

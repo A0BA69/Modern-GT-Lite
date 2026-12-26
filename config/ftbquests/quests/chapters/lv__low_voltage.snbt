@@ -5,7 +5,7 @@
 	group: "693226878D58638A"
 	icon: "gtceu:lv_electric_motor"
 	id: "7D50771C3FE033D7"
-	order_index: 1
+	order_index: 2
 	quest_links: [{
 		id: "376725077649D2CC"
 		linked_quest: "5A8F0124E07D5025"
@@ -26,7 +26,12 @@
 				"&9-&r &dKeep Exact&r will make sure the exact amount of Fluid in the attached machine is being kept."
 			]
 			id: "47D4545452F05E37"
-			rewards: []
+			rewards: [{
+				count: 6
+				id: "5BFD85B974624996"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "A cover!"
@@ -50,7 +55,20 @@
 				"&l&3Lore:&r&o GregTech 5 had blocks such as the Buffer, Filter and Type Filter to allow fine control over items. In GTCE it's all been replaced by the almighty Robot Arm and various Filter Covers. Much more compact!"
 			]
 			id: "3DE7A2B91CFF48F6"
-			rewards: []
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0826DD4AB70CAE23"
+					table_id: 8657006032949309695L
+					type: "choice"
+				}
+				{
+					count: 6
+					id: "1177D3C071446228"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "You're going to hate making these"
@@ -72,12 +90,20 @@
 				"They can also accept various &9Item Filters&r."
 			]
 			id: "288CE4AA4C5AA8BF"
-			rewards: [{
-				id: "16807937144E5F61"
-				item: "gtceu:rubber_nugget"
-				random_bonus: 7
-				type: "item"
-			}]
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "233E20FE2D1FF456"
+					table_id: 4669188026884303849L
+					type: "choice"
+				}
+				{
+					count: 6
+					id: "187829ECDAFFD38E"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "A crafting component, but also a cover!"
@@ -97,7 +123,20 @@
 				"It can accept a &9Fluid Filter&r."
 			]
 			id: "2F7617C0C4B330DE"
-			rewards: []
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "00E2EB22FD9EAD73"
+					table_id: 2745506612052865236L
+					type: "choice"
+				}
+				{
+					count: 6
+					id: "14804CCF7CC513AC"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "A crafting component, but also a cover!"
@@ -117,12 +156,20 @@
 				"One of the more intricate crafting components, as it's made using a motor."
 			]
 			id: "38993B4697B0E16C"
-			rewards: [{
-				count: 2
-				id: "05D8932AEED073F8"
-				item: "gtceu:small_steel_gear"
-				type: "item"
-			}]
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "56C5D863994ABCDF"
+					table_id: 1588991973988805732L
+					type: "choice"
+				}
+				{
+					count: 6
+					id: "747DF6007BE06B6C"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "A crafting component - did you expect anything fancier?"
@@ -151,6 +198,12 @@
 				"This is because of the &9Amperage&r mechanic... but that will be explained later so you can enjoy playing. Don't worry!"
 			]
 			id: "6E186F9C57155BFA"
+			rewards: [{
+				count: 6
+				id: "7C7F929F51C835D8"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "You must construct more turbines"
 			tasks: [{
@@ -172,6 +225,12 @@
 				"&6This quest unlocks a new tutorial on Amperage in the &lTips and Tricks&r&6 tab - check it out to learn more!&r"
 			]
 			id: "7B0FF43022F6C2EC"
+			rewards: [{
+				count: 6
+				id: "69D7D46819105502"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "Amps and You: a how-to"
@@ -195,19 +254,27 @@
 				""
 				"&aAluminium&r is the main ingredient for &bMV&r machinery. Check &8aa&7aa&raall the way to the other side for the &2Sapphire Quest&r if you haven't acquired any &aAluminium Dust&r yet."
 				""
-				"Once you setup an &3MV Electrolyzer&r, you can get &aAluminium&r through many other ores. All of this quest's rewards bear &aAluminium&r, so keep an eye out for them when mining."
+				"Once you setup an &3MV Electrolyzer&r, you can get &aAluminium&r through many other ores. &aBauxite&r in the End is the big one, and &cRuby&r, &9Sapphire&r and &2Green Sapphire&r will do until then."
 				""
 				"The process of smelting Aluminium can be cut down by about a third with &9Nitrogen&r, which is obtained by centrifuging &9Air&r from a &3Gas Collector&r."
 				""
 				"&6You will still need MV Circuits in order to make MV machines!&r"
 			]
 			id: "7567E885B7166603"
-			rewards: [{
-				count: 2
-				id: "19987707822BC176"
-				item: "gtceu:aluminium_dust"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 2
+					id: "19987707822BC176"
+					item: "gtceu:aluminium_dust"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "0EE375C3FBB77CAC"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "gear"
 			size: 1.5d
 			subtitle: "We're basically in MV now, right?"
@@ -230,6 +297,20 @@
 			]
 			icon: "gtceu:battery_alloy_ingot"
 			id: "6D9D54FAB21EC086"
+			rewards: [
+				{
+					count: 8
+					id: "7A7650BB38147290"
+					item: "gtceu:raw_nickel"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "3865BF76367892A5"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "Batteries are great!"
@@ -265,11 +346,20 @@
 				"Where they shine is the fact that they &6accept Covers&r, making them perfect candidates for buffers in automation."
 			]
 			id: "7CCC1BDDE0C67F16"
-			rewards: [{
-				id: "1CADDD995C2DD509"
-				item: "ae2:sky_stone_chest"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 2
+					id: "7C705E2096013BA1"
+					item: "gtceu:steel_ingot"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "2A2B39C87A586118"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "Earlygame buffering"
@@ -307,11 +397,6 @@
 			]
 			icon: "gtceu:storage_cover"
 			id: "1C767009F505A813"
-			rewards: [{
-				id: "7A6A74FF4B058BA3"
-				item: "gtceu:storage_cover"
-				type: "item"
-			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "Extra utility without taking up blockspace!"
@@ -372,12 +457,20 @@
 				"With this machine safely crafted - welcome to the age of all things electric!"
 			]
 			id: "32EA7E81885C8E87"
-			rewards: [{
-				count: 4
-				id: "2B736C4992CDC8D1"
-				item: "gtceu:copper_single_wire"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 4
+					id: "2B736C4992CDC8D1"
+					item: "gtceu:copper_single_wire"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "6C479FE9E778794D"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			size: 0.75d
 			subtitle: "No more painful wires!"
 			tasks: [{
@@ -397,12 +490,20 @@
 				"This unlocks the ability to convert one &6Ingot into one Plate&r, which is a better ratio than the Forge Hammer."
 			]
 			id: "10ECB471A77F5136"
-			rewards: [{
-				count: 2
-				id: "6DF60970CB48982D"
-				item: "gtceu:steel_plate"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 2
+					id: "6DF60970CB48982D"
+					item: "gtceu:steel_plate"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "3A8D7F3A6CFC1195"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			size: 0.75d
 			subtitle: "The Bender bends!"
 			tasks: [{
@@ -424,12 +525,20 @@
 				"&l&3Lore:&r &oThe GT6 Lathe acts like GTm's lathe, but Bolts lathe into one Screw and 1/72 of a pile of Dust. Disgusting!"
 			]
 			id: "07E7678095258EDB"
-			rewards: [{
-				count: 2
-				id: "09FC4530E70B9105"
-				item: "gtceu:steel_rod"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 2
+					id: "09FC4530E70B9105"
+					item: "gtceu:steel_rod"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "0DED719F3EBDAE97"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			size: 0.75d
 			subtitle: "The Lathe lathes!"
 			tasks: [{
@@ -445,13 +554,21 @@
 			dependencies: ["32EA7E81885C8E87"]
 			description: ["One of the cheapest - if not the cheapest - &7LV&r machine. Use this to make &6Redstone-free Magnetic Rods&r for your Motors. Whenever you start to batch your Motors, this machine will save you stacks and stacks of Redstone."]
 			id: "29379C91D6E00436"
-			rewards: [{
-				count: 4
-				id: "47F3A37E7A315A1D"
-				item: "minecraft:redstone"
-				random_bonus: 16
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 4
+					id: "47F3A37E7A315A1D"
+					item: "minecraft:redstone"
+					random_bonus: 16
+					type: "item"
+				}
+				{
+					count: 6
+					id: "678C315E17FE3C76"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			size: 0.75d
 			subtitle: "The Polarizer polarizes!"
 			tasks: [{
@@ -476,6 +593,12 @@
 				"&9Note:&r The magnet has a whitelist filter turned on by default (in other words, it's not going to pick anything up.) Right-click the magnet to tinker with the item filter settings. There's even a &ctag filter&r - you could, for example, whitelist only &braw ores&r!"
 			]
 			id: "3ECD9C9B909CCCCC"
+			rewards: [{
+				count: 6
+				id: "444745FAA99561B7"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "Why can't these items I mine behave and enter my inventory!?"
@@ -552,7 +675,12 @@
 				"&l&3Lore:&r&o No version of GregTech has had actual Superconductors for &7LV&f up until Gregicality and GTCEu, though some modpacks had lossless cables."
 			]
 			id: "46AD7A6F3B6775F5"
-			rewards: []
+			rewards: [{
+				count: 6
+				id: "09A602EAAFDBC14C"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "We aren't losing a single Amp more"
@@ -576,6 +704,12 @@
 			]
 			hide_dependent_lines: true
 			id: "772F7CD63D31966A"
+			rewards: [{
+				count: 6
+				id: "2DC55D08B3BCE01C"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "No, not THAT kind of Thermal"
 			tasks: [{
@@ -597,6 +731,12 @@
 				"&9Note:&r If you crushed Gem Ores (such as Diamond), it is critical you use this machine to recover the actual gems in non dust form. However, this is a rather slow process, so you may want to smelt this type of ore directly into the Gem."
 			]
 			id: "7A64425597F58015"
+			rewards: [{
+				count: 6
+				id: "0F7DC241BB42BE8C"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "You're as Exquisite as the gems you sift!"
 			tasks: [{
@@ -623,6 +763,12 @@
 				"Some &aCrushed Ores&r have alternate routes when washed into &aPurified Ore&r, involving bathing in either &aMercury&r or &aSodium Persulfate&r. This step isn't really important, unless you really want that special &6Byproduct&r. This can be a nice alternate source of Gold (hint, hint!)."
 			]
 			id: "330BDB559A7BAB35"
+			rewards: [{
+				count: 6
+				id: "6BF2E36C13139963"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "The Chemical Bath bathes..."
 			tasks: [{
@@ -646,6 +792,12 @@
 				"Using Distilled Water over Water cuts recipe duration in half, but it's also more difficult to produce."
 			]
 			id: "58BA62A3A8A32C24"
+			rewards: [{
+				count: 6
+				id: "2EC4CC93B326A2AA"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "Wash that mouth out"
 			tasks: [{
@@ -700,12 +852,20 @@
 				"It'll also be required if you want to make Storage Disks from &bApplied Energistics 2&r."
 			]
 			id: "37307A46E70011D3"
-			rewards: [{
-				count: 2
-				id: "25A57A151B7E8FEB"
-				item: "gtceu:lithium_dust"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 8
+					id: "6BE72CAF1BA09ED0"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "52446C241E59BA90"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			size: 0.75d
 			subtitle: "This machine does nothing exciting"
 			tasks: [{
@@ -734,6 +894,12 @@
 				"Get &eany&r &aBattery&r to complete this quest."
 			]
 			id: "3E6DC423FE4A99F7"
+			rewards: [{
+				count: 6
+				id: "23AD4E45B90B7B04"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "Batteries for storing energy!"
 			tasks: [{
@@ -772,6 +938,12 @@
 			]
 			icon: "gtceu:lv_battery_buffer_4x"
 			id: "6431381FBE07D6EF"
+			rewards: [{
+				count: 6
+				id: "352AFEC3B21F8DBE"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			tasks: [{
 				id: "35FEF4BB8295416C"
@@ -817,12 +989,25 @@
 				"It's important to keep in mind that the EBF is a beefy boy. The minimum power cost to run a recipe is &9120 EU/t&r! That's slightly under 4 &7LV&r Generators. This is why it was locked behind the Battery Quest. You may wish to consider building a separate power line, with separate Generators and Battery Buffer to run this."
 			]
 			id: "1E9BE8D3F8A602DC"
-			rewards: [{
-				count: 4
-				id: "0DBE03823EE6616B"
-				item: "gtceu:invar_ingot"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 4
+					id: "0DBE03823EE6616B"
+					item: "gtceu:invar_ingot"
+					type: "item"
+				}
+				{
+					id: "32536C59B4EE7010"
+					item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_lv" } }
+					type: "item"
+				}
+				{
+					count: 16
+					id: "67895D2399BEE647"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "gear"
 			size: 1.2d
 			subtitle: "A big milestone!"
@@ -844,6 +1029,12 @@
 				"&9Note:&r In this modpack, the Autoclave is required to make &5Fluix Crystals&r if you're to progress in Applied Energistics. Sorry."
 			]
 			id: "22A1A629AF754066"
+			rewards: [{
+				count: 6
+				id: "6E5F86F9768A8E94"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "\"Oops, I turned my Diamonds into dust\""
 			tasks: [{
@@ -859,6 +1050,12 @@
 			dependencies: ["701BCADAE5CF6CA5"]
 			description: ["A rarely used machine. It uses magnetism to separate some Magnetic ores and gain additional &6Byproducts&r you would not obtain otherwise."]
 			id: "24B4D9608718EE27"
+			rewards: [{
+				count: 6
+				id: "4CAA1483DB4C3F7C"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "Magnets... how do they work?"
 			tasks: [{
@@ -931,11 +1128,19 @@
 				"There will be more Fluids to solidify, so you may re-purpose your &3Fluid Solidifier&r when not crafting Rubber - or make a second one!"
 			]
 			id: "581CDF545E1EA1FD"
-			rewards: [{
-				id: "2B85DCFFF22770D8"
-				item: "gtceu:rubber_bucket"
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "2B85DCFFF22770D8"
+					item: "gtceu:rubber_bucket"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "2EC8F378ED1D93AB"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			size: 0.75d
 			subtitle: "The Fluid Solidifier solidifies..."
 			tasks: [{
@@ -957,6 +1162,12 @@
 				"&l&3Lore:&r&o Back in OUR day, the portable Prospector was locked to &dLuV&f. Kids these days have it easy."
 			]
 			id: "2E36E5755B2F551C"
+			rewards: [{
+				count: 6
+				id: "0CD02AED11EABF85"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "(Ok, maybe not)"
@@ -1004,6 +1215,12 @@
 					item: "gtceu:copper_ore"
 					type: "item"
 				}
+				{
+					count: 6
+					id: "24BAB88668081930"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
 			]
 			size: 0.75d
 			subtitle: "Baby's first heating coil"
@@ -1034,8 +1251,9 @@
 			]
 			id: "1DA54DA70E12F499"
 			rewards: [{
-				id: "19F7BE0EE2221321"
-				item: "gtceu:tiny_stainless_steel_dust"
+				count: 6
+				id: "45DC2B42644C35FA"
+				item: "kubejs:mgt_coin"
 				type: "item"
 			}]
 			size: 0.75d
@@ -1060,6 +1278,12 @@
 				"&l&3Lore:&r&o GregTech 5 players remember when they had to use a Compressor with IC2 cells to get Compressed Air... here, cell chemistry is no more."
 			]
 			id: "15928F50AE80A5CF"
+			rewards: [{
+				count: 6
+				id: "790B1020E6759ABA"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "square"
 			size: 0.75d
 			subtitle: "Time to sell some Air"
@@ -1090,6 +1314,12 @@
 				"&l&3Lore:&r&o In GTCE, the reverse operation required a separate machine - the Unpackager."
 			]
 			id: "3F123950216DF93B"
+			rewards: [{
+				count: 6
+				id: "2A446C0058040170"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "Look who's packing"
 			tasks: [{
@@ -1118,6 +1348,12 @@
 			]
 			icon: "gtceu:lv_chemical_reactor"
 			id: "3D98819A799D2E64"
+			rewards: [{
+				count: 6
+				id: "7866BEDE0FF37827"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "Chemistry for dummies"
 			tasks: [
@@ -1152,12 +1388,20 @@
 			hide_dependency_lines: true
 			icon: "gtceu:fluid_cell"
 			id: "292938760AB9A12B"
-			rewards: [{
-				count: 2
-				id: "7CF6A679E3781C09"
-				item: "gtceu:universal_fluid_cell"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 2
+					id: "7CF6A679E3781C09"
+					item: "gtceu:universal_fluid_cell"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "6DCE0E011140AD3D"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "GTCE killed cell chemistry... GTCE killed Cells!"
@@ -1191,12 +1435,20 @@
 			]
 			icon: "gtceu:rotor_casting_mold"
 			id: "115C4226F6473F0C"
-			rewards: [{
-				count: 2
-				id: "7162E47A4FB3EDB1"
-				item: "gtceu:empty_mold"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 2
+					id: "7162E47A4FB3EDB1"
+					item: "gtceu:empty_mold"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "555C4703D9D4225C"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "Time to end the misery of hand crafting rotors!"
@@ -1227,6 +1479,12 @@
 			hide_dependent_lines: true
 			icon: "gtceu:soldering_alloy_ingot"
 			id: "713C8D6A20BF3A0E"
+			rewards: [{
+				count: 6
+				id: "623508E09142FADD"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "square"
 			size: 0.75d
 			subtitle: "I got soul but I'm not a solder"
@@ -1293,7 +1551,12 @@
 				"&cTake caution!&r Due to how ores work, directly smelting dusts into Ingots can give higher metal yields than electrolysis. However, it means you lose the other products in the dust. You will have to decide whether you want to prioritise direct value, or byproduct count."
 			]
 			id: "32B08E6F414A00C0"
-			rewards: []
+			rewards: [{
+				count: 6
+				id: "0AD1141CF859C9CD"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "Separating anything you can think of"
 			tasks: [{
@@ -1320,6 +1583,12 @@
 				"This machine is the only way to obtain &dGem Plates&r, which are needed to craft Filters, and by extension, the &3Gas Collector&r."
 			]
 			id: "3A8D7FC6F316C38C"
+			rewards: [{
+				count: 6
+				id: "0787290B1C29A0E7"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "square"
 			size: 0.75d
 			subtitle: "The Cutter... cuts..."
@@ -1348,11 +1617,19 @@
 				"&l&3Lore:&r&o In base GTCE, this was objectively the strongest Ore Processing machine as it was fairly easy to use, and gave three tiny dusts, just like the Ore Washer or the Thermal Centrifuge. We tuned it down in favor of diversity."
 			]
 			id: "5263F866638D875C"
-			rewards: [{
-				id: "525C65CA6AFD3C11"
-				item: "minecraft:cauldron"
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "525C65CA6AFD3C11"
+					item: "minecraft:cauldron"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "439C328B2B62D658"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			size: 0.75d
 			subtitle: "Jack of Many Trades"
 			tasks: [{
@@ -1372,6 +1649,12 @@
 				"Some alloys previously made by hand can also be made in the mixer, except at &ahigher yield&r."
 			]
 			id: "257DB4B39B2A928E"
+			rewards: [{
+				count: 6
+				id: "782A7BF81D555858"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "The Mixer mixes..."
 			tasks: [{
@@ -1399,6 +1682,12 @@
 				"Holding the &aSpray Can&r in the offhand will automatically paint any block you place."
 			]
 			id: "5AD9884E7BFB2510"
+			rewards: [{
+				count: 6
+				id: "5DC34BDCC7C4DBEF"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "Time for server tag wars"
@@ -1433,8 +1722,12 @@
 				"&l&3Lore:&r&o Back in the days of GregTech 2, the Assembling Machine only had two slots, and was only really used for alternate Circuit and Hull recipes."
 			]
 			id: "63CD0236B337EAAD"
-			rewards: [
-			]
+			rewards: [{
+				count: 16
+				id: "5C739FF1EBE8730E"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "gear"
 			size: 1.2d
 			subtitle: "Assemblers, Avenge!"
@@ -1466,12 +1759,20 @@
 			]
 			icon: "gtceu:item_voiding_cover"
 			id: "249B9E104CAF5FE6"
-			rewards: [{
-				count: 8
-				id: "7B4720913F7D4D6E"
-				item: "minecraft:cactus"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 8
+					id: "7B4720913F7D4D6E"
+					item: "minecraft:cactus"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "08332E4B8FC5957F"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "The best mechanic - making an item or fluid disappear!"
@@ -1516,6 +1817,12 @@
 				"&l&3Lore:&r&o Did you notice this machine doubles as both an Extractor and a Fluid Extractor? The two of them were separate machines in previous versions of GregTech."
 			]
 			id: "5B2696206205CB2E"
+			rewards: [{
+				count: 6
+				id: "415BB9B196DD8ED3"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "The Steam Extractor extracts..."
 			tasks: [{
@@ -1539,7 +1846,12 @@
 				"&l&3Lore:&r&o The Circuit Assembler has made appearances in and out of GregTech versions. GT5 did not have it, and it was reimplemented in GT5 Unofficial. GTCE decided not to port it, and the tug-of-war continues with its inclusion in GTCEu."
 			]
 			id: "199361B5FEC959EA"
-			rewards: []
+			rewards: [{
+				count: 6
+				id: "4F5AFAE061819626"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "Hopefully, your first MV Circuit expense"
 			tasks: [{
@@ -1565,11 +1877,19 @@
 				"&oIn short, the &bPlasma Arc Furnace&f is &4gone&f. RIP."
 			]
 			id: "63256ED95F17B242"
-			rewards: [{
-				id: "2DF03194A80B3F4B"
-				item: "gtceu:oxygen_bucket"
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "2DF03194A80B3F4B"
+					item: "gtceu:oxygen_bucket"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "07830013217793A6"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			size: 0.75d
 			subtitle: "Here lies Plasma Furnace"
 			tasks: [{
@@ -1590,12 +1910,20 @@
 				"You &6should&r be able to charge this in the charger slot of any &bGregTech machine&r, but unfortunately, this is currently &cbugged&r. Have a look at the &dTurbo Charger&r quest in the top-right of this page if you want to charge this."
 			]
 			id: "0DAD0A6360448B39"
-			rewards: [{
-				count: 16
-				id: "754F6E206D20BC31"
-				item: "minecraft:bricks"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 16
+					id: "754F6E206D20BC31"
+					item: "minecraft:bricks"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "722A183D21940533"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "A familiar face in the land of Greg"
@@ -1632,6 +1960,12 @@
 			]
 			icon: "gtceu:oxygen_bucket"
 			id: "1A77CA35F054F988"
+			rewards: [{
+				count: 6
+				id: "613CE6A9DB4CC8F1"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "Ackshually, it's Dioxygen..."
@@ -1655,12 +1989,20 @@
 			]
 			icon: "gtceu:glue_bucket"
 			id: "0EAC071414AEC07E"
-			rewards: [{
-				count: 2
-				id: "3134ECF63472A855"
-				item: "gtceu:rubber_log"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 2
+					id: "3134ECF63472A855"
+					item: "gtceu:rubber_log"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "4BFE50B3941BB9C1"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			size: 0.75d
 			subtitle: "Extractor? I hardly knew 'er!"
 			tasks: [{
@@ -1692,12 +2034,20 @@
 				"For &dArsenic&r, you will have to mine and &3centrifuge&r &aRealgar&r."
 			]
 			id: "4073577B7EF9B593"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "57A62DC036C223CF"
-				table_id: 2116922005162849828L
-				type: "choice"
-			}]
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "57A62DC036C223CF"
+					table_id: 2116922005162849828L
+					type: "choice"
+				}
+				{
+					count: 6
+					id: "7D25BF9087E6BA96"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			size: 0.75d
 			subtitle: "I hate byproducts, they're awesome"
 			tasks: [{
@@ -1726,11 +2076,19 @@
 				"&l&3Lore:&r&o Back in GTCEu 1.12.2, these circuit boards were called \"&2Good Circuit Boards&f\". Not exactly a fitting name, as they're &4rather evil&f to craft."
 			]
 			id: "3647B1B964A15E4E"
-			rewards: [{
-				id: "2B815290D1F7D038"
-				item: "gtceu:resin_printed_circuit_board"
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "2B815290D1F7D038"
+					item: "gtceu:resin_printed_circuit_board"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "57529C18A0C5EFA4"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			size: 0.75d
 			subtitle: "A Good Board"
 			tasks: [{
@@ -1744,41 +2102,37 @@
 		{
 			dependencies: ["63CD0236B337EAAD"]
 			description: [
-				"Getting into Applied Energistics at this point is possible, but also a little bit involved..."
+				"Applied Energistics is open to you in &7LV&r, and it's cheaper than it looks. The whole mod runs on GregTech machines here, so there's no meteor hunting and no Inscriber."
 				""
-				"You will need to make quite a few &7LV&r machines, and the &7LV-tier&r recipes for some AE2 items are comparatively expensive without access to more advanced technology."
+				"In &7LV&r you can make:"
 				""
-				"In &7LV&r, you're able to craft:"
+				"&6-&r 1k ME Storage Components and Cells"
+				"&6-&r ME Chest and ME Terminal"
+				"&6-&r Energy Acceptor and cables"
 				""
-				"&6-&r Energy Acceptor"
-				""
-				"&6-&r ME Terminal"
-				""
-				"&6-&r 1k ME Storage component"
-				""
-				"&6-&r ME Chest"
-				""
-				"&bChannels are disabled&r in this modpack, so feel free to put a few ME Chests with 1k Cells side-by-side to increase your storage capacity! You can use an ME Terminal to access all their contents at the same time."
+				"&bChannels are switched off&r, so put as many ME Chests side by side as you like. One Terminal sees all of them."
 				"{@pagebreak}"
-				"&9Note:&r This pack includes &5Fluix Crystals&r, but they are generated as a GT material, rather than the default AE2 Fluix Crystals. To get them, put &dFluix Dust&r in the &aAutoclave&r, which is made from &7Certus Quartz Dust&r, &eNether Quartz Dust&o&r and &cRedstone&r in a &aMixer&r. No need to charge the Certus Quartz. It gets... charged in the Mixer... or something like that."
+				"There are two recipes for the 1k Component. One takes a &7CPU Chip&r. If you can't make chips yet, the other takes &e16 Resistors&r, a second LV circuit and some molten Red Alloy."
+				""
+				"The quests below this one walk you through Fluix, cables, power and your first Cell. Drives and processors follow in &bMV&r."
 				"{@pagebreak}"
-				"Feel free to use AE2's in-game guide! Alternatively, you could consider:"
-				""
-				"The official &dApplied Energistics 2&r website: &9https://appliedenergistics.org/guides&r"
-				""
-				"An &binstructionary video&r made by &aPansmith&r, which covers Applied Energistics 2 on &6Minecraft 1.12.2&r. The fundamentals are still near-identical, however."
-				"&9https://www.youtube.com/watch?v=u0ouTWgdcXk&r"
+				"AE2's in-game guide is good, and so is &9https://appliedenergistics.org/guides&r. Skip anything they say about Inscribers, Chargers, meteorites or channels."
 			]
 			id: "0E72017800A9766C"
-			rewards: [{
-				id: "73455D7AB7929E27"
-				item: {
-					Count: 1
-					id: "ae2:item_storage_cell_1k"
-					tag: { }
+			rewards: [
+				{
+					count: 8
+					id: "5A5EB6E2BBCAA1D8"
+					item: "gtceu:certus_quartz_gem"
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					count: 6
+					id: "3D0D20D1F4B8BFDD"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "square"
 			size: 0.75d
 			subtitle: "Time to ditch those chests"
@@ -1804,12 +2158,20 @@
 				"This is required for &dMV Circuits&r."
 			]
 			id: "7BE7DE4C0109D788"
-			rewards: [{
-				count: 2
-				id: "7E08419FB2E4B575"
-				item: "gtceu:gallium_dust"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 2
+					id: "7E08419FB2E4B575"
+					item: "gtceu:gallium_dust"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "2DD9FCA6A86F4F11"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			size: 0.75d
 			subtitle: "Don't be swayed by EMI!"
 			tasks: [{
@@ -1837,12 +2199,20 @@
 			]
 			id: "0DBC148D92A9F69F"
 			progression_mode: "linear"
-			rewards: [{
-				count: 2
-				id: "052E7DFC7E0B9EEF"
-				item: "gtceu:basic_electronic_circuit"
-				type: "item"
-			}]
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7498CD5DCC7872A6"
+					table_id: 2828336497575330816L
+					type: "choice"
+				}
+				{
+					count: 16
+					id: "4AF481516721756C"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "gear"
 			size: 1.2d
 			subtitle: "Does that mean we're at MV yet?"
@@ -1864,13 +2234,21 @@
 			]
 			hide_dependent_lines: true
 			id: "45B71324028F6E68"
-			rewards: [{
-				count: 2
-				id: "31AC09707A10129B"
-				item: "gtceu:aluminium_dust"
-				random_bonus: 4
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 2
+					id: "31AC09707A10129B"
+					item: "gtceu:aluminium_dust"
+					random_bonus: 4
+					type: "item"
+				}
+				{
+					count: 6
+					id: "428084DCEEB1D320"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			size: 0.75d
 			subtitle: "Aluminium, not \"Aluminum\""
 			tasks: [{
@@ -1918,12 +2296,20 @@
 			hide_dependency_lines: true
 			icon: "gtceu:lv_rock_crusher"
 			id: "1F2359106FC95603"
-			rewards: [{
-				id: "1140542401ED7AAB"
-				item: "minecraft:cobblestone"
-				random_bonus: 63
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "1140542401ED7AAB"
+					item: "minecraft:cobblestone"
+					random_bonus: 63
+					type: "item"
+				}
+				{
+					count: 6
+					id: "0C37992BD62CE785"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "What is this, Skyblock?"
@@ -1989,6 +2375,12 @@
 			hide_dependency_lines: true
 			icon: "gtceu:lv_charger_4x"
 			id: "2DB259568F347C0E"
+			rewards: [{
+				count: 6
+				id: "3D8FB45B426126AA"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "100% Battery"
@@ -2063,6 +2455,12 @@
 			hide_dependency_lines: true
 			icon: "gtceu:lv_fisher"
 			id: "3B26CA44EA955B07"
+			rewards: [{
+				count: 6
+				id: "7F859D5CD54F3D1C"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "Women want me, fish fear me"
@@ -2111,11 +2509,19 @@
 			hide_dependency_lines: false
 			icon: "gtceu:lv_world_accelerator"
 			id: "113F3D2E48F62CBB"
-			rewards: [{
-				id: "1237B670A2484C9A"
-				item: "minecraft:clock"
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "1237B670A2484C9A"
+					item: "minecraft:clock"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "6A177FF38F1ADC1F"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "I Have Become Chronos"
@@ -2182,12 +2588,20 @@
 			hide_dependency_lines: false
 			icon: "gtceu:construction_core"
 			id: "11989C3388C969DF"
-			rewards: [{
-				id: "66853B9C5CC8EF26"
-				item: "gtceu:light_concrete"
-				random_bonus: 15
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "66853B9C5CC8EF26"
+					item: "gtceu:light_concrete"
+					random_bonus: 15
+					type: "item"
+				}
+				{
+					count: 6
+					id: "279EC599E63CA9BF"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "rsquare"
 			size: 0.75d
 			subtitle: "If you build it, they will come"
@@ -2296,6 +2710,12 @@
 			hide_dependency_lines: true
 			icon: "gtceu:lv_block_breaker"
 			id: "12DF2E5269BE87D5"
+			rewards: [{
+				count: 6
+				id: "0A58DF507EB11861"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "I've had it with these blocks!"
@@ -2346,6 +2766,12 @@
 			hide_dependency_lines: true
 			icon: "gtceu:lv_item_collector"
 			id: "112189FE1A12537A"
+			rewards: [{
+				count: 6
+				id: "7CAAD4D599177A6C"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "Oops, dropped my Pickaxe."
@@ -2429,12 +2855,20 @@
 			hide_dependency_lines: true
 			icon: "expatternprovider:fishbig"
 			id: "59BEB2AA9598A21D"
-			rewards: [{
-				id: "03A3C108D5BCE712"
-				item: "expatternprovider:fishbig"
-				random_bonus: 63
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "03A3C108D5BCE712"
+					item: "expatternprovider:fishbig"
+					random_bonus: 63
+					type: "item"
+				}
+				{
+					count: 6
+					id: "7BF01E05F8E5AD2F"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "Got enough time on your hands?"
@@ -2451,6 +2885,12 @@
 			dependencies: ["15928F50AE80A5CF"]
 			description: ["&bNitrogen&r is commonly obtained from centrifuging air. It's very useful, speeding up recipes in many multiblocks like the &bElectric Blast Furnace&r and the &6Pyrolyse Oven&r. We would &chighly&r recommend setting up a dedicated passive line to generate Nitrogen!"]
 			id: "7D7A4CC66A3C193F"
+			rewards: [{
+				count: 6
+				id: "69A749BB1556AFA4"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "Free nitro?"
@@ -2476,6 +2916,12 @@
 			hide_dependency_lines: true
 			icon: "gtceu:light_concrete"
 			id: "41DD503169987D50"
+			rewards: [{
+				count: 6
+				id: "030744257E73FD0D"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "Subsonic!"
@@ -2567,6 +3013,835 @@
 			title: "Gotta go fast"
 			x: 1.12d
 			y: 7.875d
+		}
+		{
+			dependencies: [
+				"5A8F0124E07D5025"
+				"4B979482EF026BFF"
+			]
+			description: [
+				"Every LV machine starts with a &7Machine Hull&r, and every hull starts with a casing made of eight Steel Plates."
+				""
+				"You'll build around thirty machines in this tier, so stop making hulls one at a time. Four on the shelf means the next idea is only a motor and a circuit away."
+			]
+			id: "1BD08429918D6839"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4568984077ECF3D6"
+					table_id: 363906588626623246L
+					type: "choice"
+				}
+				{
+					count: 6
+					id: "1E3E05CD11D3847F"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 0.75d
+			subtitle: "Boxes for your boxes"
+			tasks: [{
+				count: 4L
+				id: "064EF83808018D69"
+				item: "gtceu:lv_machine_hull"
+				type: "item"
+			}]
+			title: "Hull of a Time"
+			x: 2.25d
+			y: -1.2d
+		}
+		{
+			dependencies: ["1BD08429918D6839"]
+			description: [
+				"Out goes the steam one. The &3LV Macerator&r runs faster, takes automation properly, and never needs a boiler refilled."
+				""
+				"It grinds ore into &e2 Crushed Ore&r, ingots back into dust, and Cobble into Stone Dust. Dust feeds mixers and chemistry, so it'll be busy right up to HV."
+			]
+			id: "4EF14883D735B96F"
+			rewards: [
+				{
+					count: 8
+					id: "771AAB7F431D75BF"
+					item: "gtceu:raw_nickel"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "731D6EDDC48B6284"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 0.75d
+			subtitle: "It goes crunch, quietly"
+			tasks: [{
+				id: "34E9E413A6C1C5E1"
+				item: "gtceu:lv_macerator"
+				type: "item"
+			}]
+			title: "Basic Macerator"
+			x: 3.375d
+			y: -1.2d
+		}
+		{
+			dependencies: ["1BD08429918D6839"]
+			description: [
+				"Bronze, Invar, Cupronickel, Red Alloy, Rubber, glass, and Solder's cousins all come out of this one box. Molds go in the second slot when you want shapes instead of ingots."
+				""
+				"You need Cupronickel and Invar for the &6Electric Blast Furnace&r, so this is one of the first machines worth building."
+			]
+			id: "1D55A169527EEE15"
+			rewards: [
+				{
+					count: 8
+					id: "7370AE1639292608"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "3769D528233CDDD0"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 0.75d
+			subtitle: "Two metals enter"
+			tasks: [{
+				id: "52EBD2D01628B75E"
+				item: "gtceu:lv_alloy_smelter"
+				type: "item"
+			}]
+			title: "Basic Alloy Smelter"
+			x: 4.5d
+			y: -1.2d
+		}
+		{
+			dependencies: ["1BD08429918D6839"]
+			description: [
+				"Nine ingots become a block, some dusts become plates, and fireclay gets pressed with no wooden form in sight."
+				""
+				"It's also how you store a mountain of ingots without a mountain of chests."
+			]
+			id: "13E6E74976B51272"
+			rewards: [{
+				count: 6
+				id: "22442D493E5E19CE"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 0.66d
+			subtitle: "Under pressure"
+			tasks: [{
+				id: "0FD070220AA616D9"
+				item: "gtceu:lv_compressor"
+				type: "item"
+			}]
+			title: "Basic Compressor"
+			x: 5.625d
+			y: -1.2d
+		}
+		{
+			dependencies: ["1BD08429918D6839"]
+			description: [
+				"No coal, no planks, no bucket juggling. Plug it in and it smelts."
+				""
+				"Put one by the ore chest and one by the kitchen, and the ten stone furnaces can finally retire to a museum."
+			]
+			id: "76B7DBBF79BE9A97"
+			rewards: [
+				{
+					count: 4
+					id: "632A2F9C4ABF93BB"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "5CCD26BCF5C95230"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 0.66d
+			subtitle: "Smells like progress"
+			tasks: [{
+				id: "7EEFC0128912B196"
+				item: "gtceu:lv_electric_furnace"
+				type: "item"
+			}]
+			title: "Basic Electric Furnace"
+			x: 6.75d
+			y: -1.2d
+		}
+		{
+			dependencies: ["1BD08429918D6839"]
+			description: [
+				"&e3 Ingots into 2 Plates&r while you wait for a Bender, and an easy route from Cobble to Gravel to Sand."
+				""
+				"Pair it with a &3Rock Crusher&r and you'll never dig a beach away again."
+			]
+			id: "15EA561044D7965A"
+			rewards: [
+				{
+					count: 16
+					id: "76F7782E747D6C53"
+					item: "minecraft:gravel"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "18DB2F454E285C6E"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 0.66d
+			subtitle: "STOP! It's automated now"
+			tasks: [{
+				id: "19EB1AE81DCC61C7"
+				item: "gtceu:lv_forge_hammer"
+				type: "item"
+			}]
+			title: "Basic Forge Hammer"
+			x: 7.875d
+			y: -1.2d
+		}
+		{
+			dependencies: ["3DE7A2B91CFF48F6"]
+			description: [
+				"The two &eshiny&r components. Emitters send, Sensors listen, and both want Quartz and a circuit."
+				""
+				"You won't need many in LV, but Item Collectors, Prospectors and a few covers ask for one. From MV on they come up a lot more often."
+			]
+			icon: "gtceu:lv_emitter"
+			id: "75C96262DB409233"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1475A20A0DA2457E"
+					table_id: 3836182205107474807L
+					type: "choice"
+				}
+				{
+					count: 6
+					id: "083E1E9C293E6476"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 0.66d
+			subtitle: "Hello? Is this thing on?"
+			tasks: [
+				{
+					id: "0CA238755CF330D5"
+					item: "gtceu:lv_emitter"
+					type: "item"
+				}
+				{
+					id: "284D24D8C34F67F0"
+					item: "gtceu:lv_sensor"
+					type: "item"
+				}
+			]
+			title: "Signal Boost"
+			x: -2.25d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"288CE4AA4C5AA8BF"
+				"2F7617C0C4B330DE"
+				"38993B4697B0E16C"
+			]
+			description: [
+				"Look at any LV machine recipe and count the motors. Two here, three there, one more hidden inside the pump."
+				""
+				"Batch them: magnetise a stack of rods, cut a stack of wire, then assemble. It's a boring half hour that saves you ten interrupted ones."
+			]
+			hide_dependency_lines: true
+			icon: "gtceu:lv_electric_motor"
+			id: "164245FFC69CD244"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "311E89C1969E29E7"
+					table_id: 2615019301593547835L
+					type: "choice"
+				}
+				{
+					count: 16
+					id: "3A880910E62BCFD9"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 0.9d
+			subtitle: "Sixteen motors walk into a base"
+			tasks: [
+				{
+					count: 16L
+					id: "3634AE17C5A203DF"
+					item: "gtceu:lv_electric_motor"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "778CBA163B6635EE"
+					item: "gtceu:lv_electric_pump"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "288D418366704234"
+					item: "gtceu:lv_electric_piston"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "5B432E84EC134D0E"
+					item: "gtceu:lv_conveyor_module"
+					type: "item"
+				}
+			]
+			title: "Motor City"
+			x: -2.25d
+			y: -1.2d
+		}
+		{
+			dependencies: ["4B979482EF026BFF"]
+			description: [
+				"Sixteen LV circuits, made by hand like an honest person."
+				""
+				"It's tedious on purpose. The &3Assembler&r and &3Circuit Assembler&r will take this job away from you, and you'll appreciate them properly."
+			]
+			id: "6263F095C28855CF"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "31364F2BEF4CD6E4"
+					table_id: 8563930863337899503L
+					type: "choice"
+				}
+				{
+					count: 6
+					id: "5FB382BBAFB7D061"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 0.75d
+			subtitle: "Resistor, tube, repeat"
+			tasks: [{
+				count: 16L
+				id: "0C244151E4CDF9BC"
+				item: "gtceu:basic_electronic_circuit"
+				type: "item"
+			}]
+			title: "Short Circuit"
+			x: 0.0d
+			y: -1.2d
+		}
+		{
+			dependencies: ["32EA7E81885C8E87"]
+			description: [
+				"Tin is your LV cable. It carries &e1 amp&r per single cable and loses a little voltage every block, so keep runs short and put generators near the machines."
+				""
+				"Run out of amps and machines stall. Combine cables into 4x or bigger lines for anything that feeds more than one box."
+			]
+			hide_dependency_lines: true
+			id: "595F210E9B815AA7"
+			rewards: [
+				{
+					count: 4
+					id: "7C8577304A03EA8F"
+					item: "gtceu:rubber_ingot"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "0044A65764F5CA06"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 0.75d
+			subtitle: "64 blocks of future planning"
+			tasks: [{
+				count: 64L
+				id: "5FB11E014E55EBA9"
+				item: "gtceu:tin_single_cable"
+				type: "item"
+			}]
+			title: "Tin Man"
+			x: 9.4d
+			y: -1.2d
+		}
+		{
+			dependencies: ["6E186F9C57155BFA"]
+			description: [
+				"Steam works, but it doesn't scale well in small boxes. These two burn fuel directly."
+				""
+				"The &3Combustion Generator&r takes liquid fuels such as Oil, Naphtha and Light Fuel. The &3Gas Turbine&r takes gases like Methane and Wood Gas. Neither has much to eat yet, so build the one that matches what you can pump or cook."
+				""
+				"This is where your power setup in MV begins."
+			]
+			hide_dependency_lines: true
+			id: "7D3B01E8E0C6CE20"
+			rewards: [
+				{
+					id: "72B45A452BA04F24"
+					item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_lv" } }
+					type: "item"
+				}
+				{
+					count: 6
+					id: "09A4068445816599"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 0.75d
+			subtitle: "Smoke with a purpose"
+			tasks: [{
+				icon: "gtceu:lv_combustion"
+				id: "6BECD412D5BAE0C1"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "gtceu:lv_combustion"
+							}
+							{
+								Count: 1b
+								id: "gtceu:lv_gas_turbine"
+							}
+						]
+					}
+				}
+				title: "LV Combustion Generator or Gas Turbine"
+				type: "item"
+			}]
+			title: "Internal Combustion"
+			x: 9.4d
+			y: 0.0d
+		}
+		{
+			dependencies: ["648BCF486E16CCB2"]
+			description: [
+				"Biomass goes in, &eFermented Biomass&r comes out. That one distils into Ethanol, Methanol and friends."
+				""
+				"It's slow and it smells, but it's &arenewable fuel&r from the same saplings and plants your farm throws away. Skip it if you're sitting on an oil field."
+			]
+			hide_dependency_lines: true
+			id: "718DAFD7C8CC5984"
+			optional: true
+			rewards: [{
+				count: 6
+				id: "3E9454ECBEBFE003"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 0.66d
+			subtitle: "Do not drink"
+			tasks: [{
+				id: "507706FE94285992"
+				item: "gtceu:lv_fermenter"
+				type: "item"
+			}]
+			title: "It's Alive (Slightly)"
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3E6DC423FE4A99F7"]
+			description: [
+				"A power unit, a battery and a tool head. The Drill mines a wide area, the Chainsaw drops whole trees and leaves, and the Wrench rotates machines without wearing out."
+				""
+				"When the head breaks you replace the head, not the tool. Recharge it in a Battery Buffer or a Turbo Charger."
+			]
+			hide_dependency_lines: true
+			id: "2FDC3BEDC95C656C"
+			rewards: [
+				{
+					id: "3DCC996BCD25070A"
+					item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_lv" } }
+					type: "item"
+				}
+				{
+					count: 6
+					id: "2BB661D0A3E52222"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 0.66d
+			subtitle: "Bzzzzt"
+			tasks: [{
+				icon: "gtceu:lv_steel_drill"
+				id: "7B9245A19F8FB338"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "gtceu:lv_steel_drill"
+							}
+							{
+								Count: 1b
+								id: "gtceu:lv_iron_drill"
+							}
+							{
+								Count: 1b
+								id: "gtceu:lv_aluminium_drill"
+							}
+							{
+								Count: 1b
+								id: "gtceu:lv_titanium_drill"
+							}
+							{
+								Count: 1b
+								id: "gtceu:lv_tungsten_steel_drill"
+							}
+							{
+								Count: 1b
+								id: "gtceu:lv_diamond_drill"
+							}
+							{
+								Count: 1b
+								id: "gtceu:lv_stainless_steel_drill"
+							}
+							{
+								Count: 1b
+								id: "gtceu:lv_vanadium_steel_drill"
+							}
+							{
+								Count: 1b
+								id: "gtceu:lv_cobalt_brass_drill"
+							}
+							{
+								Count: 1b
+								id: "gtceu:lv_steel_chainsaw"
+							}
+							{
+								Count: 1b
+								id: "gtceu:lv_iron_chainsaw"
+							}
+							{
+								Count: 1b
+								id: "gtceu:lv_aluminium_chainsaw"
+							}
+							{
+								Count: 1b
+								id: "gtceu:lv_titanium_chainsaw"
+							}
+							{
+								Count: 1b
+								id: "gtceu:lv_stainless_steel_chainsaw"
+							}
+							{
+								Count: 1b
+								id: "gtceu:lv_vanadium_steel_chainsaw"
+							}
+							{
+								Count: 1b
+								id: "gtceu:lv_steel_wrench"
+							}
+							{
+								Count: 1b
+								id: "gtceu:lv_iron_wrench"
+							}
+							{
+								Count: 1b
+								id: "gtceu:lv_aluminium_wrench"
+							}
+							{
+								Count: 1b
+								id: "gtceu:lv_titanium_wrench"
+							}
+							{
+								Count: 1b
+								id: "gtceu:lv_stainless_steel_wrench"
+							}
+							{
+								Count: 1b
+								id: "gtceu:lv_vanadium_steel_wrench"
+							}
+						]
+					}
+				}
+				title: "Any LV Drill, Chainsaw or Wrench"
+				type: "item"
+			}]
+			title: "Batteries Included"
+			x: 10.5d
+			y: 1.2d
+		}
+		{
+			dependencies: [
+				"0E72017800A9766C"
+				"257DB4B39B2A928E"
+				"22A1A629AF754066"
+			]
+			description: [
+				"There's no Inscriber and no Charger in this pack, and you won't be throwing gems in puddles either. GregTech machines do all of it."
+				""
+				"&eNether Quartz&r, &bCertus Quartz&r and &cRedstone&r dust go in the &3LV Mixer&r and come out as 3 &dFluix Dust&r. The &3Autoclave&r then grows each one into a Crystal with a splash of Water."
+				""
+				"Plates come straight from the dust in a Compressor. Everything in &dAE2&r starts with one of those two."
+			]
+			hide_dependency_lines: true
+			icon: "gtceu:fluix_dust"
+			id: "567C9CE7BFEA2EC0"
+			rewards: [
+				{
+					count: 8
+					id: "281D309DB5066C38"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "0D21584A4FBD9482"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 0.66d
+			subtitle: "AE2, step one of four"
+			tasks: [
+				{
+					count: 6L
+					id: "133584C06AC8C5ED"
+					item: "gtceu:fluix_dust"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "0E0F96B5C771DDF6"
+					item: "ae2:fluix_crystal"
+					type: "item"
+				}
+			]
+			title: "In Flux"
+			x: 4.5d
+			y: 10.125d
+		}
+		{
+			dependencies: ["567C9CE7BFEA2EC0"]
+			description: [
+				"Glass and Certus Dust in the &3Alloy Smelter&r make &bQuartz Glass&r. More Certus Dust turns that into Quartz Fiber, and the &3Assembler&r wraps two Fibers around a Fluix Crystal for &a3 cables&r."
+				""
+				"It's a short chain, but every AE2 device wants cable or Quartz Glass, so make a stack once and forget about it."
+			]
+			icon: "ae2:quartz_glass"
+			id: "20273D1C4CBA7921"
+			rewards: [
+				{
+					count: 4
+					id: "041B153B729CF807"
+					item: "gtceu:certus_quartz_gem"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "25F21B9887CD8F4A"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 0.66d
+			subtitle: "Pretty lights, serious plumbing"
+			tasks: [
+				{
+					count: 4L
+					id: "2210D3179E5043A1"
+					item: "ae2:quartz_glass"
+					type: "item"
+				}
+				{
+					count: 12L
+					id: "3AF7755EE5D56333"
+					item: "ae2:fluix_glass_cable"
+					type: "item"
+				}
+			]
+			title: "Cable Management"
+			x: 5.625d
+			y: 10.125d
+		}
+		{
+			dependencies: ["20273D1C4CBA7921"]
+			description: [
+				"The &dEnergy Acceptor&r takes EU from a normal LV cable and hands it to the network. Steel, Fluix Plates and an LV Voltage Coil, no processors needed."
+				""
+				"Hang an &dME Terminal&r off it and you have a screen to look at. All it's missing is something to store."
+			]
+			icon: "ae2:energy_acceptor"
+			id: "768DA4CE3ED2C92D"
+			rewards: [{
+				count: 6
+				id: "3C25FC0469AAB48E"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 0.66d
+			subtitle: "Speaks EU, thinks in AE"
+			tasks: [
+				{
+					id: "6F0DEC1796A195D0"
+					item: "ae2:energy_acceptor"
+					type: "item"
+				}
+				{
+					id: "1A310F78AFF58A5A"
+					item: "ae2:terminal"
+					type: "item"
+				}
+			]
+			title: "Power to the Terminal"
+			x: 6.75d
+			y: 10.125d
+		}
+		{
+			dependencies: ["768DA4CE3ED2C92D"]
+			description: [
+				"Seal a 1k component into a housing with the &3Canner&r and you've got your first &dStorage Cell&r: 63 kinds of item in one slot."
+				""
+				"A &dDrive&r needs processors, so that waits for MV. Until then, put the cell in an &dME Chest&r. Several of them on one cable all show up in the same Terminal, and that's already better than any wall of Chests."
+			]
+			icon: "ae2:item_storage_cell_1k"
+			id: "69185FC332DC59BB"
+			rewards: [
+				{
+					count: 4
+					id: "031840043F5A186B"
+					item: "gtceu:certus_quartz_gem"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "39C440F47EDAC32C"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 0.75d
+			subtitle: "63 types of clutter"
+			tasks: [
+				{
+					id: "3D58A864B8118200"
+					item: "ae2:item_storage_cell_1k"
+					type: "item"
+				}
+				{
+					id: "62DA6D7EF421BB4D"
+					item: "ae2:chest"
+					type: "item"
+				}
+			]
+			title: "Pocket Dimension, 1k"
+			x: 7.875d
+			y: 10.125d
+		}
+		{
+			dependencies: ["4B979482EF026BFF"]
+			description: [
+				"The Smeltery's bigger sibling needs &7Invar Plates&r, an LV circuit and Scorched Brick from the Nether."
+				""
+				"It handles hotter metals and splits alloys and byproducts that the Smeltery can't. Only worth it if you're serious about &dTinkers'&r tools."
+			]
+			hide_dependency_lines: true
+			id: "1EA1B62005F18B94"
+			optional: true
+			rewards: [{
+				count: 6
+				id: "2931330C109DEEBB"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 0.66d
+			subtitle: "For people with opinions about casts"
+			tasks: [{
+				id: "44FF409E66809A8B"
+				item: "tconstruct:foundry_controller"
+				type: "item"
+			}]
+			title: "Foundry or Lost"
+			x: -3.375d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"76F61E499780C30B"
+				"1D55A169527EEE15"
+			]
+			description: [
+				"Eight Heatproof Casings plus sixteen Cupronickel Coils is a proper pile of metal, and both start in the Alloy Smelter."
+				""
+				"&7Invar&r is 2 Iron and 1 Nickel. &6Cupronickel&r is Copper and Nickel, one to one. That's a lot of Nickel, and you'll want Garnierite or Pentlandite veins marked before you begin."
+			]
+			hide_dependency_lines: true
+			icon: "gtceu:invar_ingot"
+			id: "560C1FAD1081E532"
+			rewards: [
+				{
+					count: 8
+					id: "1981D666A281EBB8"
+					item: "gtceu:raw_nickel"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "196DE00858C9B400"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 0.75d
+			subtitle: "Nickel for your thoughts"
+			tasks: [
+				{
+					count: 36L
+					id: "5CA51C86DB3AE2B1"
+					item: "gtceu:invar_ingot"
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "49130B7C1EAE26BC"
+					item: "gtceu:cupronickel_ingot"
+					type: "item"
+				}
+			]
+			title: "The Blast Furnace Shopping List"
+			x: 7.9d
+			y: 5.7d
 		}
 	]
 	subtitle: ["Tame electricity and make your first machines"]

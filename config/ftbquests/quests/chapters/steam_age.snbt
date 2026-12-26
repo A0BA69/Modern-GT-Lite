@@ -5,7 +5,7 @@
 	group: "693226878D58638A"
 	icon: "gtceu:bronze_brick_casing"
 	id: "3B89FB8839204148"
-	order_index: 0
+	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
@@ -19,12 +19,20 @@
 			]
 			icon: "gtceu:hp_steam_compressor"
 			id: "5673089822BFCA70"
-			rewards: [{
-				count: 2
-				id: "24A6C74E123DDC99"
-				item: "gtceu:steel_plate"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 2
+					id: "24A6C74E123DDC99"
+					item: "gtceu:steel_plate"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "116225D43FDC775F"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "Pressure can be good sometimes"
@@ -67,12 +75,20 @@
 				"&l&3Lore:&r&o The Hang Glider originally came from a mod known as OpenBlocks. As its utility was too great to be left on earlier versions, it was ported all the way up to modern versions."
 			]
 			id: "0C301014EC4D17B8"
-			rewards: [{
-				count: 2
-				id: "1A39F42877915C72"
-				item: "minecraft:leather"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 2
+					id: "1A39F42877915C72"
+					item: "minecraft:leather"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7936B37E16E77828"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "rsquare"
 			size: 0.5d
 			subtitle: "No, it's Steve with a glider!"
@@ -114,9 +130,15 @@
 			id: "2FD75E4BD95F6645"
 			rewards: [
 				{
+					count: 16
+					id: "46D79CFBEAC02BC3"
+					item: "minecraft:coal"
+					type: "item"
+				}
+				{
 					count: 4
-					id: "195F3D02A2632E78"
-					item: "gtceu:wrought_iron_ingot"
+					id: "70EA38E805324F01"
+					item: "kubejs:mgt_coin"
 					type: "item"
 				}
 			]
@@ -155,17 +177,21 @@
 		{
 			dependencies: ["07415D6305C3B1D2"]
 			description: [
-				"The &3Primitive Blast Furnace&r (&3PBF&r for short) is a multiblock you will become very familiar with in the next few hours."
+				"The &3Primitive Blast Furnace&r (&3PBF&r for short) is a multiblock you'll get to know very well over the next few hours. It turns Iron and Coke into &9Steel&r, and it takes its time."
 				""
-				"It is &cimportant&r that you get a &3Macerator&r before tackling this quest - if you haven't made one yet, this multiblock will be &lfour times as expensive&r."
+				"Get a &3Macerator&r first if you haven't got one. Fireclay is Clay Dust and Brick Dust, and grinding those by hand is no way to live."
 				""
-				"Using your fancy new &3Macerator&r, you'll need to process &d132 Clay&r, split into &d66 Clay Dusts&r and &d66 Brick Dusts&r."
-				""
-				"Build the structure using &4EMI's Multiblock preview tab&r."
+				"Build the structure with &2EMI's Multiblock Preview&r tab."
 				"{@pagebreak}"
-				"Steel will be &9of utmost importance&r throughout the entire game, so make sure you keep that PBF running. We should clarify that the PBF isn't the only way to get Steel throughout your playthrough, though!"
+				"&6&lShopping list&r"
 				""
-				"Steel also has &6double the durability&r compared to regular Iron for GregTech tools. It also provides &6Diamond mining level&r, and is much faster."
+				"The structure takes &e32 Firebricks&r blocks plus the controller. Each block costs &e6 Firebrick&r items, 2 &fGypsum Dust&r and a bucket of &7liquid Concrete&r, so that's &c192 Firebricks&r and &c64 Gypsum&r before the controller."
+				""
+				"Gypsum shares its vein with the &6Mineral Sands&r. Two furnaces can share a wall, which makes the second one a lot cheaper."
+				"{@pagebreak}"
+				"Steel matters for the rest of the game, so keep the furnace fed."
+				""
+				"A &9Steel Pickaxe&r is also &emining level 3&r. That opens up real Tin, Galena, Redstone and Diamond, and it lasts twice as long as an Iron one."
 			]
 			icon: "gtceu:primitive_blast_furnace"
 			id: "40DE888E6025C646"
@@ -174,6 +200,12 @@
 					count: 32
 					id: "4BA49D38A085D5CA"
 					item: "minecraft:oak_log"
+					type: "item"
+				}
+				{
+					count: 10
+					id: "34BBB12C33E72C63"
+					item: "kubejs:mgt_coin"
 					type: "item"
 				}
 			]
@@ -221,12 +253,20 @@
 			]
 			icon: "gtceu:steel_ingot"
 			id: "5D17DFCF6672404C"
-			rewards: [{
-				count: 16
-				id: "7843257BC8A81E96"
-				item: "gtceu:coke_gem"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 16
+					id: "7843257BC8A81E96"
+					item: "gtceu:coke_gem"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "700D45CA2367D7CE"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "square"
 			size: 0.75d
 			subtitle: "Steel, Schrödinger's alloy"
@@ -290,6 +330,12 @@
 					}
 					type: "item"
 				}
+				{
+					count: 4
+					id: "51E5AC2101381236"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
 			]
 			shape: "square"
 			size: 0.75d
@@ -337,6 +383,12 @@
 					}
 					type: "item"
 				}
+				{
+					count: 4
+					id: "495BB70AD67155C6"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
 			]
 			shape: "square"
 			size: 0.75d
@@ -362,12 +414,20 @@
 			]
 			icon: "gtceu:lv_electric_motor"
 			id: "5A8F0124E07D5025"
-			rewards: [{
-				count: 2L
-				id: "405DCE51B96EB09A"
-				item: "gtceu:steel_ingot"
-				type: "item"
-			}]
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7B2821BFACD48660"
+					table_id: 5926420430686963178L
+					type: "choice"
+				}
+				{
+					count: 10
+					id: "55C5C92F3156A79E"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "gear"
 			size: 1.2d
 			subtitle: "Low Voltage beckons..."
@@ -385,31 +445,32 @@
 		{
 			dependencies: ["0EAF2C5B5EB755C5"]
 			description: [
-				"Obtaining paper is both more difficult and less efficient than in vanilla. Thanks, Greg."
+				"Paper takes more work than in vanilla. Thanks, Greg."
 				""
-				"You'll need to grind &aSugar Canes&r into &aChad&r, and then smush the dust with a mallet and water."
+				"&aSugar Cane&r:  grind it into &aChad&r with a Mortar, then press the Chad between two &7Smooth Stone Slabs&r for 2 Paper."
+				"&aWood&r:  put 8 &6Wood Pulp&r around a &9Water Bucket&r for 2 Paper. You get the bucket back."
 				"{@pagebreak}"
-				"&9Note 1:&r Don't worry, we're not cruel enough to have the recipe consume the bucket."
-				"{@pagebreak}"
-				"&9Note 2:&r Make a manual Sugar Cane farm. You could also automate one with Observers and Pistons. Shoutout to any &aNomifactory&r veterans."
-				"{@pagebreak}"
-				"&9Note 3:&r When you reach &7LV&r, you'll be able to make Paper from Wood."
-				"{@pagebreak}"
-				"&9Note 4:&r The Crafting Station makes this microcrafting absolutely &2trivial&r - use it!"
-				"{@pagebreak}"
-				"&9Note 5:&r Paper will be used as a poor-quality wrapping material for the upcoming resistors."
-				"{@pagebreak}"
-				"&9Note 6:&r It is truly a pleasure to share this moment with you, our fellow Greg enjoyer."
-				"{@pagebreak}"
-				"&9Note 7:&r Yes, Paper Dust is really called that. Let's get the giggles out of the way now, shall we?"
+				"Plant a small Sugar Cane field either way. You can automate it with Observers and Pistons later on."
+				""
+				"The &2Crafting Station&r makes this kind of microcrafting bearable, so set one up next to your chests."
+				""
+				"And yes, Paper Dust is really called Chad. Get the giggles out of the way now."
 			]
 			id: "76B70EF552B35779"
-			rewards: [{
-				count: 8
-				id: "42FE9060BBF29DAF"
-				item: "minecraft:sugar_cane"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 8
+					id: "42FE9060BBF29DAF"
+					item: "minecraft:sugar_cane"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "11B94B7B8827BBE6"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "#realism"
@@ -437,12 +498,20 @@
 				"&l&3Lore:&r&o These drums are actually ported from GregTech 6."
 			]
 			id: "2B74E56C9E138F18"
-			rewards: [{
-				count: 2L
-				id: "10D8ECE23B3C118B"
-				item: "gtceu:bronze_plate"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 2L
+					id: "10D8ECE23B3C118B"
+					item: "gtceu:bronze_plate"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5BC755235F2B0C07"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "Just kidding, tanks for fluids"
@@ -473,12 +542,20 @@
 				"&l&3Lore:&r&o This Multiblock was ported from GT IMPACT, a classic 1.7.10 GregTech modpack."
 			]
 			id: "13901DA3D4F5C5A6"
-			rewards: [{
-				count: 6
-				id: "027EB8CF05AAACF8"
-				item: "gtceu:wood_normal_fluid_pipe"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 6
+					id: "027EB8CF05AAACF8"
+					item: "gtceu:wood_normal_fluid_pipe"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "470E9CE99A2A77C0"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "square"
 			size: 0.75d
 			subtitle: "There's no such thing as \"free\" water"
@@ -496,14 +573,21 @@
 			description: [
 				"Make the listed molds for future alloy smelting. Be sure to make &aMolds&r - don't make &cExtruder Shapes&r, as they're used in a different machine."
 				""
-				"The reward for this quest will alleviate &da lot of pain&r when it comes to crafting &bGears&r."
+				"Your reward is two &eEmpty Molds&r. Hammer one into a &bGear Mold&r and you'll save yourself &da lot of pain&r."
 			]
 			icon: "gtceu:ball_casting_mold"
 			id: "22997534983F6812"
 			rewards: [
 				{
-					id: "4CA581AFFDA18455"
-					item: "gtceu:gear_casting_mold"
+					count: 2
+					id: "16B551ABD4333FFA"
+					item: "gtceu:empty_mold"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "2537FE624AB418F9"
+					item: "kubejs:mgt_coin"
 					type: "item"
 				}
 			]
@@ -541,13 +625,21 @@
 				"&5High Pressure&r machines are now available for you to make, meaning you can skip directly to the HP Extractor."
 			]
 			id: "1436DB89E21264F3"
-			rewards: [{
-				count: 4
-				id: "4B856E1E30618E4D"
-				item: "gtceu:sticky_resin"
-				random_bonus: 48
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 4
+					id: "4B856E1E30618E4D"
+					item: "gtceu:sticky_resin"
+					random_bonus: 48
+					type: "item"
+				}
+				{
+					count: 4
+					id: "54CC6145939B66E3"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "square"
 			size: 0.75d
 			subtitle: "The Steam Extractor extracts..."
@@ -580,15 +672,23 @@
 			description: [
 				"Grow &dRubber Trees&r and cut them down to get &aSticky Resin&r."
 				""
-				"If you're playing on a difficulty other than &bPeaceful&r, Sticky Resin can be obtained from Slimeballs."
+				"Hostile mobs are on, so &aSlimeballs&r work as a source too. EMI has the recipe."
 			]
 			id: "3144DC68B266730C"
-			rewards: [{
-				count: 8
-				id: "606726568EBF1E4A"
-				item: "minecraft:redstone"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 8
+					id: "606726568EBF1E4A"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "52885AC63C1297B8"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "square"
 			size: 0.75d
 			subtitle: "Did you think we would force you to use treetaps...?"
@@ -617,12 +717,20 @@
 			]
 			icon: "gtceu:rubber_ingot"
 			id: "77EA56D16A9B3BFC"
-			rewards: [{
-				count: 2
-				id: "7190A812E045BE04"
-				item: "gtceu:rubber_plate"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 2
+					id: "7190A812E045BE04"
+					item: "gtceu:rubber_plate"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1B541470D40C083D"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "square"
 			size: 0.75d
 			subtitle: "Put that resin to use!"
@@ -656,12 +764,20 @@
 				"Wires may be expensive right now, but they'll get a lot cheaper in &7LV&r."
 			]
 			id: "391E853DCE86BFD0"
-			rewards: [{
-				count: 4
-				id: "0AEE150D99E66D54"
-				item: "minecraft:charcoal"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 4
+					id: "0AEE150D99E66D54"
+					item: "minecraft:charcoal"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "49840BE9E02FDAE2"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "square"
 			size: 0.75d
 			subtitle: "The easier component for circuits"
@@ -693,12 +809,20 @@
 			]
 			icon: "gtceu:bronze_normal_fluid_pipe"
 			id: "1FFD2242B94A7378"
-			rewards: [{
-				count: 1
-				id: "66E3F49541CA77B9"
-				item: "minecraft:golden_apple"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 1
+					id: "66E3F49541CA77B9"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1C8096D10A23999C"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "Liquids, gases... we don't discriminate"
@@ -764,6 +888,12 @@
 				"&3Note:&r In this modpack, explosions are configured to &cnot&r damage any block or entity, but you'll &dstill lose&r your machine."
 			]
 			id: "5DD49D500327A0E2"
+			rewards: [{
+				count: 10
+				id: "53EF2B864183C249"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "gear"
 			size: 1.2d
 			subtitle: "Putting the Steam in Steam Age"
@@ -784,12 +914,20 @@
 				"&6This quest unlocks a new tutorial on Steam in the &lTips and Tricks&r&6 tab - check it out to learn more!&r"
 			]
 			id: "03DBF1961AE21C76"
-			rewards: [{
-				count: 2
-				id: "5A98072E0B3DBC41"
-				item: "gtceu:bronze_dust"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 2
+					id: "5A98072E0B3DBC41"
+					item: "gtceu:bronze_dust"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "0C4B70AD390B7DE2"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "square"
 			size: 0.75d
 			subtitle: "Surprisingly Steamy"
@@ -810,12 +948,20 @@
 				"Out of all the &6Steam Age&r machines, this is the most steam-hungry. If you ever find yourself running out of steam, give your machine a &alove-tap&r with &dany Soft Mallet&r to momentarily pause it."
 			]
 			id: "48AED37B4E20A99A"
-			rewards: [{
-				count: 2
-				id: "241026922AD16AB3"
-				item: "gtceu:bronze_plate"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 2
+					id: "241026922AD16AB3"
+					item: "gtceu:bronze_plate"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1A75E423A0199D46"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "square"
 			size: 0.75d
 			subtitle: "The Alloy Smelter makes alloys..."
@@ -838,12 +984,20 @@
 				"Vacuum Tubes are also technically your first Ultra Low Voltage (&8ULV&r) Circuit! Congratulations! You won't find very much use for these by themselves, though."
 			]
 			id: "3CF550B81716B8B9"
-			rewards: [{
-				count: 4
-				id: "259F8029A6ED0C85"
-				item: "minecraft:glass_pane"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 4
+					id: "259F8029A6ED0C85"
+					item: "minecraft:glass_pane"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1B505610034DF96C"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "square"
 			size: 0.75d
 			subtitle: "The harder component for circuits"
@@ -883,13 +1037,21 @@
 			]
 			icon: "minecraft:glass"
 			id: "249374557D095913"
-			rewards: [{
-				count: 2
-				id: "662203C8B58AE656"
-				item: "minecraft:glass"
-				random_bonus: 14
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 2
+					id: "662203C8B58AE656"
+					item: "minecraft:glass"
+					random_bonus: 14
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3CC04EC9928158D7"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "Must be satisfying, right?"
@@ -919,12 +1081,20 @@
 				"&l&3Lore:&r&o This material originally comes from RedPower - what a throwback!"
 			]
 			id: "54AF8696674766B4"
-			rewards: [{
-				count: 4
-				id: "0D64AF2E29B7F41A"
-				item: "minecraft:copper_ingot"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 4
+					id: "0D64AF2E29B7F41A"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "450AA379F0A1CE6E"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "square"
 			size: 0.75d
 			subtitle: "A completely fictional alloy"
@@ -948,7 +1118,7 @@
 			description: [
 				"We made it to &7LV&r! Give yourself a pat on the back!"
 				""
-				"Just kidding &7(lol)&r, you actually need three Circuits to get started anywhere relevant in &7LV&r. Thankfully for you, someone left this spare circuit laying around."
+				"Just kidding &7(lol)&r, you actually need three Circuits to get started anywhere relevant in &7LV&r. Make four now, and you can take two more as your reward."
 				""
 				"We also want you to make an &aLV Machine Hull&r for this quest. You'll need one if you're to make any &7LV&r machine. Make it count - there are no free Hulls here."
 				""
@@ -960,8 +1130,15 @@
 			id: "4B979482EF026BFF"
 			rewards: [
 				{
-					id: "18CBC119F9A02091"
-					item: "gtceu:basic_electronic_circuit"
+					exclude_from_claim_all: true
+					id: "20888716ADDD3D32"
+					table_id: 3228821393965742003L
+					type: "choice"
+				}
+				{
+					count: 10
+					id: "729378ED2C30FE8A"
+					item: "kubejs:mgt_coin"
 					type: "item"
 				}
 			]
@@ -1000,12 +1177,20 @@
 			]
 			icon: "gtceu:potin_normal_fluid_pipe"
 			id: "3C70B0717E9377A4"
-			rewards: [{
-				count: 2
-				id: "18C834E9EC619985"
-				item: "gtceu:potin_plate"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 2
+					id: "18C834E9EC619985"
+					item: "gtceu:potin_plate"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "39FDCAA8565F0D8C"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "...I'm going into battle, and I need only your finest Potin."
@@ -1061,7 +1246,12 @@
 				"&9Reminder:&r you can repair GregTech tools in an &8Anvil&r. It's not a cheap craft anymore, so look after it."
 			]
 			id: "1931FC6DEAC29646"
-			rewards: []
+			rewards: [{
+				count: 4
+				id: "4DC9E4AB3C20B3B4"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "square"
 			size: 0.75d
 			subtitle: "The Forge Hammer hammers..."
@@ -1086,12 +1276,20 @@
 				"Our (&oimportant!&r) advice: it's actually better to keep directly smelting for now! The efficiency loss is made up with faster mining. Use the Macerator to make things like &aClay Dust&r instead!"
 			]
 			id: "1C50A758A1DE25CB"
-			rewards: [{
-				count: 8
-				id: "26175A33C13BBF0C"
-				item: "gtceu:clay_dust"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 8
+					id: "26175A33C13BBF0C"
+					item: "gtceu:clay_dust"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "099E7D12D80B56E2"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "square"
 			size: 0.75d
 			subtitle: "The Macerator macerates..."
@@ -1108,7 +1306,12 @@
 			dependencies: ["48AED37B4E20A99A"]
 			description: ["Invar has &650% more durability&r when used in GregTech tools compared to Iron (yes, that is the same as &aWrought Iron&r). Great for mining - you might want to consider using this in your tools if you &5haven't unlocked&r Steel."]
 			id: "76F61E499780C30B"
-			rewards: []
+			rewards: [{
+				count: 4
+				id: "0AF6BD554EF6336D"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "An Iron-Nickel alloy"
@@ -1143,12 +1346,20 @@
 			]
 			icon: "gtceu:resin_printed_circuit_board"
 			id: "4ED5A9AEF7B928BA"
-			rewards: [{
-				count: 4
-				id: "2A1EAEB72424AFB9"
-				item: "gtceu:wood_plate"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 4
+					id: "2A1EAEB72424AFB9"
+					item: "gtceu:wood_plate"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "4953C35E795754AF"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "square"
 			size: 0.75d
 			subtitle: "The circuit-er part of circuits..."
@@ -1214,13 +1425,21 @@
 			]
 			icon: "gtceu:steam_grinder"
 			id: "7FF95F1216D104B2"
-			rewards: [{
-				count: 4
-				id: "36B5ABA86707D569"
-				item: "gtceu:bronze_ingot"
-				random_bonus: 16
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 4
+					id: "36B5ABA86707D569"
+					item: "gtceu:bronze_ingot"
+					random_bonus: 16
+					type: "item"
+				}
+				{
+					count: 4
+					id: "327FC0BDC1E0EE10"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "square"
 			size: 0.75d
 			subtitle: "The Steam Oven's elder brother"
@@ -1270,13 +1489,21 @@
 			]
 			icon: "gtceu:steam_oven"
 			id: "6C25D11A26306168"
-			rewards: [{
-				count: 4
-				id: "72D375E16194CAE2"
-				item: "gtceu:bronze_ingot"
-				random_bonus: 16
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 4
+					id: "72D375E16194CAE2"
+					item: "gtceu:bronze_ingot"
+					random_bonus: 16
+					type: "item"
+				}
+				{
+					count: 4
+					id: "2767C8E370DAFACC"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "square"
 			size: 0.75d
 			subtitle: "The Steam Grinder's big brother"
@@ -1343,12 +1570,20 @@
 			}
 			id: "7DDCB711526F37A0"
 			progression_mode: "linear"
-			rewards: [{
-				count: 2
-				id: "3463AA941A74C11C"
-				item: "gtceu:certus_quartz_gem"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 2
+					id: "3463AA941A74C11C"
+					item: "gtceu:certus_quartz_gem"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "509B9E63BAF09CD0"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "circle"
 			size: 0.66d
 			subtitle: "A higher-tech Backpack! "
@@ -1369,12 +1604,20 @@
 			dependencies: ["03DBF1961AE21C76"]
 			description: ["The Steam Compressor unlocks some tantalising new recipes that will help you to progress towards Steel."]
 			id: "07415D6305C3B1D2"
-			rewards: [{
-				count: 2L
-				id: "1F47D2A131498C25"
-				item: "gtceu:wrought_iron_ingot"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 2
+					id: "283ED04404E57BD0"
+					item: "gtceu:bronze_plate"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "470E3FD3E87A70C9"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "The Steam Compressor compresses..."
@@ -1398,11 +1641,19 @@
 			]
 			icon: "toolbelt:belt"
 			id: "4A993CC40AB6D35C"
-			rewards: [{
-				id: "38A84272E0407C69"
-				item: "toolbelt:pouch"
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "38A84272E0407C69"
+					item: "toolbelt:pouch"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "54BD4CC9481B30E3"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "rsquare"
 			size: 0.5d
 			subtitle: "Take some weight off your inventory"
@@ -1449,6 +1700,12 @@
 			]
 			icon: "gtceu:tin_small_item_pipe"
 			id: "539CF1B85725786D"
+			rewards: [{
+				count: 4
+				id: "7A757248A221C48C"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "All your logistics woes are solved"
@@ -1496,13 +1753,21 @@
 			]
 			icon: "sophisticatedbackpacks:backpack"
 			id: "5E89BDA8943534AF"
-			rewards: [{
-				count: 2
-				id: "7193C5F82152C3EB"
-				item: "minecraft:leather"
-				random_bonus: 2
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 2
+					id: "7193C5F82152C3EB"
+					item: "minecraft:leather"
+					random_bonus: 2
+					type: "item"
+				}
+				{
+					count: 4
+					id: "54AB64FC21B46315"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "circle"
 			size: 0.66d
 			subtitle: "A lower-tech Personal Cell!"
@@ -1584,9 +1849,15 @@
 			id: "15923B47D23CCF34"
 			rewards: [
 				{
-					count: 8
-					id: "48D6923B31E53EC2"
-					item: "gtceu:coke_oven_bricks"
+					count: 16
+					id: "652663E382E2379B"
+					item: "minecraft:bricks"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6215555D7810A115"
+					item: "kubejs:mgt_coin"
 					type: "item"
 				}
 			]
@@ -1692,6 +1963,12 @@
 			]
 			icon: "gtceu:steel_frame"
 			id: "27240865315F9530"
+			rewards: [{
+				count: 4
+				id: "311E4C543A2CF641"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "Spaghetti has never looked so swanky!"
@@ -1703,6 +1980,569 @@
 			title: "Aesthetic Ultra"
 			x: -2.25d
 			y: 1.875d
+		}
+		{
+			dependencies: ["3B6A9412E6813E0D"]
+			description: [
+				"Iron, Copper and Tin will only get you so far. &4Redstone&r and &bDiamond&r will occasionally be required during the &6Steam Age&r, whereas Nickel, Lead and Silver are also nice to have. All will come in handy &asoon enough&r."
+				""
+				"&o&8Consult the ore tab if you're struggling to find these materials!&r"
+			]
+			icon: "gtceu:silver_ingot"
+			id: "62212F2B51AC779E"
+			rewards: [
+				{
+					count: 32
+					id: "2C6F42288FF9B7DA"
+					item: "minecraft:sand"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "5242721C19BCC092"
+					item: "minecraft:clay_ball"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "454EC575EB24B6D1"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 0.66d
+			subtitle: "Sometimes, you gotta be inefficient... to be efficient!"
+			tasks: [
+				{
+					count: 72L
+					id: "37A7D2DE2F82E529"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					count: 28L
+					id: "68684E4712C05221"
+					item: "gtceu:nickel_ingot"
+					type: "item"
+				}
+				{
+					count: 28L
+					id: "59AA0604B02D17EF"
+					item: "gtceu:lead_ingot"
+					type: "item"
+				}
+				{
+					count: 28L
+					id: "0384FDE2E9B1414F"
+					item: "gtceu:silver_ingot"
+					type: "item"
+				}
+				{
+					count: 10L
+					id: "46C1361E3C1678C4"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+			]
+			title: "Early Investments"
+			x: 3.2d
+			y: -4.5d
+		}
+		{
+			dependencies: ["48AED37B4E20A99A"]
+			description: [
+				"Boilers, casings, pipes, steam machines. The next few hours are bronze-coloured, and every one of those crafts is measured in plates."
+				""
+				"The &3Steam Alloy Smelter&r makes &e4 Bronze&r from 3 Copper and 1 Tin with no dust step, so stop grinding by hand and let it run."
+				""
+				"Cassiterite Sand is still your Tin. Bring a stack home every time you pass it."
+			]
+			hide_dependency_lines: true
+			icon: "minecraft:copper_ingot"
+			id: "62191ACEF54330DE"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0101E4BB8B030C94"
+					table_id: 5565586554471138778L
+					type: "choice"
+				}
+				{
+					count: 4
+					id: "6C54EAF4E3018D27"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 0.75d
+			subtitle: "One stack is a warm-up"
+			tasks: [
+				{
+					count: 64L
+					id: "6EBDD4A3AF5DB899"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "3DC7334BDB0AE236"
+					item: "gtceu:bronze_ingot"
+					type: "item"
+				}
+			]
+			title: "Bronze by the Stack"
+			x: -1.125d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1C50A758A1DE25CB"]
+			description: [
+				"The Primitive Blast Furnace is built from Firebricks, and Firebricks are made of &6Fireclay&r."
+				""
+				"Grind &eBrick Dust&r and &eClay Dust&r in the &3Steam Macerator&r and mix them. Then put &e8 Fireclay Dust&r around your &eBrick Wooden Form&r for 8 Compressed Fireclay, and smelt that into Firebricks."
+				""
+				"{@pagebreak}"
+				"&6&lShopping list&r"
+				"Each Firebricks &lblock&r is &e6 Firebricks&r, &e2 Gypsum Dust&r and a &ebucket of liquid Concrete&r (Calcite, Stone, Quartz Sand and Clay dust around a Water Bucket)."
+				""
+				"The furnace needs 32 of those blocks, plus one for the controller: roughly &c200 Firebricks&r and &c66 Gypsum&r."
+				""
+				"Gypsum comes from the same vein as &6Mineral Sand&r, so you may already be standing on it."
+			]
+			hide_dependency_lines: true
+			icon: "gtceu:fireclay_dust"
+			id: "62C6B2C2F6722AD2"
+			rewards: [
+				{
+					count: 16
+					id: "2DEE42AB20332B90"
+					item: "minecraft:clay_ball"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "712830C80F2EC1C7"
+					item: "gtceu:raw_gypsum"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "02BE22561720BB95"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 0.66d
+			subtitle: "Clay, but angrier"
+			tasks: [
+				{
+					count: 16L
+					id: "1904FD3906ECCF10"
+					item: "gtceu:fireclay_dust"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "3E58DD03BB6614D3"
+					item: "gtceu:compressed_fireclay"
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "32BD1587AE13C4BC"
+					item: "gtceu:firebrick"
+					type: "item"
+				}
+			]
+			title: "Fire It Twice"
+			x: -0.05d
+			y: -3.75d
+		}
+		{
+			dependencies: ["40DE888E6025C646"]
+			description: [
+				"&9Mining level 3&r. Real &7Tin&r and &7Cassiterite&r veins finally break, along with &7Galena&r, &aGarnierite&r, &cRedstone&r and &bDiamond&r."
+				""
+				"Go back to every Tin vein you waypointed and swore at. The Mining Hammer clears a 3x3, so it's worth the extra plates if you have a big vein nearby."
+			]
+			id: "3B6A9412E6813E0D"
+			rewards: [
+				{
+					count: 8
+					id: "588748D30D231CC7"
+					item: "gtceu:raw_cassiterite"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6ABCF011D1AF1061"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 0.75d
+			subtitle: "Cassiterite Sand sends its regards"
+			tasks: [{
+				icon: "gtceu:steel_pickaxe"
+				id: "727D056215AD0B17"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "gtceu:steel_pickaxe"
+							}
+							{
+								Count: 1b
+								id: "gtceu:steel_mining_hammer"
+							}
+						]
+					}
+				}
+				title: "A Steel Pickaxe or Mining Hammer"
+				type: "item"
+			}]
+			title: "Now We Can Mine Tin"
+			x: 3.2d
+			y: -3.6d
+		}
+		{
+			dependencies: ["5D17DFCF6672404C"]
+			description: [
+				"LV is built from Steel. Hulls, motors, tools, pipes, and a Coke Oven that never gets a day off."
+				""
+				"If you only have one blast furnace running, build another. They're slow, but they don't complain, and two of them turn a wait into a shift."
+				""
+				"This is the last stack you'll have to babysit. The &6Electric Blast Furnace&r takes over in LV."
+			]
+			id: "5401FD7DD14D3B63"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5DBC066D0E3A9044"
+					table_id: 2947180845467582595L
+					type: "choice"
+				}
+				{
+					count: 4
+					id: "61DA2D5A10DC94B7"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 0.75d
+			subtitle: "64 ingots, 128 coke, 1 nap"
+			tasks: [{
+				count: 64L
+				id: "236E3ADA5BA6932C"
+				item: "gtceu:steel_ingot"
+				type: "item"
+			}]
+			title: "Heart of Steel"
+			x: 3.3d
+			y: -2.7d
+		}
+		{
+			dependencies: ["7CAD6FF241A827F7"]
+			description: [
+				"Since you've gone to the trouble of a portal, don't come back with only Sulfur."
+				""
+				"&eNether Quartz&r goes into comparators, observers and later &dAE2&r. &eGlowstone&r becomes lighting and lens material. &eSoul Sand&r grows Nether Wart, and it's a nice thing to throw under a mob you don't like."
+				""
+				"Vanilla blocks work. Quartz and other ore veins down here are Flint-level."
+			]
+			icon: "minecraft:quartz"
+			id: "01CC2671A4A5ED26"
+			rewards: [
+				{
+					count: 2
+					id: "368B6445DC5B9526"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5511DCE2F5E6C677"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 0.66d
+			subtitle: "A small shopping list"
+			tasks: [
+				{
+					count: 16L
+					id: "5F66BB5846AEE0DA"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "6D47881D9E750D56"
+					item: "minecraft:glowstone_dust"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "45C01149E175E728"
+					item: "minecraft:soul_sand"
+					type: "item"
+				}
+			]
+			title: "While You Were in Hell"
+			x: 4.5d
+			y: -2.7d
+		}
+		{
+			dependencies: ["77EA56D16A9B3BFC"]
+			description: [
+				"Every insulated cable in LV is wrapped in Rubber, and one long cable run eats a stack without blinking."
+				""
+				"The &3Steam Extractor&r gets &e3&r Raw Rubber out of a single Sticky Resin, and some out of Rubber Logs, saplings and leaves too. Then the Alloy Smelter wants &e3 Raw Rubber and 1 Sulfur&r per Ingot."
+			]
+			id: "049912D7BE570D95"
+			rewards: [
+				{
+					count: 4
+					id: "662417008760DAC3"
+					item: "gtceu:sulfur_dust"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7EE0E5C2ECA8B663"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 0.66d
+			subtitle: "Insulation is not optional"
+			tasks: [{
+				count: 32L
+				id: "5FDF0D6AD94E097D"
+				item: "gtceu:rubber_ingot"
+				type: "item"
+			}]
+			title: "Burning Rubber"
+			x: 9.0d
+			y: -0.375d
+		}
+		{
+			dependencies: ["3CF550B81716B8B9"]
+			description: [
+				"Vacuum Tubes are ULV circuits, and they never quite go away. Machine recipes and every early circuit keep asking for them."
+				""
+				"Make sixteen now while the glass and wire are already on the bench. Future you will be very grateful and slightly smug."
+			]
+			id: "3153431B3494B782"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "18B5CBB8A4DA9AAA"
+					table_id: 7075524155177618159L
+					type: "choice"
+				}
+				{
+					count: 4
+					id: "36927B2513B24A1C"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 0.66d
+			subtitle: "Mind the gap"
+			tasks: [{
+				count: 16L
+				id: "3D141EE7343F5A1C"
+				item: "gtceu:vacuum_tube"
+				type: "item"
+			}]
+			title: "Tube Station"
+			x: 5.625d
+			y: 1.7d
+		}
+		{
+			dependencies: ["54AF8696674766B4"]
+			description: [
+				"Red Alloy carries ULV power without a single amp of loss, and it's inside circuits, cables and Redstone parts all over the pack."
+				""
+				"One Copper and four Redstone make one Ingot. A stack of Redstone goes quickly, so mark the first vein you find."
+			]
+			id: "19822173BBE6043F"
+			rewards: [
+				{
+					count: 8
+					id: "6FABF443CEC3DA73"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "0EBB0F0469F8F827"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 0.66d
+			subtitle: "Copper with opinions"
+			tasks: [{
+				count: 16L
+				id: "732D397DC2A744A6"
+				item: "gtceu:red_alloy_ingot"
+				type: "item"
+			}]
+			title: "Seeing Red"
+			x: 4.5d
+			y: 2.4d
+		}
+		{
+			dependencies: ["5DD49D500327A0E2"]
+			description: [
+				"Bronze Plates and a Hammer are all that stood between you and the &dTinkers'&r Smeltery."
+				""
+				"It melts ore and casts tool parts, so your Tinkers' pickaxe can move past stone. Grout is Sand, Gravel and Clay by hand, and an LV Mixer gets twice as much out of the same pile later on."
+				""
+				"It's a side road. GregTech machines still make the plates, rods and wires."
+			]
+			hide_dependency_lines: true
+			icon: "tconstruct:smeltery_controller"
+			id: "50C6181AF5109906"
+			optional: true
+			rewards: [{
+				count: 4
+				id: "450B882A96793DDF"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 0.66d
+			subtitle: "Hot, orange, optional"
+			tasks: [
+				{
+					id: "3526E9614585C2E9"
+					item: "tconstruct:smeltery_controller"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "17F57632C90C8EDB"
+					item: "tconstruct:seared_bricks"
+					type: "item"
+				}
+			]
+			title: "The Smeltery Works"
+			x: -2.25d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5DD49D500327A0E2"]
+			description: [
+				"&5Apotheosis&r gear drops with random affixes. The &5Simple Reforging Table&r lets you roll them again for a few materials and some levels."
+				""
+				"It only handles the lower rarities. The bigger table wants Aluminium and MV circuits, so keep any good drops in a chest until then."
+			]
+			id: "7943A7A60D00FA75"
+			optional: true
+			rewards: [{
+				count: 4
+				id: "3D391F6C946EFEF0"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 0.66d
+			subtitle: "+3% to being lucky"
+			tasks: [{
+				id: "38EE0314CD32E0DC"
+				item: "apotheosis:simple_reforging_table"
+				type: "item"
+			}]
+			title: "Reroll the Dice"
+			x: -2.25d
+			y: -0.375d
+		}
+		{
+			dependencies: ["3B6A9412E6813E0D"]
+			description: [
+				"Two Steel-tier tables for the gear pile in your chest."
+				""
+				"The &5Salvaging Table&r breaks affixed gear down into the materials that reforging costs. The &5Gem Cutting Table&r merges and upgrades the gems that mobs drop, which you then put into sockets."
+				""
+				"You'll need an &eAnvil&r and a &bDiamond Plate&r, so bring your wallet."
+			]
+			icon: "apotheosis:salvaging_table"
+			id: "69741BE57C9FFAE0"
+			optional: true
+			rewards: [{
+				count: 4
+				id: "1821EC367465A7F8"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 0.66d
+			subtitle: "Is another one's gem dust"
+			tasks: [
+				{
+					id: "73C940B5B64BAC68"
+					item: "apotheosis:salvaging_table"
+					type: "item"
+				}
+				{
+					id: "759C62D2D142909C"
+					item: "apotheosis:gem_cutting_table"
+					type: "item"
+				}
+			]
+			title: "One Mob's Trash"
+			x: 4.35d
+			y: -3.6d
+		}
+		{
+			dependencies: ["3B6A9412E6813E0D"]
+			description: [
+				"Two &bDiamond Plates&r, three &9Steel Plates&r, Obsidian, a Book and some red Carpet. Enchanting waits for Steel here because &5Apotheosis&r turns it into something much stronger than vanilla."
+				""
+				"Different bookshelves raise different stats. Hover the table's bars to see what Eterna, Quanta and Arcana actually do before you spend 30 levels on Bane of Arthropods."
+			]
+			id: "78A80C7A5630C840"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "0DF5FAF1D7CD718D"
+					item: "minecraft:lapis_lazuli"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "31D299EB1DA64362"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 0.66d
+			subtitle: "Level 30 is just the start"
+			tasks: [{
+				id: "7476160BE7B19481"
+				item: "minecraft:enchanting_table"
+				type: "item"
+			}]
+			title: "Reading Is Power"
+			x: 5.5d
+			y: -3.6d
 		}
 	]
 	subtitle: ["Harness the power of Steam and learn the basics"]

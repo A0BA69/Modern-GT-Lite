@@ -1,12 +1,12 @@
 name = "Modern GT Lite"
 author = "Aoba"
-version = "1.2.0"
+version = "1.2.2a"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "6c7386ef82e61ab4a0e5c3835c21f0a908cf9ff560593cf9fe8bc0c9dd93495f"
+hash = "96950d3d5e7a270e398b59a9ce861309037de5762391927e305ec6d15da6cfb0"
 
 [versions]
 forge = "47.4.10"

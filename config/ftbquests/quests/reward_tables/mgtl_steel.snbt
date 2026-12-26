@@ -1,0 +1,16 @@
+{
+	id: "28E67D5D36EE4083"
+	loot_size: 1
+	order_index: 20
+	rewards: [
+		{
+			count: 4
+			item: "gtceu:steel_ingot"
+		}
+		{
+			item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_steam" } }
+		}
+	]
+	title: "Steel or a Crate"
+	use_title: true
+}

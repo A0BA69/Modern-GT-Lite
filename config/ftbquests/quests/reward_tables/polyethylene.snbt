@@ -4,29 +4,13 @@
 	order_index: 2
 	rewards: [
 		{
-			item: {
-				Count: 1
-				id: "gtceu:aluminium_fluid_cell"
-				tag: {
-					Fluid: {
-						Amount: 32000
-						FluidName: "gtceu:naphtha"
-					}
-				}
-			}
+			count: 8
+			item: "gtceu:polyethylene_plate"
 		}
 		{
-			item: {
-				Count: 1
-				id: "gtceu:aluminium_fluid_cell"
-				tag: {
-					Fluid: {
-						Amount: 32000
-						FluidName: "gtceu:ethanol"
-					}
-				}
-			}
+			item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_lv" } }
 		}
 	]
-	title: "polyethylene"
+	title: "Plastic or a Crate"
+	use_title: true
 }

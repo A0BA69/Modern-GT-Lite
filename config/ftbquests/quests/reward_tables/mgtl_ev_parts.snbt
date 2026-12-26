@@ -1,0 +1,23 @@
+{
+	id: "7EB485EDA977E2DB"
+	loot_size: 1
+	order_index: 37
+	rewards: [
+		{
+			count: 2
+			item: "gtceu:ev_electric_motor"
+		}
+		{
+			count: 2
+			item: "gtceu:ev_electric_pump"
+		}
+		{
+			item: "gtceu:ev_robot_arm"
+		}
+		{
+			item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_ev" } }
+		}
+	]
+	title: "EV Parts"
+	use_title: true
+}

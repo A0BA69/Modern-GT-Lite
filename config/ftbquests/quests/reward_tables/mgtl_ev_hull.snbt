@@ -1,0 +1,15 @@
+{
+	id: "6B4A07C04F46DB78"
+	loot_size: 1
+	order_index: 36
+	rewards: [
+		{
+			item: "gtceu:ev_machine_hull"
+		}
+		{
+			item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_ev" } }
+		}
+	]
+	title: "Hull or a Crate"
+	use_title: true
+}

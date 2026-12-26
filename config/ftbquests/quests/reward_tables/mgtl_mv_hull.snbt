@@ -1,0 +1,15 @@
+{
+	id: "17F7FAEC49A4B019"
+	loot_size: 1
+	order_index: 26
+	rewards: [
+		{
+			item: "gtceu:mv_machine_hull"
+		}
+		{
+			item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_mv" } }
+		}
+	]
+	title: "Hull or a Crate"
+	use_title: true
+}

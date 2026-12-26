@@ -1,0 +1,1871 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "coin_exchange"
+	group: ""
+	icon: "kubejs:mgt_coin"
+	id: "204C32965A7D1C3C"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["290BD61462DCEF98"]
+			description: [
+				"Got coins and no patience? Spend them here."
+				""
+				"Every trade on this tab can be repeated as often as you like. &eClick the coin task&r to hand over the coins, then claim the item. Nothing is taken until you click."
+				"{@pagebreak}"
+				"Trades unlock &abehind the quest that made you craft the item&r. You'll never see a motor for sale before you've built a few yourself."
+				""
+				"Rows go up by tier: Stone, Steam, LV, MV, HV, and everything above that. The &dCrates&r at the end of each row are a gamble. The rest are fixed prices."
+				"{@pagebreak}"
+				"Prices are meant for &eemergencies&r, for that one motor you're missing at midnight. Coins only come from quests, so there's a limited number of them. A proper production line will always beat a shop."
+			]
+			icon: "kubejs:mgt_coin"
+			id: "38A1DF42C0044598"
+			shape: "circle"
+			size: 1.2d
+			subtitle: "No refunds, no haggling"
+			tasks: [{
+				id: "7EF069274EB9F566"
+				title: "Take my money"
+				type: "checkmark"
+			}]
+			title: "The Coin Exchange"
+			x: -1.8d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["38A1DF42C0044598"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:clay_ball"
+			id: "0705A44C95898B99"
+			rewards: [{
+				count: 16
+				id: "4FD964B340E97183"
+				item: "minecraft:clay_ball"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&64 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 4L
+				id: "4F9801487D4AE9BC"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "16 Clay"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["38A1DF42C0044598"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:sand"
+			id: "6540189E4C7918B7"
+			rewards: [{
+				count: 32
+				id: "68F03628A9BB8EA5"
+				item: "minecraft:sand"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&64 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 4L
+				id: "264DA9A925CF6740"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "32 Sand"
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["38A1DF42C0044598"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:gravel"
+			id: "218558C0DC9851DA"
+			rewards: [{
+				count: 32
+				id: "5798A3336737BB10"
+				item: "minecraft:gravel"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&64 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 4L
+				id: "6A3DA056BD7D3466"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "32 Gravel"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["38A1DF42C0044598"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:oak_log"
+			id: "708E49987D4BF6DB"
+			rewards: [{
+				count: 32
+				id: "7889729104EA3EC1"
+				item: "minecraft:oak_log"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&66 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 6L
+				id: "3B5323213C669196"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "32 Oak Logs"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"07037F2F2FE66737"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:cooked_beef"
+			id: "574ECAA1CF116D32"
+			rewards: [{
+				count: 16
+				id: "38E3DDB254F00A65"
+				item: "minecraft:cooked_beef"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&66 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 6L
+				id: "4A6B55CA1FF339F1"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "16 Steaks"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"00A9132A4F198117"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:coal"
+			id: "482459107477FA11"
+			rewards: [{
+				count: 16
+				id: "4DDB8972AC9B5A33"
+				item: "minecraft:coal"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&66 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 6L
+				id: "01A6342F4748696B"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "16 Coal"
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"1ECBA1CBFFB9F625"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "gtceu:raw_goethite"
+			id: "5843EC8661E96853"
+			rewards: [{
+				count: 16
+				id: "68B30DD274EA9AB2"
+				item: "gtceu:raw_goethite"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&68 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 8L
+				id: "7B445FD7CF6CF6C3"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "16 Raw Goethite"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"039AAC84844C1F1C"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "gtceu:raw_cassiterite_sand"
+			id: "1AB645B8881A14D8"
+			rewards: [{
+				count: 16
+				id: "35DD6C2A72305D2E"
+				item: "gtceu:raw_cassiterite_sand"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&610 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 10L
+				id: "0F927906C428DE95"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "16 Raw Cassiterite Sand"
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"62212F2B51AC779E"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:redstone"
+			id: "5E377982C8A5C376"
+			rewards: [{
+				count: 16
+				id: "52876F40864D5A9F"
+				item: "minecraft:redstone"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&612 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 12L
+				id: "4FC50366D63EF5B0"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "16 Redstone"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"199C7B7245248A6D"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_stone" } }
+			id: "66EBF7F9610C0C03"
+			rewards: [{
+				id: "13DE2F50040C9DF4"
+				item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_stone" } }
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&68 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 8L
+				id: "032D9A2524C8436C"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "Stone Age Crate"
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"315DBB3B23F95E0D"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "gtceu:bronze_ingot"
+			id: "1BF33C555E42CA62"
+			rewards: [{
+				count: 16
+				id: "60C96C12BE963949"
+				item: "gtceu:bronze_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&616 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 16L
+				id: "54334EE08898018F"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "16 Bronze Ingots"
+			x: 0.0d
+			y: 1.2d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"6B996181F0259D11"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "gtceu:coke_gem"
+			id: "07F6393EA0B7A5CC"
+			rewards: [{
+				count: 16
+				id: "07785DF03642238B"
+				item: "gtceu:coke_gem"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&612 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 12L
+				id: "243EC4CCE5BEDF31"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "16 Coke"
+			x: 1.0d
+			y: 1.2d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"62C6B2C2F6722AD2"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "gtceu:firebrick"
+			id: "53CDB9DF97D7F554"
+			rewards: [{
+				count: 32
+				id: "5DD977EA14779959"
+				item: "gtceu:firebrick"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&620 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 20L
+				id: "5C7404627C91CA53"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "32 Firebricks"
+			x: 2.0d
+			y: 1.2d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"236C886D50A99785"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "gtceu:sulfur_dust"
+			id: "1BD40ECCD308AAAF"
+			rewards: [{
+				count: 16
+				id: "48DF5048FFD82E7B"
+				item: "gtceu:sulfur_dust"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&610 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 10L
+				id: "167D0283178C90C1"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "16 Sulfur Dust"
+			x: 3.0d
+			y: 1.2d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"5D17DFCF6672404C"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "gtceu:steel_ingot"
+			id: "449005CDEAC7C099"
+			rewards: [{
+				count: 8
+				id: "0B26BAD9B16FA3BD"
+				item: "gtceu:steel_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&620 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 20L
+				id: "2CE145A762AD07BE"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "8 Steel Ingots"
+			x: 4.0d
+			y: 1.2d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"3144DC68B266730C"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "gtceu:sticky_resin"
+			id: "6F1201C4BD7D7FD0"
+			rewards: [{
+				count: 8
+				id: "1C2D93ACE3EE8821"
+				item: "gtceu:sticky_resin"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&610 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 10L
+				id: "3B9C772A3E024821"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "8 Sticky Resin"
+			x: 5.0d
+			y: 1.2d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"049912D7BE570D95"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "gtceu:rubber_ingot"
+			id: "3F4D303407C9A9C2"
+			rewards: [{
+				count: 16
+				id: "2FC91026805A86C8"
+				item: "gtceu:rubber_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&616 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 16L
+				id: "05A83F6C3DB94876"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "16 Rubber Bars"
+			x: 6.0d
+			y: 1.2d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"19822173BBE6043F"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "gtceu:red_alloy_ingot"
+			id: "4EB36A5E2D5AC44C"
+			rewards: [{
+				count: 8
+				id: "6BB80F6EA84CB67C"
+				item: "gtceu:red_alloy_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&612 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 12L
+				id: "133894EBBCBDE3B9"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "8 Red Alloy Ingots"
+			x: 7.0d
+			y: 1.2d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"3153431B3494B782"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "gtceu:vacuum_tube"
+			id: "5584AF08F1A2CE02"
+			rewards: [{
+				count: 8
+				id: "5A9A8B281CB68563"
+				item: "gtceu:vacuum_tube"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&614 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 14L
+				id: "5B71603533D1B9C3"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "8 Vacuum Tubes"
+			x: 8.0d
+			y: 1.2d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"7E95417729687AF6"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_steam" } }
+			id: "040CE57FBCECF508"
+			rewards: [{
+				id: "14A3D651B3E0A573"
+				item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_steam" } }
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&612 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 12L
+				id: "0A1D974DB97D3FE6"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "Steam Age Crate"
+			x: 9.0d
+			y: 1.2d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"595F210E9B815AA7"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "gtceu:tin_single_cable"
+			id: "679303EA52E95AEA"
+			rewards: [{
+				count: 16
+				id: "06EA1B043B939B90"
+				item: "gtceu:tin_single_cable"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&614 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 14L
+				id: "68D8C70E879C5410"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "16 Tin Cables"
+			x: 0.0d
+			y: 2.4d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"5A8F0124E07D5025"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "gtceu:lv_electric_motor"
+			id: "5E3FCF3500C1AB67"
+			rewards: [{
+				count: 4
+				id: "2EB79E86F9F0076F"
+				item: "gtceu:lv_electric_motor"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&620 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 20L
+				id: "1F172F0D5F0082B9"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "4 LV Motors"
+			x: 1.0d
+			y: 2.4d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"2F7617C0C4B330DE"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "gtceu:lv_electric_pump"
+			id: "7337AA9E58B32D12"
+			rewards: [{
+				count: 2
+				id: "2BC3377CB880C027"
+				item: "gtceu:lv_electric_pump"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&616 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 16L
+				id: "04F6304429B63320"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "2 LV Pumps"
+			x: 2.0d
+			y: 2.4d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"38993B4697B0E16C"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "gtceu:lv_electric_piston"
+			id: "4612BB29DAE194FF"
+			rewards: [{
+				count: 2
+				id: "7114BA3540A695B4"
+				item: "gtceu:lv_electric_piston"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&616 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 16L
+				id: "6404E4C1A31AE0C9"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "2 LV Pistons"
+			x: 3.0d
+			y: 2.4d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"288CE4AA4C5AA8BF"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "gtceu:lv_conveyor_module"
+			id: "6D7C43ABE4C1855D"
+			rewards: [{
+				count: 2
+				id: "3AAA0C98D8386DD9"
+				item: "gtceu:lv_conveyor_module"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&614 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 14L
+				id: "6D114423FCA5DC6E"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "2 LV Conveyors"
+			x: 4.0d
+			y: 2.4d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"3DE7A2B91CFF48F6"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "gtceu:lv_robot_arm"
+			id: "6631986BF0B4A9AB"
+			rewards: [{
+				id: "6BAABEB7008A839B"
+				item: "gtceu:lv_robot_arm"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&616 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 16L
+				id: "685BF7BAF38F0BB6"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "LV Robot Arm"
+			x: 5.0d
+			y: 2.4d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"4B979482EF026BFF"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "gtceu:basic_electronic_circuit"
+			id: "33A0901F9ECD5CA6"
+			rewards: [{
+				count: 4
+				id: "4C092C945EF39EB5"
+				item: "gtceu:basic_electronic_circuit"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&620 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 20L
+				id: "54AD5288B7C3B59E"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "4 Basic Circuits"
+			x: 6.0d
+			y: 2.4d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"1BD08429918D6839"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "gtceu:lv_machine_hull"
+			id: "3CFEEB636CB37A45"
+			rewards: [{
+				count: 2
+				id: "6608E770FBF70A2E"
+				item: "gtceu:lv_machine_hull"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&624 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 24L
+				id: "407159DFCCCE2031"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "2 LV Hulls"
+			x: 7.0d
+			y: 2.4d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"22997534983F6812"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "gtceu:empty_mold"
+			id: "5F1AD1E74DBAC229"
+			rewards: [{
+				count: 2
+				id: "1D621DD8B6A72D14"
+				item: "gtceu:empty_mold"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&614 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 14L
+				id: "66D4D211988023EC"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "2 Empty Molds"
+			x: 8.0d
+			y: 2.4d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"43134E22E2014DBB"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_lv" } }
+			id: "6B608C4522F28805"
+			rewards: [{
+				id: "2F4534C9163E1B09"
+				item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_lv" } }
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&624 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 24L
+				id: "4CC3C69296F22CA0"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "LV Crate"
+			x: 9.0d
+			y: 2.4d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"61F3FFDAFF342803"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "gtceu:aluminium_ingot"
+			id: "288A27C5B2337958"
+			rewards: [{
+				count: 8
+				id: "0FEBF90193E43B6D"
+				item: "gtceu:aluminium_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&624 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 24L
+				id: "402BB6601F4B1B15"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "8 Aluminium Ingots"
+			x: 0.0d
+			y: 3.6d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"431B9EDE6E7B1C8C"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "gtceu:polyethylene_plate"
+			id: "66E05E8269AD7514"
+			rewards: [{
+				count: 16
+				id: "5693652FEA0E26C2"
+				item: "gtceu:polyethylene_plate"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&620 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 20L
+				id: "7C2E1232255E3EE1"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "16 Polyethylene Sheets"
+			x: 1.0d
+			y: 3.6d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"1BE0349B8F3890D3"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "gtceu:mv_electric_motor"
+			id: "3C16CF705B9A82F3"
+			rewards: [{
+				count: 2
+				id: "16072E461A174367"
+				item: "gtceu:mv_electric_motor"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&628 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 28L
+				id: "096950A41F0A2B69"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "2 MV Motors"
+			x: 2.0d
+			y: 3.6d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"1BE0349B8F3890D3"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "gtceu:mv_electric_pump"
+			id: "511C7E5640EFD517"
+			rewards: [{
+				id: "617EEA97EA7AA44F"
+				item: "gtceu:mv_electric_pump"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&624 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 24L
+				id: "67FFABD45DFEFEDF"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "MV Pump"
+			x: 3.0d
+			y: 3.6d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"1BE0349B8F3890D3"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "gtceu:mv_conveyor_module"
+			id: "48E96556BC7F4E15"
+			rewards: [{
+				count: 2
+				id: "7B1EE7A6F1ACD204"
+				item: "gtceu:mv_conveyor_module"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&628 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 28L
+				id: "7C84D971539330A7"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "2 MV Conveyors"
+			x: 4.0d
+			y: 3.6d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"1BE0349B8F3890D3"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "gtceu:mv_robot_arm"
+			id: "58EC86E86EB36C59"
+			rewards: [{
+				id: "38E4A5B354B33DD0"
+				item: "gtceu:mv_robot_arm"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&632 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 32L
+				id: "500F8ECE0F99A8F2"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "MV Robot Arm"
+			x: 5.0d
+			y: 3.6d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"0DBC148D92A9F69F"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "gtceu:good_electronic_circuit"
+			id: "2B9A5060654625FD"
+			rewards: [{
+				count: 2
+				id: "0A5297D02770A120"
+				item: "gtceu:good_electronic_circuit"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&632 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 32L
+				id: "3573610B49C777E3"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "2 Good Circuits"
+			x: 6.0d
+			y: 3.6d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"5341FE2E2AA0840B"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "gtceu:mv_machine_hull"
+			id: "5E7054EACB122A65"
+			rewards: [{
+				count: 2
+				id: "4D03040534EA80AE"
+				item: "gtceu:mv_machine_hull"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&632 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 32L
+				id: "7D6CE088805BD5CC"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "2 MV Hulls"
+			x: 7.0d
+			y: 3.6d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"7915C9AEDB390043"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "gtceu:stainless_steel_ingot"
+			id: "77ED642DC5DB9089"
+			rewards: [{
+				count: 4
+				id: "191BAAD33E68ACC3"
+				item: "gtceu:stainless_steel_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&632 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 32L
+				id: "49D42BC5D34AD7D4"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "4 Stainless Steel Ingots"
+			x: 8.0d
+			y: 3.6d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"4EDAEEF429E78EE7"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_mv" } }
+			id: "5D4B62F3C5066249"
+			rewards: [{
+				id: "70F416F2ACBD8B8A"
+				item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_mv" } }
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&636 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 36L
+				id: "5263AC0E694D3B77"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "MV Crate"
+			x: 9.0d
+			y: 3.6d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"4024C831C77101CA"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "minecraft:ender_pearl"
+			id: "65306A378CAA0B31"
+			rewards: [{
+				count: 4
+				id: "29B7655D754651F1"
+				item: "minecraft:ender_pearl"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&640 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 40L
+				id: "46920A45FC092233"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "4 Ender Pearls"
+			x: 0.0d
+			y: 4.8d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"029CF0D9E5097F87"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "gtceu:hv_electric_motor"
+			id: "4B0C42A5EC9550AE"
+			rewards: [{
+				count: 2
+				id: "1BA94BF9165FA5AF"
+				item: "gtceu:hv_electric_motor"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&640 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 40L
+				id: "37A6D08EB90539B6"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "2 HV Motors"
+			x: 1.0d
+			y: 4.8d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"029CF0D9E5097F87"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "gtceu:hv_electric_pump"
+			id: "4EA2CA6F91E4B4D9"
+			rewards: [{
+				id: "5BE8AB81A402FF3C"
+				item: "gtceu:hv_electric_pump"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&632 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 32L
+				id: "207C83650C100714"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "HV Pump"
+			x: 2.0d
+			y: 4.8d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"029CF0D9E5097F87"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "gtceu:hv_conveyor_module"
+			id: "4AB3C8F2112E4DC7"
+			rewards: [{
+				count: 2
+				id: "7688BACEBCAF9494"
+				item: "gtceu:hv_conveyor_module"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&640 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 40L
+				id: "47DDDF868212D867"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "2 HV Conveyors"
+			x: 3.0d
+			y: 4.8d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"029CF0D9E5097F87"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "gtceu:hv_robot_arm"
+			id: "2D8E7666AE359A69"
+			rewards: [{
+				id: "77938B1034CC9BF8"
+				item: "gtceu:hv_robot_arm"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&648 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 48L
+				id: "0D0C7721333327BF"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "HV Robot Arm"
+			x: 4.0d
+			y: 4.8d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"26394C1290D70AB6"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "gtceu:advanced_integrated_circuit"
+			id: "39E0D169858A0D5A"
+			rewards: [{
+				count: 2
+				id: "6B7A23B2773C5459"
+				item: "gtceu:advanced_integrated_circuit"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&648 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 48L
+				id: "14F52C557236234D"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "2 HV Circuits"
+			x: 5.0d
+			y: 4.8d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"2D01E80DE837F6A6"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "gtceu:hv_machine_hull"
+			id: "6EBBDF1E549EA086"
+			rewards: [{
+				count: 2
+				id: "5BA69803BCE18FE6"
+				item: "gtceu:hv_machine_hull"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&656 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 56L
+				id: "56CC715AD51D029A"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "2 HV Hulls"
+			x: 6.0d
+			y: 4.8d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"3D4A8139C0AAABA9"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "gtceu:titanium_ingot"
+			id: "48385FE48E6F6B34"
+			rewards: [{
+				count: 4
+				id: "133E1EEFD503A148"
+				item: "gtceu:titanium_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&648 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 48L
+				id: "192186C1351FB73F"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "4 Titanium Ingots"
+			x: 7.0d
+			y: 4.8d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"2360AA168197B443"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_hv" } }
+			id: "79C21C839917D33A"
+			rewards: [{
+				id: "22C9ECF94C9A1E43"
+				item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_hv" } }
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&648 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 48L
+				id: "4E49A0F9884DB468"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "HV Crate"
+			x: 8.0d
+			y: 4.8d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"26575D4FEB3D3F62"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "gtceu:ev_electric_motor"
+			id: "7A87B47FC6CA8561"
+			rewards: [{
+				count: 2
+				id: "60050416D0DE1F6C"
+				item: "gtceu:ev_electric_motor"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&664 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "35412700BBC0EE20"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "2 EV Motors"
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"26575D4FEB3D3F62"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "gtceu:ev_electric_pump"
+			id: "6F535E1A800477CF"
+			rewards: [{
+				id: "4A672890A920FBE2"
+				item: "gtceu:ev_electric_pump"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&656 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 56L
+				id: "2ABF7FD923161A82"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "EV Pump"
+			x: 1.0d
+			y: 6.0d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"26575D4FEB3D3F62"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "gtceu:ev_robot_arm"
+			id: "1894CD741C023BFC"
+			rewards: [{
+				id: "390AF0024B7BAD27"
+				item: "gtceu:ev_robot_arm"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&672 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 72L
+				id: "4FDB6099B28643CC"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "EV Robot Arm"
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"4AFD3073C731A1E4"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "gtceu:micro_processor_computer"
+			id: "34ADCDCE4A2492E4"
+			rewards: [{
+				id: "5A03662402008913"
+				item: "gtceu:micro_processor_computer"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&680 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 80L
+				id: "78921651E6989C7F"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "EV Circuit"
+			x: 3.0d
+			y: 6.0d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"40C178BB0D823C84"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "gtceu:ev_machine_hull"
+			id: "2BC7B066C12A6CF0"
+			rewards: [{
+				id: "0FE741F15B0D8185"
+				item: "gtceu:ev_machine_hull"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&664 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "496BCF61DEF0045B"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "EV Hull"
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"5E31966EE3861217"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "gtceu:tungsten_steel_ingot"
+			id: "29AEA0E9111EA5BB"
+			rewards: [{
+				count: 4
+				id: "1774BEC39F39D6C7"
+				item: "gtceu:tungsten_steel_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&664 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "3DFBC77B57FDD6BB"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "4 Tungstensteel Ingots"
+			x: 5.0d
+			y: 6.0d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"4418FB61B5DC8CAF"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "gtceu:platinum_ingot"
+			id: "30F7761087310940"
+			rewards: [{
+				count: 4
+				id: "76967AE85634B187"
+				item: "gtceu:platinum_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&672 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 72L
+				id: "26986A95D1CCDA7F"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "4 Platinum Ingots"
+			x: 6.0d
+			y: 6.0d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"1B2E09102C5323A2"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_ev" } }
+			id: "11095E5925010C7E"
+			rewards: [{
+				id: "4D5A572A2D857BAF"
+				item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_ev" } }
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&664 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "4B1484CECE467A55"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "EV Crate"
+			x: 7.0d
+			y: 6.0d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"01AB252C72B565FE"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "gtceu:iv_electric_motor"
+			id: "106B0A769E836816"
+			rewards: [{
+				count: 2
+				id: "43D3F564CD897341"
+				item: "gtceu:iv_electric_motor"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&696 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 96L
+				id: "1FB29EBACF8C8231"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "2 IV Motors"
+			x: 0.0d
+			y: 7.2d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"01AB252C72B565FE"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "gtceu:iv_electric_pump"
+			id: "60BC63027A183F99"
+			rewards: [{
+				id: "714536489A3BC99C"
+				item: "gtceu:iv_electric_pump"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&680 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 80L
+				id: "042B0BD18A495233"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "IV Pump"
+			x: 1.0d
+			y: 7.2d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"01AB252C72B565FE"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "gtceu:iv_robot_arm"
+			id: "611597A76B3EC5E9"
+			rewards: [{
+				id: "04B48923FB4B948D"
+				item: "gtceu:iv_robot_arm"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&696 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 96L
+				id: "0F4980615DDC2E34"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "IV Robot Arm"
+			x: 2.0d
+			y: 7.2d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"33112049780E3B6F"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: "gtceu:hssg_ingot"
+			id: "2D96F3242528742F"
+			rewards: [{
+				count: 4
+				id: "768CC66EE1175702"
+				item: "gtceu:hssg_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&680 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 80L
+				id: "6955F79225D0CDC4"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "4 HSS-G Ingots"
+			x: 3.0d
+			y: 7.2d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"38A1DF42C0044598"
+				"12E1696A955EA89E"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_iv" } }
+			id: "0530F2AEC2BEE7E8"
+			rewards: [{
+				id: "29A9EEE935E7EF13"
+				item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_iv" } }
+				type: "item"
+			}]
+			shape: "square"
+			size: 0.8d
+			subtitle: "&688 coins&r"
+			tasks: [{
+				consume_items: true
+				count: 88L
+				id: "034C9B1322DFD349"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			title: "IV Crate"
+			x: 4.0d
+			y: 7.2d
+		}
+	]
+	subtitle: ["Turn quest money into things you already know how to make"]
+	title: "Coin Exchange"
+}

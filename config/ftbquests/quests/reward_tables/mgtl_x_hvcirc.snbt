@@ -1,0 +1,15 @@
+{
+	id: "51C39AEBFA5A0482"
+	loot_size: 1
+	order_index: 61
+	rewards: [
+		{
+			item: "gtceu:advanced_integrated_circuit"
+		}
+		{
+			item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_mv" } }
+		}
+	]
+	title: "HV Circuit or a Crate"
+	use_title: true
+}
