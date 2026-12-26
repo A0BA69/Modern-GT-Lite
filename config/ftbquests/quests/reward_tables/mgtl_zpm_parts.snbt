@@ -1,0 +1,22 @@
+{
+	id: "646C19E1E5B5F15C"
+	loot_size: 1
+	order_index: 48
+	rewards: [
+		{
+			count: 2
+			item: "gtceu:zpm_electric_motor"
+		}
+		{
+			item: "gtceu:zpm_electric_pump"
+		}
+		{
+			item: "gtceu:zpm_robot_arm"
+		}
+		{
+			item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_iv" } }
+		}
+	]
+	title: "ZPM Parts"
+	use_title: true
+}

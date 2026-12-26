@@ -1,0 +1,20 @@
+{
+	id: "75805923D68FB9F7"
+	loot_size: 1
+	order_index: 18
+	rewards: [
+		{
+			count: 8
+			item: "gtceu:tin_ingot"
+		}
+		{
+			count: 12
+			item: "gtceu:raw_cassiterite_sand"
+		}
+		{
+			item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_stone" } }
+		}
+	]
+	title: "Tin, your way"
+	use_title: true
+}

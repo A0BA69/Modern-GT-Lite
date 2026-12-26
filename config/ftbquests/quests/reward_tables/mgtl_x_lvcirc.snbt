@@ -1,0 +1,16 @@
+{
+	id: "2CCF13F3668277B3"
+	loot_size: 1
+	order_index: 67
+	rewards: [
+		{
+			count: 2
+			item: "gtceu:basic_electronic_circuit"
+		}
+		{
+			item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_steam" } }
+		}
+	]
+	title: "Circuits or a Crate"
+	use_title: true
+}

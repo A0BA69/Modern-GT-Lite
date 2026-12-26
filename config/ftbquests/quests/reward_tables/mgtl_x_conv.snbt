@@ -1,0 +1,16 @@
+{
+	id: "40CC49C5A3F22BE9"
+	loot_size: 1
+	order_index: 52
+	rewards: [
+		{
+			item: "gtceu:lv_conveyor_module"
+		}
+		{
+			count: 4
+			item: "gtceu:rubber_plate"
+		}
+	]
+	title: "Conveyor or Rubber"
+	use_title: true
+}

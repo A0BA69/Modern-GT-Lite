@@ -34,7 +34,7 @@ folder and set the pre-launch command to:
 
 ## Bugs and feedback
 
-Found a bug, a soft lock or a broken recipe? [Open an issue](../../issues/new) with your pack version,
+Found a bug, a soft lock or a broken recipe? [Open an issue](../../issues/new/choose) with your pack version,
 what you were doing, and a screenshot or `latest.log` if the game crashed. Check the
 [open issues](../../issues) first in case it's already reported.
 

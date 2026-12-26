@@ -1,0 +1,16 @@
+{
+	id: "036114D309B13EA4"
+	loot_size: 1
+	order_index: 39
+	rewards: [
+		{
+			count: 4
+			item: "gtceu:platinum_ingot"
+		}
+		{
+			item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_ev" } }
+		}
+	]
+	title: "Platinum or a Crate"
+	use_title: true
+}

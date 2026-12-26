@@ -1,0 +1,16 @@
+{
+	id: "160D3BC8108CAC64"
+	loot_size: 1
+	order_index: 54
+	rewards: [
+		{
+			item: "gtceu:lv_electric_piston"
+		}
+		{
+			count: 4
+			item: "gtceu:steel_ingot"
+		}
+	]
+	title: "Piston or Steel"
+	use_title: true
+}

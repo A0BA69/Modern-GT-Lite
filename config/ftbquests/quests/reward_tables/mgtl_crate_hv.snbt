@@ -1,0 +1,72 @@
+{
+	icon: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_hv" } }
+	id: "1446909DC2B96A25"
+	loot_crate: {
+		color: 16755200
+		drops: { boss: 0, monster: 0, passive: 0 }
+		glow: false
+		item_name: "HV Crate"
+		string_id: "mgtl_hv"
+	}
+	loot_size: 3
+	order_index: 14
+	rewards: [
+		{
+			count: 12
+			item: "gtceu:raw_sapphire"
+			weight: 4.0f
+		}
+		{
+			count: 12
+			item: "gtceu:raw_ruby"
+			weight: 4.0f
+		}
+		{
+			count: 8
+			item: "gtceu:raw_molybdenite"
+			weight: 3.0f
+		}
+		{
+			count: 12
+			item: "gtceu:raw_tetrahedrite"
+			weight: 3.0f
+		}
+		{
+			count: 12
+			item: "gtceu:raw_galena"
+			weight: 3.0f
+		}
+		{
+			count: 2
+			item: "minecraft:diamond"
+			weight: 2.0f
+		}
+		{
+			count: 2
+			item: "minecraft:emerald"
+			weight: 2.0f
+		}
+		{
+			count: 8
+			item: "gtceu:aluminium_ingot"
+			weight: 3.0f
+		}
+		{
+			count: 12
+			item: "gtceu:steel_ingot"
+			weight: 3.0f
+		}
+		{
+			count: 2
+			item: "minecraft:golden_apple"
+			weight: 2.0f
+		}
+		{
+			count: 16
+			item: "kubejs:mgt_coin"
+			weight: 2.0f
+		}
+	]
+	title: "HV Crate"
+	use_title: true
+}

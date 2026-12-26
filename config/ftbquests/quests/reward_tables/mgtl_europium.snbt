@@ -1,0 +1,16 @@
+{
+	id: "4529DDBB8AF2E0DB"
+	loot_size: 1
+	order_index: 46
+	rewards: [
+		{
+			count: 2
+			item: "gtceu:europium_ingot"
+		}
+		{
+			item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_iv" } }
+		}
+	]
+	title: "Europium or a Crate"
+	use_title: true
+}

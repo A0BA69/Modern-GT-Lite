@@ -1,0 +1,16 @@
+{
+	id: "60B6B10CA8D6B1B2"
+	loot_size: 1
+	order_index: 42
+	rewards: [
+		{
+			count: 4
+			item: "gtceu:hssg_ingot"
+		}
+		{
+			item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_iv" } }
+		}
+	]
+	title: "HSS-G or a Crate"
+	use_title: true
+}

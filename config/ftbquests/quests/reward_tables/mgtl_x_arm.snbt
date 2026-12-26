@@ -1,0 +1,15 @@
+{
+	id: "7823DD1EC45B70FF"
+	loot_size: 1
+	order_index: 55
+	rewards: [
+		{
+			item: "gtceu:lv_robot_arm"
+		}
+		{
+			item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_lv" } }
+		}
+	]
+	title: "Robot Arm or a Crate"
+	use_title: true
+}

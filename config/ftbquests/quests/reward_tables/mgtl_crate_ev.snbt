@@ -1,0 +1,67 @@
+{
+	icon: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_ev" } }
+	id: "59CACF89193A94BC"
+	loot_crate: {
+		color: 11141290
+		drops: { boss: 0, monster: 0, passive: 0 }
+		glow: false
+		item_name: "EV Crate"
+		string_id: "mgtl_ev"
+	}
+	loot_size: 3
+	order_index: 15
+	rewards: [
+		{
+			count: 8
+			item: "gtceu:raw_monazite"
+			weight: 3.0f
+		}
+		{
+			count: 8
+			item: "gtceu:raw_bastnasite"
+			weight: 3.0f
+		}
+		{
+			count: 8
+			item: "gtceu:raw_molybdenum"
+			weight: 3.0f
+		}
+		{
+			count: 16
+			item: "gtceu:raw_tetrahedrite"
+			weight: 3.0f
+		}
+		{
+			count: 12
+			item: "gtceu:raw_molybdenite"
+			weight: 3.0f
+		}
+		{
+			count: 4
+			item: "gtceu:stainless_steel_ingot"
+			weight: 3.0f
+		}
+		{
+			count: 2
+			item: "gtceu:titanium_ingot"
+			weight: 2.0f
+		}
+		{
+			count: 4
+			item: "minecraft:diamond"
+			weight: 2.0f
+		}
+		{
+			count: 2
+			item: "minecraft:golden_apple"
+			weight: 2.0f
+		}
+		{
+			count: 20
+			item: "kubejs:mgt_coin"
+			weight: 2.0f
+		}
+	]
+	title: "EV Crate"
+	use_title: true
+}

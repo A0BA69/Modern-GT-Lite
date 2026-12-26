@@ -1,0 +1,20 @@
+{
+	id: "267D89E4EE38386F"
+	loot_size: 1
+	order_index: 17
+	rewards: [
+		{
+			count: 8
+			item: "minecraft:iron_ingot"
+		}
+		{
+			count: 12
+			item: "gtceu:raw_goethite"
+		}
+		{
+			item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_stone" } }
+		}
+	]
+	title: "Iron, your way"
+	use_title: true
+}

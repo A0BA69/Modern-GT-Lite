@@ -1,0 +1,82 @@
+name: Bug report
+description: A crash, a broken recipe, a quest you can't finish, or anything else that isn't working.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please search the open issues first, and report one bug at a time.
+
+  - type: input
+    id: version
+    attributes:
+      label: Pack version
+      description: Shown on the title screen, bottom left.
+      placeholder: 1.2.0
+    validations:
+      required: true
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of bug is it?
+      options:
+        - The game crashes or won't start
+        - I can't progress (soft lock)
+        - Something doesn't work as it should
+        - Wrong or missing text or texture
+    validations:
+      required: true
+
+  # The options below are matched by name in .github/workflows/issue-triage.yml.
+  # If you rename one here, rename it there too.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part of the pack?
+      options:
+        - Recipes
+        - Quests
+        - Machines and multiblocks
+        - World generation and ores
+        - Mobs and gear
+        - Performance
+        - Other or not sure
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened, and what did you expect?
+      description: For a recipe or quest, give its exact name.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can I make it happen again?
+      placeholder: |
+        1. Place a ...
+        2. Put ... in it
+        3. ...
+
+  - type: upload
+    id: files
+    attributes:
+      label: Log and screenshots
+      description: |
+        **For a crash, please attach `logs/latest.log`**, plus the newest file in `crash-reports/` if there is one.
+        In Prism Launcher, right-click the instance and choose Folder, then open the `minecraft` folder.
+        For anything else, a screenshot helps a lot.
+    validations:
+      accept: ".log,.txt,.gz,.zip,.png,.jpg,.jpeg,.gif,.webp,.mp4"
+
+  - type: textarea
+    id: changes
+    attributes:
+      label: Have you added, removed or updated any mods, or changed any configs?
+      placeholder: "No, or a list of what you changed"
+    validations:
+      required: true

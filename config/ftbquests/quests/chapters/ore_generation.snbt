@@ -5,7 +5,7 @@
 	group: "288DA1F92F7C0A7A"
 	icon: "minecraft:iron_ore"
 	id: "6A809CAE287B97BA"
-	order_index: 2
+	order_index: 3
 	quest_links: [
 		{
 			id: "4B68740C721D04D5"
@@ -92,6 +92,12 @@
 			description: ["A standard Iron vein. It's a good target when you need to replenish your supply."]
 			icon: "gtceu:yellow_limonite_ore"
 			id: "692F4312B3F73FAF"
+			rewards: [{
+				count: 2
+				id: "74652A1C788DD898"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.9d
 			subtitle: "Source of Iron, Copper"
 			tasks: [
@@ -131,6 +137,12 @@
 			]
 			icon: "gtceu:magnetite_ore"
 			id: "260E516A219825A2"
+			rewards: [{
+				count: 2
+				id: "4A1E7F571C533DFE"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.9d
 			subtitle: "Source of Iron, Gold, Vanadium"
 			tasks: [
@@ -163,6 +175,12 @@
 			]
 			icon: "gtceu:pyrite_ore"
 			id: "03FBBA4A693011A8"
+			rewards: [{
+				count: 2
+				id: "6F44A12140F42AC4"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.9d
 			subtitle: "Source of Copper, Iron"
 			tasks: [
@@ -200,6 +218,12 @@
 			]
 			icon: "gtceu:chalcopyrite_ore"
 			id: "4826DCD2FC457EA5"
+			rewards: [{
+				count: 2
+				id: "42BFEFB1B4E38FF3"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.9d
 			subtitle: "Source of Copper, Tin"
 			tasks: [
@@ -233,6 +257,12 @@
 			description: ["A pure, very rich Tin vein - excellent for early game. You'll be over the moon to find one of these in the &6Steam Age&r."]
 			icon: "gtceu:cassiterite_ore"
 			id: "3B379794A3030C73"
+			rewards: [{
+				count: 2
+				id: "49D70718424825B5"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.9d
 			subtitle: "#1 Source of Tin"
 			tasks: [
@@ -260,6 +290,12 @@
 			]
 			icon: "gtceu:cassiterite_sand_ore"
 			id: "41616C31D9C08648"
+			rewards: [{
+				count: 2
+				id: "40C38180182D8872"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.9d
 			subtitle: "Source of Tin"
 			tasks: [
@@ -297,6 +333,12 @@
 			]
 			icon: "minecraft:coal_ore"
 			id: "1E27C654E2F6FFF2"
+			rewards: [{
+				count: 2
+				id: "7673901E6D1D63DD"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.9d
 			subtitle: "Source of pollution"
 			tasks: [{
@@ -321,6 +363,12 @@
 			]
 			icon: "gtceu:graphite_ore"
 			id: "1B45DB5C85B68182"
+			rewards: [{
+				count: 2
+				id: "0CC91919B78064F1"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.9d
 			subtitle: "Source of Diamond, Carbon"
 			tasks: [
@@ -353,6 +401,12 @@
 			]
 			icon: "gtceu:salt_ore"
 			id: "5289D5049A236D55"
+			rewards: [{
+				count: 2
+				id: "52C4AABF3E3E2BB7"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.9d
 			subtitle: "Source of Salt, Chlorine, Lithium, Fluorine"
 			tasks: [
@@ -390,6 +444,12 @@
 			]
 			icon: "gtceu:olivine_ore"
 			id: "7C1B5559A03F6E02"
+			rewards: [{
+				count: 2
+				id: "466D2062038F21C5"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.9d
 			subtitle: "Source of Magnesium"
 			tasks: [
@@ -427,6 +487,12 @@
 			]
 			icon: "gtceu:red_garnet_ore"
 			id: "178285129CEA9F9F"
+			rewards: [{
+				count: 2
+				id: "53E697F1346A07AC"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.9d
 			subtitle: "Source of Necklaces"
 			tasks: [
@@ -466,6 +532,12 @@
 			]
 			icon: "gtceu:apatite_ore"
 			id: "70252B72F7728EFD"
+			rewards: [{
+				count: 2
+				id: "09E411D27E3E9DC7"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.9d
 			subtitle: "Source of Calcium, Phosphorus, Niobium"
 			tasks: [
@@ -498,6 +570,12 @@
 			]
 			icon: "minecraft:redstone_ore"
 			id: "2E5A71CED4B01657"
+			rewards: [{
+				count: 2
+				id: "6D93D1A8F6080F71"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.9d
 			subtitle: "Source of Redstone, Ruby, Chromium, Mercury"
 			tasks: [
@@ -530,6 +608,12 @@
 			]
 			icon: "gtceu:sapphire_ore"
 			id: "6EFE154D32A2155E"
+			rewards: [{
+				count: 2
+				id: "0335E644EEC904E6"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.9d
 			subtitle: "Source of Aluminium"
 			tasks: [
@@ -567,6 +651,12 @@
 			]
 			icon: "gtceu:oilsands_ore"
 			id: "7C35B6B0B4CFFEB2"
+			rewards: [{
+				count: 2
+				id: "7FB754FCEA892FB8"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.9d
 			subtitle: "Source of the American Dream"
 			tasks: [{
@@ -587,6 +677,12 @@
 			]
 			icon: "gtceu:soapstone_ore"
 			id: "676667089653641C"
+			rewards: [{
+				count: 2
+				id: "4CFAAB3E98AF61A2"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.9d
 			subtitle: "Source of Lubricant"
 			tasks: [
@@ -624,6 +720,12 @@
 			]
 			icon: "gtceu:lapis_ore"
 			id: "39A58AFE2E0C13EB"
+			rewards: [{
+				count: 2
+				id: "690646E3045C2ECB"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.9d
 			subtitle: "Source of Lapis Lazuli, Aluminium, Sodium, Chlorine"
 			tasks: [
@@ -661,6 +763,12 @@
 			]
 			icon: "gtceu:pyrolusite_ore"
 			id: "2C75A50B17AA9AF1"
+			rewards: [{
+				count: 2
+				id: "6B18F4273E2D9EA4"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.9d
 			subtitle: "Source of Manganese"
 			tasks: [
@@ -694,6 +802,12 @@
 			description: ["The most consistent source of Lead and Silver."]
 			icon: "gtceu:galena_ore"
 			id: "14587AE142D84E12"
+			rewards: [{
+				count: 2
+				id: "7C26C0803CAE7AAB"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.9d
 			subtitle: "Source of Lead, Silver"
 			tasks: [
@@ -726,6 +840,12 @@
 			]
 			icon: "gtceu:nickel_ore"
 			id: "38C955F6CBDD95BD"
+			rewards: [{
+				count: 2
+				id: "6DA595A9B6BFA60C"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.9d
 			subtitle: "Source of Nickel, Cobalt"
 			tasks: [
@@ -765,6 +885,12 @@
 			]
 			icon: "gtceu:mica_ore"
 			id: "0B4BA438FE7F3640"
+			rewards: [{
+				count: 2
+				id: "3598E0D0966FD73A"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.9d
 			subtitle: "Source of Aluminium, Fluorine, Titanium"
 			tasks: [
@@ -802,6 +928,12 @@
 			]
 			icon: "gtceu:granitic_mineral_sand_ore"
 			id: "5295C4AEFA8417F3"
+			rewards: [{
+				count: 2
+				id: "7DD1B4A4852FDC5D"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.9d
 			subtitle: "Source of Iron"
 			tasks: [
@@ -839,6 +971,12 @@
 			]
 			icon: "gtceu:netherrack_bastnasite_ore"
 			id: "2171AF09E76A5968"
+			rewards: [{
+				count: 4
+				id: "01A3409A472C9668"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.9d
 			subtitle: "Source of Rare Earth, Neodymium, Fluorine"
 			tasks: [
@@ -867,6 +1005,12 @@
 			description: ["Emerald is the useful ore here. It's used in small quantities in &bMV&r, and is a part of the Crystal process for Crystal and Wetware circuits much later on."]
 			icon: "gtceu:netherrack_emerald_ore"
 			id: "594D84730913698A"
+			rewards: [{
+				count: 4
+				id: "79ABFD9F0915DAAE"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.9d
 			subtitle: "Source of Beryllium, Emerald, Thorium"
 			tasks: [
@@ -901,6 +1045,12 @@
 			]
 			icon: "gtceu:netherrack_molybdenum_ore"
 			id: "63CB3C9F5A61E0C4"
+			rewards: [{
+				count: 4
+				id: "5462E05809E9B9CD"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.9d
 			subtitle: "Source of Molybdenum"
 			tasks: [
@@ -938,6 +1088,12 @@
 			]
 			icon: "gtceu:netherrack_certus_quartz_ore"
 			id: "517D50E748A129AB"
+			rewards: [{
+				count: 4
+				id: "552C7998ED9EEB3D"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.9d
 			subtitle: "Source of AE2, Barium"
 			tasks: [
@@ -972,6 +1128,12 @@
 			]
 			icon: "gtceu:netherrack_saltpeter_ore"
 			id: "1F572D638AAACA21"
+			rewards: [{
+				count: 4
+				id: "20AF5A18413BB3AC"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.9d
 			subtitle: "Source of Potassium, Electrum"
 			tasks: [
@@ -1009,6 +1171,12 @@
 			]
 			icon: "gtceu:netherrack_topaz_ore"
 			id: "37EC97FB0FC6C56D"
+			rewards: [{
+				count: 4
+				id: "7F5F42D3A4D537C9"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.9d
 			subtitle: "Source of Copper, Fluorine"
 			tasks: [
@@ -1046,6 +1214,12 @@
 			]
 			icon: "gtceu:netherrack_tetrahedrite_ore"
 			id: "45B62B35180593EA"
+			rewards: [{
+				count: 4
+				id: "3BCAF29BBBA458FF"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.9d
 			subtitle: "Source of Copper, Antimony"
 			tasks: [
@@ -1078,6 +1252,12 @@
 			]
 			icon: "gtceu:netherrack_yellow_limonite_ore"
 			id: "0AFADD21454D968E"
+			rewards: [{
+				count: 4
+				id: "46E683E595241A2E"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.9d
 			subtitle: "Source of Iron, Gold"
 			tasks: [
@@ -1110,6 +1290,12 @@
 			]
 			icon: "gtceu:netherrack_sulfur_ore"
 			id: "030E299F75640977"
+			rewards: [{
+				count: 4
+				id: "4EF37B029412C0D8"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.9d
 			subtitle: "Source of Sulfur, Iron, Zinc"
 			tasks: [
@@ -1142,6 +1328,12 @@
 			]
 			icon: "gtceu:netherrack_nether_quartz_ore"
 			id: "0269FCDE2628904A"
+			rewards: [{
+				count: 4
+				id: "776AF79488326D21"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.9d
 			subtitle: "Source of Nether Quartz, Silicon"
 			tasks: [
@@ -1169,6 +1361,12 @@
 			]
 			icon: "gtceu:endstone_magnetite_ore"
 			id: "4FC668EF2BF294ED"
+			rewards: [{
+				count: 6
+				id: "37FCEFCE4C1772FD"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			subtitle: "Source of Iron, Vanadium, Gold, Chromium"
 			tasks: [
 				{
@@ -1207,6 +1405,12 @@
 			]
 			icon: "gtceu:endstone_naquadah_ore"
 			id: "143B1AE1F3CF53EF"
+			rewards: [{
+				count: 6
+				id: "3E99749C04B11CC8"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			subtitle: "Source of... a lot."
 			tasks: [
 				{
@@ -1235,6 +1439,12 @@
 			]
 			icon: "gtceu:endstone_cooperite_ore"
 			id: "4D76C334B251EB3A"
+			rewards: [{
+				count: 6
+				id: "7F0702552B88B565"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			subtitle: "Source of a lot, again..."
 			tasks: [
 				{
@@ -1271,6 +1481,12 @@
 			]
 			icon: "gtceu:endstone_scheelite_ore"
 			id: "5AA98D1298FD90BA"
+			rewards: [{
+				count: 6
+				id: "77D869B99778F519"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			subtitle: "Source of Tungsten, Lithium"
 			tasks: [
 				{
@@ -1302,6 +1518,12 @@
 			]
 			icon: "gtceu:endstone_bauxite_ore"
 			id: "40B40DF0D1295A90"
+			rewards: [{
+				count: 6
+				id: "411F7ADADA73F295"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			subtitle: "Source of Aluminium, Titanium, Gallium"
 			tasks: [
 				{
@@ -1335,6 +1557,12 @@
 			]
 			icon: "gtceu:endstone_pitchblende_ore"
 			id: "5ED483A04095EFA3"
+			rewards: [{
+				count: 6
+				id: "282A845D3B53E1C4"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			subtitle: "Source of Uranium, Thorium, Lead"
 			tasks: [
 				{

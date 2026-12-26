@@ -1,0 +1,77 @@
+{
+	icon: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_steam" } }
+	id: "1CB09F2F6C656F23"
+	loot_crate: {
+		color: 13137970
+		drops: { boss: 0, monster: 0, passive: 0 }
+		glow: false
+		item_name: "Steam Age Crate"
+		string_id: "mgtl_steam"
+	}
+	loot_size: 3
+	order_index: 11
+	rewards: [
+		{
+			count: 16
+			item: "minecraft:raw_copper"
+			weight: 4.0f
+		}
+		{
+			count: 12
+			item: "gtceu:raw_cassiterite_sand"
+			weight: 4.0f
+		}
+		{
+			count: 16
+			item: "gtceu:raw_goethite"
+			weight: 4.0f
+		}
+		{
+			count: 20
+			item: "minecraft:coal"
+			weight: 4.0f
+		}
+		{
+			count: 4
+			item: "minecraft:redstone"
+			weight: 2.0f
+		}
+		{
+			count: 4
+			item: "gtceu:sticky_resin"
+			weight: 3.0f
+		}
+		{
+			count: 8
+			item: "gtceu:raw_lead"
+			weight: 3.0f
+		}
+		{
+			count: 32
+			item: "minecraft:clay_ball"
+			weight: 3.0f
+		}
+		{
+			count: 8
+			item: "minecraft:lapis_lazuli"
+			weight: 2.0f
+		}
+		{
+			count: 4
+			item: "minecraft:experience_bottle"
+			weight: 2.0f
+		}
+		{
+			count: 8
+			item: "minecraft:cooked_beef"
+			weight: 2.0f
+		}
+		{
+			count: 6
+			item: "kubejs:mgt_coin"
+			weight: 2.0f
+		}
+	]
+	title: "Steam Age Crate"
+	use_title: true
+}

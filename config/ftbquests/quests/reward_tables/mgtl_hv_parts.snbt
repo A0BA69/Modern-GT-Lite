@@ -1,0 +1,27 @@
+{
+	id: "1F5D0B9038EB5CDB"
+	loot_size: 1
+	order_index: 33
+	rewards: [
+		{
+			count: 4
+			item: "gtceu:hv_electric_motor"
+		}
+		{
+			count: 2
+			item: "gtceu:hv_electric_pump"
+		}
+		{
+			count: 2
+			item: "gtceu:hv_conveyor_module"
+		}
+		{
+			item: "gtceu:hv_robot_arm"
+		}
+		{
+			item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_hv" } }
+		}
+	]
+	title: "HV Parts"
+	use_title: true
+}
