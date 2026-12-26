@@ -1,0 +1,21 @@
+{
+	id: "4169C65E445DC64A"
+	loot_size: 1
+	order_index: 32
+	rewards: [
+		{
+			count: 4
+			item: "ae2:logic_processor"
+		}
+		{
+			count: 4
+			item: "ae2:engineering_processor"
+		}
+		{
+			count: 4
+			item: "ae2:calculation_processor"
+		}
+	]
+	title: "Processors"
+	use_title: true
+}

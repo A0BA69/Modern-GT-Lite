@@ -5,7 +5,7 @@
 	group: "693226878D58638A"
 	icon: "gtceu:zpm_electric_motor"
 	id: "0945247E83444D90"
-	order_index: 7
+	order_index: 8
 	quest_links: [
 		{
 			id: "6BE70146903B5CBD"
@@ -64,6 +64,12 @@
 				"You can also use them to make &9Superconducting Coils&r for cheaper."
 			]
 			id: "2587BFD0D9F3FF4A"
+			rewards: [{
+				count: 20
+				id: "7E520A259B360E06"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "Getting tired of all these pitch-black ingots yet?"
@@ -88,6 +94,20 @@
 			]
 			icon: "gtceu:zpm_electric_motor"
 			id: "5BBFE222190891DE"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1278060CC4BEC7B9"
+					table_id: 8716855930992976549L
+					type: "choice"
+				}
+				{
+					count: 20
+					id: "4AC00305FE70C271"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "Prepare your platline!"
@@ -141,6 +161,12 @@
 			]
 			icon: "gtceu:enriched_naquadah_ingot"
 			id: "74B037D7031F4A78"
+			rewards: [{
+				count: 20
+				id: "14CDD6822372ED7F"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "Naquadah, but radioactive!"
@@ -173,6 +199,12 @@
 				"These coils are required for progressing to the second half of &cZPM&r, and beyond."
 			]
 			id: "4C7C0F6A6598BC24"
+			rewards: [{
+				count: 20
+				id: "5D3BBA10B2B357F8"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "IT'S OVER 9000!!!"
 			tasks: [{
@@ -202,6 +234,12 @@
 				"&eNote&r: To form this multiblock, the &3Object Holder&r must face the controller."
 			]
 			id: "468EEFD9D2F69014"
+			rewards: [{
+				count: 20
+				id: "62F217A4010661F6"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "Your research adventures continue!"
 			tasks: [{
@@ -226,6 +264,20 @@
 				"Passing over the ingredients we've already seen before, watch out for the &6HSS-E Frames&r."
 			]
 			id: "79E4E53E9DF45549"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0FCDCB18EB122853"
+					table_id: 4969814092903337228L
+					type: "choice"
+				}
+				{
+					count: 20
+					id: "2AA930056050C540"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			size: 0.75d
 			subtitle: "...ah, here we go!"
 			tasks: [{
@@ -249,6 +301,12 @@
 				"&l&3Lore:&r&o In GT5u, the texture for this item was red, and did not have the special design on it. There was a \"raw\" version with the design, but it was used for other unrelated things. Who knows why?"
 			]
 			id: "29B7D93D7F32DBA9"
+			rewards: [{
+				count: 20
+				id: "61AD161E47A9D673"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "When engraving it once isn't enough"
@@ -269,6 +327,12 @@
 				"Don't forget that this hatch requires a &9Data Orb&r for research."
 			]
 			id: "72740001958E929A"
+			rewards: [{
+				count: 20
+				id: "0A16A2FF4F53CF82"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "Increased storage density!"
@@ -289,6 +353,12 @@
 			description: ["&aNaquadria&r is an isotope of Naquadah, Nq-522. It's highly unstable, but it'll still be used for &3UV&r components, &9Fusion Mk2&r, and when fusing Neutronium."]
 			icon: "gtceu:naquadria_ingot"
 			id: "6D1F10543A391940"
+			rewards: [{
+				count: 20
+				id: "167BE1AF47F675C9"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "Naquadah, but radioactive-er!"
@@ -329,6 +399,12 @@
 				"&l&3Even More Lore:&r&o In Shadows of Greg, this was made with just Distilled Water and Mince Meat. How far we've come..."
 			]
 			id: "6AFDA523304711DB"
+			rewards: [{
+				count: 20
+				id: "2B2F7483FCEB3995"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "The final processing line, at last!"
 			tasks: [{
@@ -352,6 +428,12 @@
 			]
 			icon: "gtceu:energy_module"
 			id: "690A51204DF5D469"
+			rewards: [{
+				count: 20
+				id: "20A42CFF21D60664"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "A power singularity!"
 			tasks: [
@@ -388,6 +470,12 @@
 			]
 			icon: "gtceu:zpm_energy_input_hatch"
 			id: "64EA73FAB2A51850"
+			rewards: [{
+				count: 20
+				id: "3A5378F544BAF772"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.75d
 			tasks: [
@@ -420,6 +508,12 @@
 				"&eNote&r: Normal Cleanroom recipes cannot run in the Sterilized Cleanroom, so you can't just \"upgrade\" your old Cleanrooms."
 			]
 			id: "690E013DFCB060ED"
+			rewards: [{
+				count: 20
+				id: "4D56A67A667E69E7"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "Comes with disinfectant!"
 			tasks: [{
@@ -468,6 +562,12 @@
 				"&l&3Lore:&r&o This mechanic is loosely inspired by TecTech's Quantum Computer, which is similar but has some much more annoying mechanics like the Uncertainty Resolver."
 			]
 			id: "1D6CC3C7F6BE4055"
+			rewards: [{
+				count: 20
+				id: "71CD2676989CC8E8"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "That's no Quantum Computer..."
 			tasks: [{
@@ -483,6 +583,12 @@
 			dependencies: ["6AFDA523304711DB"]
 			description: ["&aStem Cells&r are a major component of &4Wetware Circuits&r. Just don't question why these use Osmiridium."]
 			id: "33A1FF5C31EAF716"
+			rewards: [{
+				count: 20
+				id: "7D390A33DD295AF4"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "This texture used to be really ugly..."
 			tasks: [{
@@ -504,6 +610,12 @@
 				"Additionally, because Wetware was so expensive, using Crystal was preferred unless UHV wetware circuits were needed. Thankfully, CEu does not have this problem, and LuV Wetware Circuits are worth making."
 			]
 			id: "678CABA03E17516A"
+			rewards: [{
+				count: 20
+				id: "0620D58BA5758D6D"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "The board of life itself"
 			tasks: [{
@@ -519,6 +631,12 @@
 			dependencies: ["678CABA03E17516A"]
 			description: ["The &aNeuro Processing Unit&r serves as the CPU for &4Wetware&r. It also takes a circuit board in its recipe, but don't let that scare you."]
 			id: "3BD68E5909A97532"
+			rewards: [{
+				count: 20
+				id: "30F0BBB0B83DD805"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "Neurons for computation"
 			tasks: [{
@@ -538,6 +656,12 @@
 				"This is also the best &cZPM&r circuit!"
 			]
 			id: "370FC1CDF5F9A9CC"
+			rewards: [{
+				count: 20
+				id: "4C521BF7CD96E3BD"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "Did that circuit just BLINK at me?"
 			tasks: [{
@@ -557,6 +681,12 @@
 				"&6Congrats&r!"
 			]
 			id: "082AB255886E73C2"
+			rewards: [{
+				count: 20
+				id: "598E3C859A5523A1"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "Eek, it's alive!"
 			tasks: [{
@@ -578,6 +708,12 @@
 				"&bFun Fact&r: Arsenic does not exist as a liquid at standard conditions. It sublimates directly into a gas! \"Realism\", my ass."
 			]
 			id: "6988AE94BE7B461F"
+			rewards: [{
+				count: 20
+				id: "3A6DD7F66E3FE5F0"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "I want my particle accelerator back..."
 			tasks: [{
@@ -597,6 +733,12 @@
 				"&l&3Lore:&r&o In some versions of GT5u, this material was entirely white. In fact, most fusion materials and later were like this. Boring!"
 			]
 			id: "2CB8FCE09920042C"
+			rewards: [{
+				count: 20
+				id: "5F98D8DBEA15709C"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "Who needs Stargate, anyway?"
@@ -619,6 +761,12 @@
 				"&l&3Lore:&r&o In Gregicality Legacy, Americium was replaced with Dubnium. Americium is a material only obtained from nuclear reactors, so GCYL changed it to the synthetic element Dubnium instead."
 			]
 			id: "762C48F0C2EA6B81"
+			rewards: [{
+				count: 20
+				id: "04336E3D87C4BDE9"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "It'd be nice if we could make this in a nuclear reactor..."
 			tasks: [{
@@ -638,6 +786,12 @@
 				"This is also the best &3UV&r circuit!"
 			]
 			id: "359121584E056022"
+			rewards: [{
+				count: 20
+				id: "10BB13BB2390D43E"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "Sentience in circuit form"
 			tasks: [{
@@ -657,6 +811,12 @@
 				"The &3HPCA Advanced Computation Component&r produces &a4x&r the computation for only &a2x&r the Cooling!"
 			]
 			id: "0199DBC46D7BC2B9"
+			rewards: [{
+				count: 20
+				id: "337CDC65321D3B65"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "Time for some computational advancement!"
 			tasks: [{
@@ -684,6 +844,19 @@
 				"It can also overclock lower voltage recipes, such as those in the Mk1 reactor. See the Mk1's quest for how these mechanics work."
 			]
 			id: "24366846FDA52CE3"
+			rewards: [
+				{
+					id: "569DE3CAF22D6894"
+					item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_iv" } }
+					type: "item"
+				}
+				{
+					count: 40
+					id: "281778C06B76B06A"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "gear"
 			size: 1.2d
 			subtitle: "Fusion just got more expensive..."
@@ -709,6 +882,12 @@
 				"&l&3Lore:&r&o In some versions of GT5u, only Tritanium fluid was red. The material was otherwise white. In GTCEu, we decided to make the whole thing red instead. Much better looking!"
 			]
 			id: "35F13B6D60361904"
+			rewards: [{
+				count: 20
+				id: "3473939AC64EF5AA"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "Star Trek strikes again!"
 			tasks: [{
@@ -719,6 +898,139 @@
 			title: "Tritanium"
 			x: -0.375d
 			y: 3.375d
+		}
+		{
+			dependencies: [
+				"24F0454B9A090C44"
+				"7A74F692F14F0FF8"
+			]
+			description: ["Naquadah Alloy hulls. If you've come this far, you already know the drill: two now, more when a recipe demands it."]
+			hide_dependency_lines: true
+			id: "67680E765E268F08"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "45D57376FDBED9E3"
+					table_id: 6287049150792790415L
+					type: "choice"
+				}
+				{
+					count: 20
+					id: "408D20B10C5925EE"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 0.75d
+			subtitle: "Zero points for style"
+			tasks: [{
+				count: 2L
+				id: "1BEED873B724FA0C"
+				item: "gtceu:zpm_machine_hull"
+				type: "item"
+			}]
+			title: "Hull and High Water"
+			x: -3.75d
+			y: 5.8d
+		}
+		{
+			dependencies: ["5BBFE222190891DE"]
+			description: [
+				"Four motors, two pumps and an arm. Remember when sixteen LV motors felt like a lot?"
+				""
+				"Every one of these goes into fusion reactors, energy hatches and UV research, so don't let the line go cold."
+			]
+			hide_dependency_lines: true
+			icon: "gtceu:zpm_electric_motor"
+			id: "5FFB4FB0D23571BC"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "65B52A7CCFD24831"
+					table_id: 7236187159289786716L
+					type: "choice"
+				}
+				{
+					count: 40
+					id: "49FC1AD8EA73A1A2"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 0.9d
+			subtitle: "You own the city now"
+			tasks: [
+				{
+					count: 4L
+					id: "4EF4C365204BC6E2"
+					item: "gtceu:zpm_electric_motor"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "514FC1E08D30F350"
+					item: "gtceu:zpm_electric_pump"
+					type: "item"
+				}
+				{
+					id: "78CF1BD2078B41C7"
+					item: "gtceu:zpm_robot_arm"
+					type: "item"
+				}
+			]
+			title: "Motor City VII"
+			x: -2.625d
+			y: 5.8d
+		}
+		{
+			dependencies: [
+				"35F13B6D60361904"
+				"6988AE94BE7B461F"
+			]
+			description: [
+				"&4Tritanium&r Coils reach 10,800 K, and UV hulls are &aDarmstadtium&r. Both start in a fusion reactor."
+				""
+				"At this point ingots don't come from a furnace. They come from a schedule. Give each reactor one job and enough time to do it."
+			]
+			hide_dependency_lines: true
+			icon: "gtceu:tritanium_ingot"
+			id: "0BA8738784505E94"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5A5EDF11F1B15EEE"
+					table_id: 9045118110876568841L
+					type: "choice"
+				}
+				{
+					count: 20
+					id: "073F6DF4D6DE9759"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 0.75d
+			subtitle: "The two metals between you and UV"
+			tasks: [
+				{
+					count: 8L
+					id: "6DF4FB971B96CABB"
+					item: "gtceu:tritanium_ingot"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "1B5157A6158E2996"
+					item: "gtceu:darmstadtium_ingot"
+					type: "item"
+				}
+			]
+			title: "Trit Happens"
+			x: -1.5d
+			y: 5.8d
 		}
 	]
 	subtitle: ["Harness the cosmos and wield the bacteriological"]

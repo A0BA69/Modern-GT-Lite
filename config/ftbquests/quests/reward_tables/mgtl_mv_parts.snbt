@@ -1,0 +1,24 @@
+{
+	id: "7EAF39C02CD31E71"
+	loot_size: 1
+	order_index: 27
+	rewards: [
+		{
+			count: 4
+			item: "gtceu:mv_electric_motor"
+		}
+		{
+			count: 2
+			item: "gtceu:mv_electric_pump"
+		}
+		{
+			count: 2
+			item: "gtceu:mv_conveyor_module"
+		}
+		{
+			item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_mv" } }
+		}
+	]
+	title: "MV Parts"
+	use_title: true
+}

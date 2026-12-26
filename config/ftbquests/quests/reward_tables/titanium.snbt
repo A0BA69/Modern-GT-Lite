@@ -3,8 +3,19 @@
 	loot_size: 1
 	order_index: 4
 	rewards: [
-		{ count: 4, item: "gtceu:endstone_bauxite_ore" }
-		{ count: 4, item: "gtceu:endstone_ilmenite_ore" }
+		{
+			count: 2
+			item: "gtceu:titanium_ingot"
+		}
+		{
+			count: 8
+			item: "gtceu:raw_bauxite"
+		}
+		{
+			count: 8
+			item: "gtceu:raw_ilmenite"
+		}
 	]
-	title: "titanium"
+	title: "Titanium or its ore"
+	use_title: true
 }

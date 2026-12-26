@@ -1,0 +1,34 @@
+{
+	id: "3DADFF5E0E9F20D9"
+	loot_size: 1
+	order_index: 58
+	rewards: [
+		{
+			count: 2
+			item: "gtceu:iv_electric_motor"
+		}
+		{
+			item: "gtceu:iv_electric_piston"
+		}
+		{
+			item: "gtceu:iv_electric_pump"
+		}
+		{
+			item: "gtceu:iv_conveyor_module"
+		}
+		{
+			item: "gtceu:iv_robot_arm"
+		}
+		{
+			item: "gtceu:iv_emitter"
+		}
+		{
+			item: "gtceu:iv_sensor"
+		}
+		{
+			item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_iv" } }
+		}
+	]
+	title: "First IV Parts"
+	use_title: true
+}

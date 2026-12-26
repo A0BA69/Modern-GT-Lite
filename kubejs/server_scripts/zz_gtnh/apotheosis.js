@@ -3,8 +3,8 @@
 // Gear modifying is strong, so its tables follow GT tiers:
 //   Bronze  simple reforging table
 //   Steel   salvaging table, gem cutting table
-//   LV      reforging table
-//   MV      augmenting table
+//   MV      reforging table
+//   HV      augmenting table
 // [verify every apotheosis:* ID with /kubejs hand; they changed between
 //  Apotheosis versions]
 // ===================================================================
@@ -38,17 +38,17 @@ ServerEvents.recipes(event => {
 
     event.remove({ output: 'apotheosis:reforging_table' })
     event.recipes.gtceu.assembler('kubejs:apotheosis/reforging_table')
-        .itemInputs('apotheosis:simple_reforging_table', '4x #forge:plates/steel',
-            '2x #gtceu:circuits/lv', 'minecraft:anvil')
+        .itemInputs('apotheosis:simple_reforging_table', '4x #forge:plates/aluminium',
+            '2x #gtceu:circuits/mv', 'minecraft:anvil')
         .itemOutputs('apotheosis:reforging_table')
         .duration(400)
-        .EUt(tierEU('lv'))
+        .EUt(tierEU('mv'))
 
     event.remove({ output: 'apotheosis:augmenting_table' })
     event.recipes.gtceu.assembler('kubejs:apotheosis/augmenting_table')
-        .itemInputs('apotheosis:reforging_table', '4x #forge:plates/aluminium',
-            '2x #gtceu:circuits/mv', '2x minecraft:amethyst_shard')
+        .itemInputs('apotheosis:reforging_table', '4x #forge:plates/stainless_steel',
+            '2x #gtceu:circuits/hv', '2x minecraft:amethyst_shard')
         .itemOutputs('apotheosis:augmenting_table')
         .duration(600)
-        .EUt(tierEU('mv'))
+        .EUt(tierEU('hv'))
 })

@@ -1,0 +1,15 @@
+{
+	id: "0009DC4582A137F3"
+	loot_size: 1
+	order_index: 65
+	rewards: [
+		{
+			item: "gtceu:quantum_processor_mainframe"
+		}
+		{
+			item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_iv" } }
+		}
+	]
+	title: "ZPM Circuit or a Crate"
+	use_title: true
+}

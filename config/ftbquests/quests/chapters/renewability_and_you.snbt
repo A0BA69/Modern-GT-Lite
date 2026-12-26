@@ -5,7 +5,7 @@
 	group: "288DA1F92F7C0A7A"
 	icon: "minecraft:water_bucket"
 	id: "4C3D68FB57D3CC02"
-	order_index: 1
+	order_index: 2
 	quest_links: [ ]
 	quests: [
 		{

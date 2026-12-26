@@ -1,0 +1,77 @@
+{
+	icon: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_lv" } }
+	id: "79EFCD616924414A"
+	loot_crate: {
+		color: 14474460
+		drops: { boss: 0, monster: 0, passive: 0 }
+		glow: false
+		item_name: "LV Crate"
+		string_id: "mgtl_lv"
+	}
+	loot_size: 3
+	order_index: 12
+	rewards: [
+		{
+			count: 16
+			item: "minecraft:raw_iron"
+			weight: 4.0f
+		}
+		{
+			count: 16
+			item: "minecraft:raw_copper"
+			weight: 4.0f
+		}
+		{
+			count: 12
+			item: "gtceu:raw_tin"
+			weight: 4.0f
+		}
+		{
+			count: 8
+			item: "gtceu:raw_nickel"
+			weight: 3.0f
+		}
+		{
+			count: 12
+			item: "minecraft:redstone"
+			weight: 4.0f
+		}
+		{
+			count: 20
+			item: "minecraft:coal"
+			weight: 3.0f
+		}
+		{
+			count: 8
+			item: "gtceu:sulfur_dust"
+			weight: 3.0f
+		}
+		{
+			count: 8
+			item: "gtceu:sticky_resin"
+			weight: 3.0f
+		}
+		{
+			count: 8
+			item: "minecraft:quartz"
+			weight: 2.0f
+		}
+		{
+			count: 4
+			item: "gtceu:steel_ingot"
+			weight: 2.0f
+		}
+		{
+			count: 4
+			item: "minecraft:golden_carrot"
+			weight: 2.0f
+		}
+		{
+			count: 8
+			item: "kubejs:mgt_coin"
+			weight: 2.0f
+		}
+	]
+	title: "LV Crate"
+	use_title: true
+}

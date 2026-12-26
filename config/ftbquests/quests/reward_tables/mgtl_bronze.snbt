@@ -1,0 +1,16 @@
+{
+	id: "4D3CEF7BC9F145DA"
+	loot_size: 1
+	order_index: 19
+	rewards: [
+		{
+			count: 8
+			item: "gtceu:bronze_ingot"
+		}
+		{
+			item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_steam" } }
+		}
+	]
+	title: "Bronze or a Crate"
+	use_title: true
+}

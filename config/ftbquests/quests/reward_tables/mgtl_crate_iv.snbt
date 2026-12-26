@@ -1,0 +1,67 @@
+{
+	icon: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_iv" } }
+	id: "7C52574C4CFA025D"
+	loot_crate: {
+		color: 5592575
+		drops: { boss: 0, monster: 0, passive: 0 }
+		glow: false
+		item_name: "IV Crate"
+		string_id: "mgtl_iv"
+	}
+	loot_size: 3
+	order_index: 16
+	rewards: [
+		{
+			count: 12
+			item: "gtceu:raw_scheelite"
+			weight: 3.0f
+		}
+		{
+			count: 12
+			item: "gtceu:raw_tungstate"
+			weight: 3.0f
+		}
+		{
+			count: 8
+			item: "gtceu:raw_cooperite"
+			weight: 3.0f
+		}
+		{
+			count: 8
+			item: "gtceu:raw_pitchblende"
+			weight: 3.0f
+		}
+		{
+			count: 4
+			item: "gtceu:titanium_ingot"
+			weight: 3.0f
+		}
+		{
+			count: 8
+			item: "gtceu:stainless_steel_ingot"
+			weight: 3.0f
+		}
+		{
+			count: 8
+			item: "minecraft:diamond"
+			weight: 2.0f
+		}
+		{
+			count: 8
+			item: "minecraft:emerald"
+			weight: 2.0f
+		}
+		{
+			count: 4
+			item: "minecraft:golden_apple"
+			weight: 2.0f
+		}
+		{
+			count: 24
+			item: "kubejs:mgt_coin"
+			weight: 2.0f
+		}
+	]
+	title: "IV Crate"
+	use_title: true
+}

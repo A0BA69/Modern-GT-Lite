@@ -6,7 +6,7 @@
 	group: "693226878D58638A"
 	icon: "gtceu:hv_electric_motor"
 	id: "237BDB19A9495869"
-	order_index: 3
+	order_index: 4
 	quest_links: [
 		{
 			id: "2583D0B64E51FAC8"
@@ -49,7 +49,12 @@
 			]
 			icon: "gtceu:hv_machine_casing"
 			id: "2D01E80DE837F6A6"
-			rewards: []
+			rewards: [{
+				count: 10
+				id: "0813931342AEEF57"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "square"
 			size: 0.75d
 			tasks: [{
@@ -67,6 +72,12 @@
 			description: ["&aEnergium Crystals&r store a significant amount of &9EU&r. They're also arguably cheaper."]
 			icon: "gtceu:energy_crystal"
 			id: "55552589C581EE9E"
+			rewards: [{
+				count: 10
+				id: "30058B1E6C22D61F"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "Science-fiction batteries!"
 			tasks: [{
@@ -90,6 +101,12 @@
 			]
 			icon: "gtceu:hv_autoclave"
 			id: "0021051273D48936"
+			rewards: [{
+				count: 10
+				id: "2FF8FC1206A60BE2"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.75d
 			subtitle: "The Road To Power Storage"
@@ -111,6 +128,12 @@
 			]
 			icon: "gtceu:hv_chemical_bath"
 			id: "124B32A0583A636A"
+			rewards: [{
+				count: 10
+				id: "17DEBDF7044FF4B4"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "Please don't bathe with electronics..."
 			tasks: [{
@@ -172,6 +195,12 @@
 			]
 			icon: "gtceu:configurable_maintenance_hatch"
 			id: "15645E46CC0E6764"
+			rewards: [{
+				count: 10
+				id: "40ED0F31BDDCCC90"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "Huge News for Maintenance Haters"
@@ -207,12 +236,20 @@
 			]
 			icon: "gtceu:hv_electric_motor"
 			id: "029CF0D9E5097F87"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "72019B9C7B00FDB7"
-				table_id: 4302125856527628630L
-				type: "choice"
-			}]
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "72019B9C7B00FDB7"
+					table_id: 4302125856527628630L
+					type: "choice"
+				}
+				{
+					count: 10
+					id: "4C4A3A12F0ECD16D"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "Wouldn't you agree? Fun!"
@@ -265,6 +302,12 @@
 			description: ["The &3HV Assembling Machine&r is the next step in progression, but also unlocks a handful of useful utilities - snoop around this quest for more."]
 			icon: "gtceu:hv_assembler"
 			id: "16B735F9C391D260"
+			rewards: [{
+				count: 10
+				id: "21ABF0F27A19D50B"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			tasks: [{
 				id: "1B70E35262CA2CB8"
@@ -286,6 +329,12 @@
 			]
 			icon: "gtceu:infinite_water_cover"
 			id: "78464574AF8A27AC"
+			rewards: [{
+				count: 10
+				id: "2501E88ED45AE884"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "Truly revolutionary - water"
@@ -307,6 +356,12 @@
 			]
 			icon: "gtceu:cyan_glass_lens"
 			id: "6975F16F5B50F17F"
+			rewards: [{
+				count: 10
+				id: "6533C3A4F17DE5CE"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "...and it's beautiful"
@@ -342,6 +397,12 @@
 			description: ["&8ULV&r Circuits are used in some AE2 recipes, such as the &aAnnihilation Core&r and &aFormation Core&r."]
 			icon: "gtceu:nand_chip"
 			id: "15EC934CE8F4DC86"
+			rewards: [{
+				count: 10
+				id: "13CBB499A9347195"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "Good on you for making these!"
 			tasks: [{
@@ -366,6 +427,12 @@
 			]
 			icon: "ae2:fluid_cell_housing"
 			id: "26E8E5C163340E5A"
+			rewards: [{
+				count: 10
+				id: "148FFD3AEA8D2DD9"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "\"Fluid Discretizer\"? Who's that?"
@@ -393,6 +460,12 @@
 			]
 			icon: "gtceu:hv_energy_input_hatch"
 			id: "5DBBD9B1F5B01F4E"
+			rewards: [{
+				count: 10
+				id: "7B90B321B898E3EB"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "Noticing a pattern here?"
 			tasks: [
@@ -432,6 +505,12 @@
 			]
 			icon: "gtceu:hv_chemical_reactor"
 			id: "390E59F05132FCB8"
+			rewards: [{
+				count: 10
+				id: "787B8276639DD831"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "square"
 			size: 0.75d
 			subtitle: "Chemistry-heads rejoice!"
@@ -461,12 +540,20 @@
 			]
 			icon: "gtceu:rutile_dust"
 			id: "59DFC4DA7D29C315"
-			rewards: [{
-				count: 2
-				id: "6752E5675B45883A"
-				item: "gtceu:bauxite_ore"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 2
+					id: "6752E5675B45883A"
+					item: "gtceu:bauxite_ore"
+					type: "item"
+				}
+				{
+					count: 10
+					id: "655844EFFEB53FAB"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "...means it WASN'T Titanium!"
@@ -503,6 +590,12 @@
 			]
 			icon: "gtceu:titanium_tetrachloride_bucket"
 			id: "727075AAF9F91FAE"
+			rewards: [{
+				count: 10
+				id: "251896C540C2718E"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "Nope, still not Titanium"
 			tasks: [{
@@ -525,6 +618,12 @@
 			]
 			icon: "gtceu:mercury_barium_calcium_cuprate_double_wire"
 			id: "45F9AAE4ABE32033"
+			rewards: [{
+				count: 10
+				id: "303DC6C19181FD73"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			tasks: [{
@@ -551,6 +650,12 @@
 			]
 			icon: "gtceu:nichrome_coil_block"
 			id: "6B08799BCFD01D3D"
+			rewards: [{
+				count: 10
+				id: "7B3100F68C0F5C7D"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "A long way to go before we beat the Sun"
 			tasks: [{
@@ -579,12 +684,20 @@
 			]
 			icon: "gtceu:titanium_ingot"
 			id: "7FA0ACB7F161F378"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "106D8C718FA5E22C"
-				table_id: 3622252502177806142L
-				type: "choice"
-			}]
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "106D8C718FA5E22C"
+					table_id: 3622252502177806142L
+					type: "choice"
+				}
+				{
+					count: 24
+					id: "2C27CD7A6D51FE12"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "gear"
 			size: 1.0d
 			subtitle: "Titanite Slab"
@@ -619,6 +732,12 @@
 			]
 			icon: "gtceu:item_tag_filter"
 			id: "717099CE2CB9A0ED"
+			rewards: [{
+				count: 10
+				id: "2E65C0E61029BA71"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "Can we get much smarter? Apparently so"
@@ -642,6 +761,12 @@
 			]
 			icon: "gtceu:vacuum_freezer"
 			id: "6958029B5514D4EC"
+			rewards: [{
+				count: 10
+				id: "578AF9A42FB60685"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "Did you know vacuums actually make things hotter?"
 			tasks: [{
@@ -661,6 +786,12 @@
 			description: ["&a4A&r of &bMV&r energy transmission may be appealing, but you probably don't need these at this point. Frankly, you might find it easier to just jump straight to the &6HV&r Superconductors. The option is always there if you need it. Boron can be obtained as a Salt processing byproduct."]
 			icon: "gtceu:magnesium_diboride_double_wire"
 			id: "72F0DFAF5CC6D0FE"
+			rewards: [{
+				count: 10
+				id: "085334AAA736F3D3"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			tasks: [{
@@ -684,6 +815,12 @@
 			]
 			icon: "gtceu:hv_circuit_assembler"
 			id: "6B1595678ECB7AC8"
+			rewards: [{
+				count: 10
+				id: "19D31CBE3669D89D"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			tasks: [{
 				id: "337D8EF42A7BD3A2"
@@ -713,13 +850,21 @@
 			]
 			icon: "minecraft:end_portal_frame"
 			id: "41D32C5178760F47"
-			rewards: [{
-				command: "/locate structure minecraft:stronghold"
-				icon: "minecraft:end_portal_frame"
-				id: "30A15D4EF08A423C"
-				title: "Nearest Stronghold location printed in chat"
-				type: "command"
-			}]
+			rewards: [
+				{
+					command: "/locate structure minecraft:stronghold"
+					icon: "minecraft:end_portal_frame"
+					id: "30A15D4EF08A423C"
+					title: "Nearest Stronghold location printed in chat"
+					type: "command"
+				}
+				{
+					count: 10
+					id: "4AB515F5B187C285"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			size: 0.75d
 			subtitle: "...but not the end of your playthrough"
 			tasks: [{
@@ -746,6 +891,20 @@
 			]
 			icon: "gtceu:micro_processor_mainframe"
 			id: "14D277A164202FF8"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "75A07673D5188BEA"
+					table_id: 5764333451150964624L
+					type: "choice"
+				}
+				{
+					count: 10
+					id: "3AC8C91B665C803D"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			size: 0.75d
 			subtitle: "Whoah, what a unique... texture"
 			tasks: [{
@@ -779,6 +938,19 @@
 			]
 			icon: "gtceu:cleanroom"
 			id: "3568BC9742092FC5"
+			rewards: [
+				{
+					id: "1A81863B82609FE6"
+					item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_hv" } }
+					type: "item"
+				}
+				{
+					count: 24
+					id: "50972D806FD23504"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "gear"
 			size: 1.5d
 			subtitle: "They put me in a room... a clean room"
@@ -837,6 +1009,12 @@
 			]
 			icon: "gtceu:prospector.hv"
 			id: "2124BF15006733D5"
+			rewards: [{
+				count: 10
+				id: "0303D183096DE339"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "Fluids just got easier"
@@ -858,6 +1036,12 @@
 			]
 			icon: "gtceu:fluorine_bucket"
 			id: "42FB276AB16258D9"
+			rewards: [{
+				count: 10
+				id: "05F74263552C57B1"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			tasks: [{
@@ -885,12 +1069,20 @@
 			]
 			icon: "gtceu:polytetrafluoroethylene_plate"
 			id: "7CC79617A4965F25"
-			rewards: [{
-				count: 6
-				id: "314C46623E72CFA4"
-				item: "gtceu:netherrack_topaz_ore"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 6
+					id: "314C46623E72CFA4"
+					item: "gtceu:netherrack_topaz_ore"
+					type: "item"
+				}
+				{
+					count: 10
+					id: "1B8B72B27DB441E9"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			size: 0.75d
 			subtitle: "A.K.A - Teflon"
 			tasks: [
@@ -934,6 +1126,12 @@
 				}
 			}
 			id: "56E7A3A0CC690C8A"
+			rewards: [{
+				count: 10
+				id: "0C96CEE7A0B56881"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "Click this link for free Nitro"
@@ -977,20 +1175,19 @@
 			hide_dependent_lines: true
 			icon: "gtceu:large_chemical_reactor"
 			id: "528CE69DA4358B2E"
-			rewards: [{
-				id: "3167A01BDCACFEFF"
-				item: {
-					Count: 1
-					id: "gtceu:stainless_steel_fluid_cell"
-					tag: {
-						Fluid: {
-							Amount: 64000
-							FluidName: "gtceu:sulfuric_acid"
-						}
-					}
+			rewards: [
+				{
+					id: "02EAB4DA635C10E3"
+					item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_hv" } }
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					count: 24
+					id: "3A8FC5F819C8DBF5"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			shape: "gear"
 			size: 1.3d
 			subtitle: "The Magic Box to end all Magic Boxes"
@@ -1042,6 +1239,12 @@
 			]
 			icon: "minecraft:tnt"
 			id: "2B7B214EDE0B45A2"
+			rewards: [{
+				count: 10
+				id: "2738B1115CD46198"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "An explosive discovery"
 			tasks: [
@@ -1086,6 +1289,12 @@
 			]
 			icon: "minecraft:blaze_powder"
 			id: "16E3465CF94E2BDD"
+			rewards: [{
+				count: 10
+				id: "2893CD3E363C0803"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "Took a while to get some of this, right?"
 			tasks: [{
@@ -1106,30 +1315,38 @@
 			description: [
 				"If you've killed an Enderman before, you may have noticed it dropped &aEnderpearl Dust&r instead of an Ender Pearl. In order to get &aEnder Pearls&r, you must make them from Enderpearl Dust in the &3Implosion Compressor&r."
 				""
-				"&9Pro tip for non-Peaceful players&r: Trapping Endermen in Boats makes them much easier to kill! They also have a higher spawn rate in &dWarped Forests&r in the &4Nether&r compared to other locations before &9The End&r."
+				"&9Pro tip&r: Trapping Endermen in Boats makes them much easier to kill! They also have a higher spawn rate in &dWarped Forests&r in the &4Nether&r compared to other locations before &9The End&r."
 				""
 				"In the long term, &aEnderpearl Dust&r should be made in an &3HV Mixer&r."
 			]
 			icon: "minecraft:ender_pearl"
 			id: "4024C831C77101CA"
-			rewards: [{
-				id: "3A4CB6D323D4FAEE"
-				item: {
-					Count: 1
-					id: "minecraft:enchanted_book"
-					tag: {
-						RepairCost: 0
-						StoredEnchantments: [{
-							id: "minecraft:sharpness"
-							lvl: 5s
-						}]
-						display: {
-							Name: "{\"text\":\":)\"}"
+			rewards: [
+				{
+					id: "3A4CB6D323D4FAEE"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							RepairCost: 0
+							StoredEnchantments: [{
+								id: "minecraft:sharpness"
+								lvl: 5s
+							}]
+							display: {
+								Name: "{\"text\":\":)\"}"
+							}
 						}
 					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					count: 10
+					id: "05CB57F2D746637C"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
 			size: 0.75d
 			subtitle: "Darn \"artificial gating\""
 			tasks: [
@@ -1162,7 +1379,12 @@
 			]
 			icon: "gtceu:phosphorus_boule"
 			id: "017019EB38F7A18C"
-			rewards: []
+			rewards: [{
+				count: 10
+				id: "720DA566E1BB9736"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "That's dope, bro!"
 			tasks: [
@@ -1193,6 +1415,12 @@
 			]
 			icon: "gtceu:implosion_compressor"
 			id: "1137D2BA7E03D685"
+			rewards: [{
+				count: 10
+				id: "2A85DE886E240424"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "Controlled GregTech Explosion"
 			tasks: [{
@@ -1230,6 +1458,12 @@
 			]
 			icon: "gtceu:nitric_acid_bucket"
 			id: "5BACED5AE350EAB1"
+			rewards: [{
+				count: 10
+				id: "22D65FE7E1FA61CE"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "This won't eat your skin"
 			tasks: [{
@@ -1259,6 +1493,12 @@
 				}
 			}
 			id: "04F6E968CEEC3D49"
+			rewards: [{
+				count: 10
+				id: "7BEB67C9B940C9E3"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "This is to go further beyond"
@@ -1282,6 +1522,12 @@
 			]
 			icon: "gtceu:smd_transistor"
 			id: "4C3805F75C9EE3DD"
+			rewards: [{
+				count: 10
+				id: "7AAD02F50B49B055"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "Alternate components!"
 			tasks: [
@@ -1314,6 +1560,12 @@
 			]
 			icon: "gtceu:smd_diode"
 			id: "7F272A099E65F848"
+			rewards: [{
+				count: 10
+				id: "11A4362EFC4CE609"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			tasks: [
 				{
@@ -1346,6 +1598,12 @@
 				"&l&3Lore:&r&o In GregTech 5u, the &6HV&r&o Macerator only gave two slots. Urgh... we weren't planning on using that Stone Dust, anyway..."
 			]
 			id: "6B7762F672BAE76F"
+			rewards: [{
+				count: 10
+				id: "7D027184FF32CFE7"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "Shredding your Ores with byproducts"
 			tasks: [{
@@ -1380,6 +1638,12 @@
 			]
 			icon: "gtceu:ammonia_bucket"
 			id: "4343746E706264E6"
+			rewards: [{
+				count: 10
+				id: "102D631139DA10E3"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "The Nectar of the Gods"
@@ -1401,6 +1665,12 @@
 			]
 			icon: "javd:portal_block"
 			id: "1011551290D3D7EA"
+			rewards: [{
+				count: 10
+				id: "46EC36962EAA730B"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.66d
 			subtitle: "Goodbye, cruel Overworld"
@@ -1416,7 +1686,7 @@
 		{
 			dependencies: ["55552589C581EE9E"]
 			description: [
-				"If you heeded our suggestion for Peaceful mode, you shouldn't need to defend yourself from pesky mobs - but this armor provides some nice QoL that you may enjoy!"
+				"&5Apotheosis&r mobs hit hard, and this is the first armour that runs on EU. It also comes with some nice quality of life."
 				""
 				"&9Helmet:&r Provides &dNight vision&r (the default keybind is &4M&r, but check for conflicts)"
 				""
@@ -1436,6 +1706,12 @@
 				}
 			}
 			id: "22D83509D938F039"
+			rewards: [{
+				count: 10
+				id: "06F787077AE98764"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			shape: "rsquare"
 			size: 0.75d
 			subtitle: "GregTech and armour - a match made in heaven!"
@@ -1498,6 +1774,12 @@
 			]
 			icon: "mae2:4x_crafting_accelerator"
 			id: "1D8170A19E54C5B9"
+			rewards: [{
+				count: 10
+				id: "572895CE6FC7F1FF"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
 			size: 0.75d
 			subtitle: "Who are you calling Dense?"
 			tasks: [{
@@ -1532,6 +1814,364 @@
 			title: "Dense Coprocessors"
 			x: 9.0d
 			y: -5.25d
+		}
+		{
+			dependencies: [
+				"26394C1290D70AB6"
+				"16A6AE5C770DB83A"
+			]
+			description: [
+				"One HV machine drinks &e480 EU/t&r at full tilt, and Vacuum Freezers and Cleanrooms don't sip."
+				""
+				"An HV generator burning Diesel, Naphtha or LPG replaces a small forest of MV ones. Put it next to a Battery Buffer so that short spikes don't trip your EBF halfway through a Titanium batch."
+			]
+			hide_dependency_lines: true
+			id: "39C07E8C52998493"
+			rewards: [
+				{
+					id: "66D6214A0832649E"
+					item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_hv" } }
+					type: "item"
+				}
+				{
+					count: 10
+					id: "519E16BED3C7D51A"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 0.75d
+			subtitle: "Watts up"
+			tasks: [{
+				icon: "gtceu:hv_gas_turbine"
+				id: "29C5835133592692"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "gtceu:hv_steam_turbine"
+							}
+							{
+								Count: 1b
+								id: "gtceu:hv_gas_turbine"
+							}
+							{
+								Count: 1b
+								id: "gtceu:hv_combustion"
+							}
+						]
+					}
+				}
+				title: "Any HV Generator"
+				type: "item"
+			}]
+			title: "High Expectations"
+			x: 0.0d
+			y: 2.7d
+		}
+		{
+			dependencies: ["029CF0D9E5097F87"]
+			description: [
+				"Your AE2 network should be building these while you do something interesting. If it isn't yet, this is the quest that makes you set it up."
+				""
+				"Keep eight of everything in stock and most HV machines turn into a two-click craft."
+			]
+			hide_dependency_lines: true
+			icon: "gtceu:hv_electric_motor"
+			id: "368ADCC3018DCF9E"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "320E7A02E9BD2902"
+					table_id: 2259975302068002011L
+					type: "choice"
+				}
+				{
+					count: 24
+					id: "29E9524FEF671B5C"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 0.9d
+			subtitle: "You shouldn't be reading this by hand"
+			tasks: [
+				{
+					count: 8L
+					id: "77C498446FA70229"
+					item: "gtceu:hv_electric_motor"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "0BA8AF83C4817BBD"
+					item: "gtceu:hv_electric_pump"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "0DD0C3F916FA0F5C"
+					item: "gtceu:hv_conveyor_module"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "031C492B1F1773C0"
+					item: "gtceu:hv_robot_arm"
+					type: "item"
+				}
+			]
+			title: "Motor City III"
+			x: 1.125d
+			y: 2.7d
+		}
+		{
+			dependencies: ["2D01E80DE837F6A6"]
+			description: [
+				"Sixty-four plates is about seven hulls, or one good evening of machine building."
+				""
+				"This is a good moment to give Stainless its own EBF, fed by its own mixer. A line that never stops beats a bigger machine that you forget to load."
+			]
+			hide_dependency_lines: true
+			id: "01C694FB24D67CFD"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2830C5DD77F7D8EC"
+					table_id: 8115388200519131802L
+					type: "choice"
+				}
+				{
+					count: 10
+					id: "7138B278A743A9ED"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 0.75d
+			subtitle: "Shiny in bulk"
+			tasks: [{
+				count: 64L
+				id: "72934BE18AB140EA"
+				item: "gtceu:stainless_steel_plate"
+				type: "item"
+			}]
+			title: "Stainless Reputation"
+			x: 2.25d
+			y: 2.7d
+		}
+		{
+			dependencies: ["7FA0ACB7F161F378"]
+			description: [
+				"EV hulls are &dTitanium&r, and so are the pipes, rotors and tanks that go with them. Each ingot needs Chlorine, Magnesium and a long stay in the EBF, and then it comes out hot and has to be frozen."
+				""
+				"Recycle the Magnesium Chloride. It turns back into both of the things you just spent."
+			]
+			hide_dependency_lines: true
+			id: "3D4A8139C0AAABA9"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "12A2B59D2BFCD530"
+					table_id: 5519131963393126043L
+					type: "choice"
+				}
+				{
+					count: 10
+					id: "71930A27318C2DB7"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 0.75d
+			subtitle: "Hot ingots, cold sweat"
+			tasks: [{
+				count: 36L
+				id: "0453ED7520536CF3"
+				item: "gtceu:titanium_ingot"
+				type: "item"
+			}]
+			title: "Titan Up"
+			x: 3.375d
+			y: 2.7d
+		}
+		{
+			dependencies: ["7CC79617A4965F25"]
+			description: [
+				"&aPTFE&r doesn't react with acids, which is why the Large Chemical Reactor is lined with it and why your pipes should be too."
+				""
+				"Keep a Super Tank of it topped up. EV asks for more, and it asks quickly."
+			]
+			hide_dependency_lines: true
+			id: "1F7F48E1B13BBE20"
+			rewards: [{
+				count: 10
+				id: "54B54287EA1DD90E"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 0.66d
+			subtitle: "Eggs slide right off"
+			tasks: [{
+				count: 36L
+				id: "42C534BB9FA2CE7B"
+				item: "gtceu:polytetrafluoroethylene_plate"
+				type: "item"
+			}]
+			title: "Non-Stick Situation"
+			x: 4.5d
+			y: 2.7d
+		}
+		{
+			dependencies: [
+				"16B735F9C391D260"
+				"26394C1290D70AB6"
+			]
+			description: [
+				"The &5Augmenting Table&r changes a single affix on a piece of gear without touching the rest. It takes Stainless Plates, HV circuits and an Assembler to build."
+				""
+				"With this one you stop praying for a good roll and start choosing one. Wither and Dragon runs get a lot shorter afterwards."
+			]
+			hide_dependency_lines: true
+			id: "1F28C50DFD27586F"
+			optional: true
+			rewards: [{
+				count: 10
+				id: "58D43925F4BD9968"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 0.66d
+			subtitle: "No more dice"
+			tasks: [{
+				id: "72BC67C3F289309C"
+				item: "apotheosis:augmenting_table"
+				type: "item"
+			}]
+			title: "Final Touches"
+			x: 5.625d
+			y: 2.7d
+		}
+		{
+			dependencies: [
+				"48B5D513D9713451"
+				"41D32C5178760F47"
+				"7FA0ACB7F161F378"
+				"4AFD3073C731A1E4"
+			]
+			description: [
+				"Your whole storage and a crafting grid, in your pocket, as long as you're in range of an &dAccess Point&r."
+				""
+				"The receivers want Titanium, an EV circuit and a Fluix Pearl, so this is a late HV treat. Boosters add range. Put the Access Point in the middle of the base and not in a corner by the front door, and one will usually do."
+			]
+			hide_dependency_lines: true
+			icon: "ae2:wireless_access_point"
+			id: "66E8A12E3E49B217"
+			rewards: [{
+				count: 10
+				id: "6531AE72D0867B4E"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 0.66d
+			subtitle: "Storage in your pocket"
+			tasks: [
+				{
+					id: "0A9A341EC9686C44"
+					item: "ae2:wireless_access_point"
+					type: "item"
+				}
+				{
+					id: "2A3899E717EBA8BA"
+					item: "ae2:wireless_crafting_terminal"
+					type: "item"
+				}
+			]
+			title: "Cut the Cord"
+			x: 6.75d
+			y: 2.7d
+		}
+		{
+			dependencies: [
+				"2FEFD35E5D47F45E"
+				"26394C1290D70AB6"
+			]
+			description: [
+				"ULPIC chips, an HV circuit and three 4k components."
+				""
+				"If your network slows down when you open the terminal, the answer usually isn't a bigger cell. It's voiding what you never use, and giving bulk items their own storage."
+			]
+			hide_dependency_lines: true
+			id: "5CF4C5C835248838"
+			rewards: [{
+				count: 10
+				id: "0A32051EC97DEB74"
+				item: "kubejs:mgt_coin"
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 0.66d
+			subtitle: "Room to breathe"
+			tasks: [{
+				id: "17B3D8E5AF9ED373"
+				item: "ae2:cell_component_16k"
+				type: "item"
+			}]
+			title: "Sixteen Thousand Reasons"
+			x: 7.875d
+			y: 2.7d
+		}
+		{
+			dependencies: ["16B735F9C391D260"]
+			description: [
+				"Everything interesting from here on is hiding inside something boring. Centrifuges and Electrolyzers get it out."
+				""
+				"Titanium, Platinum and Rare Earth lines all lean on these two. At HV they run LV recipes &e4 times&r as fast, so one of each replaces a whole wall of old ones."
+			]
+			hide_dependency_lines: true
+			icon: "gtceu:hv_centrifuge"
+			id: "7AFA496CA729022D"
+			rewards: [
+				{
+					id: "07801DC5C732FEBD"
+					item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_hv" } }
+					type: "item"
+				}
+				{
+					count: 10
+					id: "40C1E0107F6BA188"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 0.75d
+			subtitle: "Take it all apart"
+			tasks: [
+				{
+					id: "00EFE066EAE829CF"
+					item: "gtceu:hv_centrifuge"
+					type: "item"
+				}
+				{
+					id: "1D56EA492D2A5AB1"
+					item: "gtceu:hv_electrolyzer"
+					type: "item"
+				}
+			]
+			title: "The Separation Anxiety"
+			x: 9.0d
+			y: 2.7d
 		}
 	]
 	subtitle: ["Scale up your power and begin advanced chemistry"]

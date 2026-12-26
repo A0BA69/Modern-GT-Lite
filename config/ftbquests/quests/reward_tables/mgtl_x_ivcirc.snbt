@@ -1,0 +1,15 @@
+{
+	id: "4FFF06BBAAC13790"
+	loot_size: 1
+	order_index: 63
+	rewards: [
+		{
+			item: "gtceu:micro_processor_mainframe"
+		}
+		{
+			item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_hv" } }
+		}
+	]
+	title: "IV Circuit or a Crate"
+	use_title: true
+}

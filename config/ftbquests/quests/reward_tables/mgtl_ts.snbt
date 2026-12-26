@@ -1,0 +1,16 @@
+{
+	id: "07687555509AFBE9"
+	loot_size: 1
+	order_index: 38
+	rewards: [
+		{
+			count: 4
+			item: "gtceu:tungsten_steel_ingot"
+		}
+		{
+			item: { Count: 1, id: "ftbquests:lootcrate", tag: { type: "mgtl_ev" } }
+		}
+	]
+	title: "Tungstensteel or a Crate"
+	use_title: true
+}

@@ -33,6 +33,21 @@ ServerEvents.recipes(event => {
     woodTypes.forEach(wood => addPlankTools(getLogId(wood), getPlankId(wood), 4, 6))
     bopWoods.forEach(wood => addPlankTools(`biomesoplenty:${wood}_log`, `biomesoplenty:${wood}_planks`, 4, 6))
 
+    // GT rubber wood: same tiers as other woods (2 by hand, 4 with a saw, 6 in the cutter)
+    event.remove({ output: 'gtceu:rubber_planks', type: 'minecraft:crafting_shapeless' })
+    event.remove({ output: 'gtceu:rubber_planks', type: 'minecraft:crafting_shaped' })
+    event.remove({ output: 'gtceu:rubber_planks', type: 'gtceu:cutter' })
+    ;['gtceu:rubber_log', 'gtceu:stripped_rubber_log'].forEach(log => {
+        const suffix = log.includes('stripped') ? '_stripped' : ''
+        event.shapeless('2x gtceu:rubber_planks', [log]).id(`kubejs:rubber_planks${suffix}`)
+        event.shapeless('4x gtceu:rubber_planks', [log, '#kubejs:saws']).id(`kubejs:rubber_planks${suffix}_saw`)
+        event.recipes.gtceu.cutter(`kubejs:rubber_planks${suffix}_cutter`)
+            .itemInputs(log)
+            .inputFluids('minecraft:water 4')
+            .itemOutputs('6x gtceu:rubber_planks', '2x gtceu:wood_dust')
+            .duration(200).EUt(7)
+    })
+
     // Dead wood is weaker: 1 plank per log
     event.remove({ output: 'biomesoplenty:dead_planks' })
     event.shapeless('biomesoplenty:dead_planks', ['biomesoplenty:dead_log']).id('kubejs:dead_planks')
