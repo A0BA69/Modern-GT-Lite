@@ -545,7 +545,7 @@ layout_action_executable_blocks {
 
 element {
   interactable = true
-  source = Modern GT Lite V1.2.0%n%Minecraft {"placeholder":"mcversion"}%n%Forge {"placeholder":"loaderver"}
+  source = Modern GT Lite V1.3.0%n%Minecraft {"placeholder":"mcversion"}%n%Forge {"placeholder":"loaderver"}
   source_mode = direct
   auto_line_wrapping = true
   remove_html_breaks = true
