@@ -634,7 +634,7 @@
 				"{@pagebreak}"
 				"A pickaxe or mining hammer enchanted with Hammering, or a GregTech Hammer directly, gives Crushed Ores from breaking Ore blocks, but only at a 1:1 ratio."
 				""
-				"Silk Touch is essential to obtain an ore block - this pack includes a recipe for the book."
+				"Silk Touch is essential to obtain an ore block - this pack includes a recipe for the enchanted book. It starts from a normal Book, so it has to wait for Glue in LV."
 				"{@pagebreak}"
 				"The rule bends for ores giving more than two dusts (such as &cRedstone&r), and for dusts that cannot be smelted (&cRedstone&r... again!)."
 				""

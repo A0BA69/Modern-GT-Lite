@@ -1289,9 +1289,11 @@
 			y: 6.6d
 		}
 		{
-			dependencies: ["5DE000E6BCA8DCC5"]
+			dependencies: ["0A8E9C716CECBE4B"]
 			description: [
 				"Fish and chips, a pot pie, a burger, macaroni cheese and an apple pie for afters."
+				""
+				"The pies need Bakeware and the chips need Cooking Oil from the Juicer. Both tools are Stainless Steel, so this menu waits for &6HV&r."
 				""
 				"Cook all five at least once. &dSpice of Life&r rewards a full menu, and EMI will walk you through every step."
 			]
@@ -1299,7 +1301,7 @@
 			icon: "pamhc2foodcore:fishandchipsitem"
 			id: "3F0D8B9FEDA75756"
 			rewards: [{
-				count: 16
+				count: 24
 				id: "05EEB195F9F6037E"
 				item: "kubejs:mgt_coin"
 				type: "item"

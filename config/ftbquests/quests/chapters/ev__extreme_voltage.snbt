@@ -315,7 +315,7 @@
 				"How do you get Platinum?"
 				""
 				"&9-&r As a byproduct of &aNickel Ore&r processing, either with a &3Chemical Bath&r, or an &3HV Macerator&r"
-				"&9-&r From &aSheldonite veins&r in the End"
+				"&9-&r From &aSheldonite veins&r in the End. The Platinum Ore in them needs a &emining level 4&r pickaxe, the Sheldonite doesn't"
 				"&9-&r From &aPlatinum Group Sludge&r, a complicated chain granting all Platinum Group metals. Highly &cunrecommended until IV&r, but eventually required."
 				""
 				"Platinum is needed in small amounts for &dSMD Diodes&r, and for a plethora of recipes starting in &5EV&r."
@@ -2728,6 +2728,76 @@
 			}]
 			title: "Bigger Boxes"
 			x: 6.75d
+			y: 12.5d
+		}
+		{
+			dependencies: ["30A6EDDF25A5E5F8"]
+			description: [
+				"Steel has been your deepest pickaxe since the Steam Age, and Diamond never went any further. This one is &emining level 4&r, and no ore asks for more than that."
+				""
+				"Three of them were waiting for it, all in the End: &ePlatinum&r, &7Palladium&r and &2Naquadah&r. Go back to the veins you had to walk past."
+				""
+				"If you made &dUltimet&r back in HV, a pickaxe from that counts too."
+			]
+			hide_dependency_lines: true
+			id: "5AD92A9FCE905F1E"
+			rewards: [
+				{
+					count: 4
+					id: "365FE7C08F3A8949"
+					item: "gtceu:raw_platinum"
+					type: "item"
+				}
+				{
+					count: 12
+					id: "719EE875745BE030"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 0.66d
+			subtitle: "The climb ends here"
+			tasks: [{
+				icon: "gtceu:tungsten_steel_pickaxe"
+				id: "295469CD5D47FFCC"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "gtceu:ultimet_pickaxe"
+							}
+							{
+								Count: 1b
+								id: "gtceu:tungsten_steel_pickaxe"
+							}
+							{
+								Count: 1b
+								id: "gtceu:tungsten_carbide_pickaxe"
+							}
+							{
+								Count: 1b
+								id: "gtceu:ultimet_mining_hammer"
+							}
+							{
+								Count: 1b
+								id: "gtceu:tungsten_steel_mining_hammer"
+							}
+							{
+								Count: 1b
+								id: "gtceu:tungsten_carbide_mining_hammer"
+							}
+						]
+					}
+				}
+				title: "An Ultimet, Tungstensteel or Tungsten Carbide Pickaxe or Mining Hammer"
+				type: "item"
+			}]
+			title: "Level Four Unlocked"
+			x: 7.875d
 			y: 12.5d
 		}
 	]

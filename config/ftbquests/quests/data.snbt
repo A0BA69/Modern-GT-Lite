@@ -21,6 +21,6 @@
 	pause_game: false
 	progression_mode: "default"
 	show_lock_icons: true
-	title: "GregTech Community Pack"
+	title: "Modern GregTech Lite"
 	version: 13
 }

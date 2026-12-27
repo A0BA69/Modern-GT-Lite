@@ -778,11 +778,14 @@
 				"Copper, Malachite, Chalcopyrite, Coal, Lead, Goethite, Pyrite, Mineral Sands, Cassiterite Sand, Lapis, Certus and Nether Quartz, Salt"
 				""
 				"&6Level 2 - Iron or Bronze&r"
-				"Iron, Magnetite, Hematite, Yellow Limonite, Gold, Silver, Nickel, Sulfur, Graphite, Sapphire, Ruby, Aluminium"
+				"Iron, Magnetite, Hematite, Yellow Limonite, Gold, Silver, Nickel, Sulfur, Graphite, Redstone, Ruby, Sapphire, Aluminium"
 				"{@pagebreak}"
 				"&9Level 3 - Steel&r"
-				"Tin, Cassiterite, Galena, Garnierite, Topaz, Cobalt, Ilmenite, Scheelite, Tungstate, Pitchblende, and all the good stuff: Redstone, Diamond, Emerald, Platinum, Palladium, Naquadah"
+				"Tin, Cassiterite, Galena, Garnierite, Topaz, Cobalt, Ilmenite, Scheelite, Tungstate, Pitchblende, plus the shiny ones: Diamond and Emerald"
 				""
+				"&5Level 4 - Ultimet, Tungstensteel or Netherite&r"
+				"Platinum, Palladium, Naquadah"
+				"{@pagebreak}"
 				"Two things to take from this: real &7Tin Ore&r needs &9Steel&r, so your first Tin comes from &6Cassiterite Sand&r, and your first Iron comes from &6Goethite&r, &6Pyrite&r or &6Mineral Sand&r."
 				"{@pagebreak}"
 				"&7GT's Diamond tools count as the same level as Steel. They last longer, they don't dig deeper.&r"
@@ -791,7 +794,7 @@
 			id: "3599734517D38EBD"
 			shape: "circle"
 			size: 0.75d
-			subtitle: "Three levels, one long climb"
+			subtitle: "Four levels, one long climb"
 			tasks: [{
 				id: "0B3802BE4C3D88FB"
 				title: "Bigger rock, better pickaxe"
@@ -924,7 +927,7 @@
 		{
 			dependencies: ["7DEB73FD649BDFB6"]
 			description: [
-				"Time to retire the Flint Pickaxe. Iron or Bronze gets you to &6mining level 2&r: proper &7Iron Ore&r, &7Magnetite&r, &eGold&r, &7Silver&r, &7Nickel&r and &eSulfur&r."
+				"Time to retire the Flint Pickaxe. Iron or Bronze gets you to &6mining level 2&r: proper &7Iron Ore&r, &7Magnetite&r, &eGold&r, &7Silver&r, &7Nickel&r, &eSulfur&r and &cRedstone&r."
 				""
 				"&7Tin Ore&r still says no. That one waits for Steel, so keep digging Cassiterite Sand."
 			]
@@ -1167,9 +1170,12 @@
 			dependencies: [
 				"2001CB4968D3E0A2"
 				"1A6E63482EEC9ED7"
+				"592BD683A48C2AA2"
 			]
 			description: [
-				"&dPam's HarvestCraft&r runs on kitchen tools, and here those are made like any other GT tool: Iron Plates and a Hammer for the metal ones, a Saw or Soft Mallet for the wooden ones."
+				"&dPam's HarvestCraft&r runs on kitchen tools, and here those are proper metalwork. The Pot, Skillet and Mixing Bowl each start as a &eBucket&r and get Iron Plates, Rods, Rings or Screws on top, with a Hammer and a File. The Cutting Board is just a Slab and a Saw."
+				""
+				"Set aside about &e40 Iron Ingots&r for the lot, and make the Buckets first."
 				""
 				"None of them wear out, so this is a one-time cost for &ehundreds&r of meals. With &dSpice of Life&r counting repeats, that's worth more than another set of armour."
 			]
@@ -1230,7 +1236,7 @@
 			description: [
 				"No shortcuts: &eFlour&r, &eWater&r and &eSalt&r go in the Mixing Bowl and come out as &aDough&r. Bake it in a Furnace for Bread."
 				""
-				"Dough is also the start of pasta, pies, pizza and most of the meals that are actually worth cooking. Rock Salt and Salt veins are Flint-level if you need the last ingredient."
+				"Dough is also the start of pasta, and of the pies and cakes you'll bake once you can make Stainless Steel. Rock Salt and Salt veins are Flint-level if you need the last ingredient."
 			]
 			icon: "pamhc2foodcore:doughitem"
 			id: "45EF816301AADD4A"
@@ -1512,7 +1518,7 @@
 			description: [
 				"GregTech tools can be repaired in an Anvil with their own material, and enchanted books go on here too."
 				""
-				"It eats more than a stack of Iron, so there's no rush. You'll want one before the &5Salvaging Table&r in the Steam Age, because that takes an Anvil as an ingredient."
+				"It eats more than a stack of Iron, so it can wait until you're comfortable. The Steam Age asks for one, though: the &3Steam Forge Hammer&r and the &5Salvaging Table&r both take an Anvil as an ingredient."
 			]
 			hide_dependency_lines: true
 			id: "465AC531EAE6308A"

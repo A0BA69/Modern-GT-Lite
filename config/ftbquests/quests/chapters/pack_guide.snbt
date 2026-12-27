@@ -43,7 +43,7 @@
 		{
 			dependencies: ["3599734517D38EBD"]
 			description: [
-				"&7Flint&r (1) > &6Iron, Bronze&r (2) > &9Steel&r (3)"
+				"&7Flint&r (1) > &6Iron, Bronze&r (2) > &9Steel&r (3) > &5Ultimet, Tungstensteel&r (4)"
 				""
 				"The first page of the &6Stone Age&r tab lists the ores for every level. A few details that trip people up:"
 				""
@@ -76,20 +76,22 @@
 				""
 				"&lIron&r comes from &6Goethite&r, &6Pyrite&r or &6Mineral Sands&r (Flint). Mineral Sand veins also hold &fGypsum&r, which you need for Firebricks, so that's the best one to find early."
 				"{@pagebreak}"
-				"Between them, those two veins carry you all the way to the Primitive Blast Furnace. Once you hold a Steel Pickaxe, switch to real Cassiterite. It's a far better Tin source."
+				"&lRedstone&r needs an &6Iron or Bronze Pickaxe&r and a trip below Y -10. Every Piston starts there, and the &cRubies&r in the same vein go into your first Macerator."
+				""
+				"Add some Copper, Coal and Calcite, and those three veins carry you all the way to the Primitive Blast Furnace. Once you hold a Steel Pickaxe, switch to real Cassiterite. It's a far better Tin source."
 			]
 			hide_dependency_lines: true
 			icon: "gtceu:raw_cassiterite_sand"
 			id: "761DDCB990E3F7F0"
 			shape: "rsquare"
 			size: 0.85d
-			subtitle: "Two veins, one whole age"
+			subtitle: "Three veins, one whole age"
 			tasks: [{
 				id: "34D70CFDEBABEE9C"
 				title: "Sand. Of course it's sand."
 				type: "checkmark"
 			}]
-			title: "Early Tin and Early Iron"
+			title: "Early Tin, Iron and Redstone"
 			x: 3.6d
 			y: -1.2d
 		}
@@ -129,8 +131,8 @@
 				"{@pagebreak}"
 				"&lWhat unlocks when&r"
 				"&7Flint&r  Cooked meat and fish, baked potatoes, wild fruit"
-				"&6Iron Plates&r  Skillet, Pot, Saucepan and Bakeware: soups, pies, bread, burgers"
-				"&9Steel Plates&r  The Juicer: juices, smoothies, jellies, cooking oil"
+				"&6Iron parts&r  Pot, Skillet, Saucepan and Mixing Bowl: bread, pasta, cheese, soups"
+				"&9Stainless Steel (HV)&r  Bakeware and the Juicer: pies, cakes, juices, Cooking Oil"
 				""
 				"&dPam's&r gardens drop random crop seeds, so punch every one you walk past. Salt can come from GT Salt Dust as well."
 			]
@@ -155,7 +157,8 @@
 				"&5Apotheosis&r makes some mobs much stronger and gives them gear worth taking. Its workbenches are tied to GregTech materials here:"
 				""
 				"&6Bronze&r  Simple Reforging Table, for low rarities"
-				"&9Steel&r  Salvaging Table, Gem Cutting Table, Enchanting Table"
+				"&9Steel&r  Salvaging Table, Gem Cutting Table"
+				"&eLV&r  Enchanting Table, because Books need Glue"
 				"&bMV&r  Reforging Table, for every rarity"
 				"&6HV&r  Augmenting Table, to change one affix at a time"
 				"{@pagebreak}"
@@ -185,7 +188,7 @@
 				""
 				"&7-&r The &eSmeltery Controller&r needs Bronze Plates and a Hammer"
 				"&7-&r The &eFoundry Controller&r needs Invar Plates and an LV circuit"
-				"&7-&r Grout is 2 per craft by hand, and 4 in an LV Mixer"
+				"&7-&r A craft of Grout makes 4. By hand it takes 3 Gravel, 3 Sand, 2 Clay Dust and a Water Bucket, and an LV Mixer needs one Sand, one Gravel and one Clay Ball"
 				"&7-&r Armour from Tinkers' is switched off until a later update"
 				"{@pagebreak}"
 				"Use it for one great pickaxe or sword. For plates, rods, wires and alloys, GregTech machines are always the intended route, and recipes ask for GT Hammers, Files and Saws anyway."

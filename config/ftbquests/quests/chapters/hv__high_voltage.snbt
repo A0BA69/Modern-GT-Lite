@@ -2173,6 +2173,60 @@
 			x: 9.0d
 			y: 2.7d
 		}
+		{
+			dependencies: [
+				"16A6AE5C770DB83A"
+				"5DE000E6BCA8DCC5"
+			]
+			description: [
+				"Your EBF turns out Stainless Steel, so obviously the next step is cake."
+				""
+				"&dBakeware&r is 4 Stainless Steel Plates and 2 Bolts. The &dJuicer&r is 5 Plates, a Gear and 2 Bolts. Both only need a Hammer to put together, and neither wears out."
+				""
+				"Bakeware opens up pies, cakes and muffins. The Juicer makes juice and &eCooking Oil&r, which is what stood between you and chips. That's a lot of new dishes for &dSpice of Life&r to count."
+			]
+			hide_dependency_lines: true
+			id: "0A8E9C716CECBE4B"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "0BE55188408A89E0"
+					item: "minecraft:apple"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "593EAE4B1A261C91"
+					item: "minecraft:sugar"
+					type: "item"
+				}
+				{
+					count: 10
+					id: "53BD51A13885DBC3"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 0.66d
+			subtitle: "No soggy bottoms"
+			tasks: [
+				{
+					id: "1FC99BA623835C2A"
+					item: "pamhc2foodcore:bakewareitem"
+					type: "item"
+				}
+				{
+					id: "6C284F7BEB4D6627"
+					item: "pamhc2foodcore:juiceritem"
+					type: "item"
+				}
+			]
+			title: "The Great Greg Bake Off"
+			x: 1.125d
+			y: 1.5d
+		}
 	]
 	subtitle: ["Scale up your power and begin advanced chemistry"]
 	title: "&6HV&r - High Voltage"

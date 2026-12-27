@@ -66,6 +66,8 @@
 				"{@pagebreak}"
 				"It's a good practice to make &dWaypoints&r to every vein you find, and to label their type. You may want to come back to it several times."
 				""
+				"The page of each vein ends with the &lPickaxe&r it takes, ore by ore. A pickaxe that's too weak breaks the ore and gives you nothing."
+				""
 				"A classic Ore vein is &d7 blocks&r tall, and ores generate in 4 different patterns:"
 				"- The &9Top Ore&r generates in the higher 4 layers of the vein."
 				"- The &9Bottom Ore&r generates in the lower 3 layers of the vein."
@@ -89,7 +91,11 @@
 		}
 		{
 			dependencies: ["41730E340B3D8EDA"]
-			description: ["A standard Iron vein. It's a good target when you need to replenish your supply."]
+			description: [
+				"A standard Iron vein. It's a good target when you need to replenish your supply."
+				""
+				"&lPickaxe:&r &7Flint&r for Malachite and Goethite, and &6Bronze or Iron&r for Yellow Limonite and Hematite."
+			]
 			icon: "gtceu:yellow_limonite_ore"
 			id: "692F4312B3F73FAF"
 			rewards: [{
@@ -134,6 +140,8 @@
 				"There are many other sources of Gold in GregTech, but you will likely see better yields of Gold if you obtain it by processing other resources."
 				""
 				"Vanadium Magnetite becomes more useful in &bMV&r, when you will centrifuge out the Vanadium within for Vanadium Steel."
+				""
+				"&lPickaxe:&r &6Bronze or Iron&r for everything here."
 			]
 			icon: "gtceu:magnetite_ore"
 			id: "260E516A219825A2"
@@ -172,6 +180,8 @@
 				"An excellent Iron-Copper hybrid vein."
 				""
 				"Chalcopyrite will play an integral role in the late game, when you're looking to get your hands on some Platinum Group Sludge."
+				""
+				"&lPickaxe:&r &7Flint&r for Chalcopyrite, Pyrite and Copper, and &6Bronze or Iron&r for Iron."
 			]
 			icon: "gtceu:pyrite_ore"
 			id: "03FBBA4A693011A8"
@@ -213,6 +223,8 @@
 			dependencies: ["41730E340B3D8EDA"]
 			description: [
 				"A great vein for the early game. Copper and Tin to make Bronze, Realgar for your first source of Arsenic, and Zeolite for... nothing much."
+				""
+				"&lPickaxe:&r &7Flint&r for Chalcopyrite and Realgar, &6Bronze or Iron&r for Zeolite, and &9Steel&r for Cassiterite."
 				"{@pagebreak}"
 				"&l&3Lore:&r&o As GregTech used to auto-generate its recipes, Zeolite used to electrolyze in batches of 141 dust at a time. Whoops!"
 			]
@@ -254,7 +266,11 @@
 		}
 		{
 			dependencies: ["41730E340B3D8EDA"]
-			description: ["A pure, very rich Tin vein - excellent for early game. You'll be over the moon to find one of these in the &6Steam Age&r."]
+			description: [
+				"A pure, very rich Tin vein - excellent for early game. You'll be over the moon to find one of these in the &6Steam Age&r."
+				""
+				"&lPickaxe:&r &9Steel&r for everything here."
+			]
 			icon: "gtceu:cassiterite_ore"
 			id: "3B379794A3030C73"
 			rewards: [{
@@ -287,6 +303,8 @@
 				"A decent alternative to the pure Tin vein if you haven't found one yet."
 				""
 				"The other ores are as good as decoration."
+				""
+				"&lPickaxe:&r &7Flint&r for everything here."
 			]
 			icon: "gtceu:cassiterite_sand_ore"
 			id: "41616C31D9C08648"
@@ -330,6 +348,8 @@
 				"As an ore, Coal is hardly worth large-scale processing, because there are too many additional steps. required to turn it into usable fuel. It's still good to have some in your back pocket."
 				""
 				"Just run it through a Furnace."
+				""
+				"&lPickaxe:&r &7Flint&r."
 			]
 			icon: "minecraft:coal_ore"
 			id: "1E27C654E2F6FFF2"
@@ -355,11 +375,13 @@
 			description: [
 				"Your only source of Diamond!"
 				""
-				"Diamond has &6five times more durability&r than Iron for tools. The catch is that you'll need Diamond Plates for some tools, which is gated behind the Cutting Machine."
+				"Diamond has &6five times more durability&r than Iron for tools. The catch is that some of them take Diamond Plates, and before the Cutting Machine those only come from Diamond Dust in a &3Compressor&r."
 				""
 				"Diamond and Graphite both electrolyze into a ton of Carbon. Hint, hint..?"
 				""
-				"&cNote:&r Avoid macerating Diamonds in the early game. Recovering gem dusts into the actual gem cannot be done for a while - and even then, the process is slow and time-consuming..."
+				"&cNote:&r Other than for those Plates, avoid macerating Diamonds in the early game. Recovering gem dusts into the actual gem cannot be done for a while - and even then, the process is slow and time-consuming..."
+				""
+				"&lPickaxe:&r &7Flint&r for Coal, &6Bronze or Iron&r for Graphite, and &9Steel&r for Diamond."
 			]
 			icon: "gtceu:graphite_ore"
 			id: "1B45DB5C85B68182"
@@ -398,6 +420,8 @@
 				"Your one-stop-shop for sources of Chlorine."
 				""
 				"If you're pining after Lithium, note that it can be obtained from Lepidolite Ore Processing."
+				""
+				"&lPickaxe:&r &7Flint&r for Salt and Rock Salt, and &6Bronze or Iron&r for Lepidolite and Spodumene."
 			]
 			icon: "gtceu:salt_ore"
 			id: "5289D5049A236D55"
@@ -441,6 +465,8 @@
 				"This vein starts to become notable for its Magnesium output starting in the midgame."
 				""
 				"Olivine also has various uses, as it can substitute &aEmerald&r in a couple of recipes."
+				""
+				"&lPickaxe:&r &6Bronze or Iron&r for everything here."
 			]
 			icon: "gtceu:olivine_ore"
 			id: "7C1B5559A03F6E02"
@@ -484,6 +510,8 @@
 				"It's shiny! That's about it!"
 				""
 				"Yeah, you wish you could make jewelry out of it."
+				""
+				"&lPickaxe:&r &6Bronze or Iron&r for Red Garnet, Yellow Garnet and Opal, and &9Steel&r for Amethyst."
 			]
 			icon: "gtceu:red_garnet_ore"
 			id: "178285129CEA9F9F"
@@ -529,6 +557,8 @@
 				"This is pretty much the one vein you want to tap in for Phosphorus - which requires quite a few steps of processing to obtain."
 				""
 				"Pyrochlore will eventually become extremely valuable, as it's a good source of Niobium."
+				""
+				"&lPickaxe:&r &7Flint&r for Apatite and Pyrochlore, and &6Bronze or Iron&r for Tricalcium Phosphate."
 			]
 			icon: "gtceu:apatite_ore"
 			id: "70252B72F7728EFD"
@@ -567,6 +597,8 @@
 				"Your classic Redstone vein."
 				""
 				"Ruby is very important for the Chromium it contains. You'll quickly discover that you can never have too much Chromium!"
+				""
+				"&lPickaxe:&r &7Flint&r for Cinnabar, and &6Bronze or Iron&r for Redstone and Ruby."
 			]
 			icon: "minecraft:redstone_ore"
 			id: "2E5A71CED4B01657"
@@ -605,6 +637,8 @@
 				"Both Sapphire variants serve as your primary source of Aluminium until you can unlock other electrolysis recipes in &bMV&r."
 				""
 				"The other two gems are mediocre at best."
+				""
+				"&lPickaxe:&r &7Flint&r for Almandine, and &6Bronze or Iron&r for Pyrope, Sapphire and Green Sapphire."
 			]
 			icon: "gtceu:sapphire_ore"
 			id: "6EFE154D32A2155E"
@@ -648,6 +682,8 @@
 				"A good source of &6Heavy Oil&r, which is useful for &6Diesel&r setups early on."
 				""
 				"If you don't want to spend time processing Oilsands through your setup, you can always just &bCentrifuge&r it directly to get the Heavy Oil."
+				""
+				"&lPickaxe:&r &7Flint&r."
 			]
 			icon: "gtceu:oilsands_ore"
 			id: "7C35B6B0B4CFFEB2"
@@ -674,6 +710,8 @@
 				"This one's nothing but a meme. It's literally called a Lubricant vein."
 				""
 				"With that being said, Lubricant is always useful for your &eCutting Machines&r to keep your factory running smoothly."
+				""
+				"&lPickaxe:&r &7Flint&r for Soapstone, and &6Bronze or Iron&r for Talc, Glauconite Sand and Pentlandite."
 			]
 			icon: "gtceu:soapstone_ore"
 			id: "676667089653641C"
@@ -717,6 +755,8 @@
 				"Did you know Lazurite and Sodalite can be used as substitutes for &9Lapis&r in enchanting?"
 				""
 				"Sodalite is the most valuable Ore here, thanks to its useful electrolysis recipe when you get to &bMV&r."
+				""
+				"&lPickaxe:&r &7Flint&r for everything here."
 			]
 			icon: "gtceu:lapis_ore"
 			id: "39A58AFE2E0C13EB"
@@ -760,6 +800,8 @@
 				"Pyrolusite is what most people are here for. It smelts directly into Manganese, which you'll be needing in bulk for &6HV&r."
 				""
 				"Tantalite will eventually become extremely valuable, thanks to its Niobium byproducts, and its utility when crafting &bSMD Components&r."
+				""
+				"&lPickaxe:&r &7Flint&r for Grossular, &6Bronze or Iron&r for Spessartine and Pyrolusite, and &9Steel&r for Tantalite."
 			]
 			icon: "gtceu:pyrolusite_ore"
 			id: "2C75A50B17AA9AF1"
@@ -799,7 +841,11 @@
 		}
 		{
 			dependencies: ["41730E340B3D8EDA"]
-			description: ["The most consistent source of Lead and Silver."]
+			description: [
+				"The most consistent source of Lead and Silver."
+				""
+				"&lPickaxe:&r &7Flint&r for Lead, &6Bronze or Iron&r for Silver, and &9Steel&r for Galena."
+			]
 			icon: "gtceu:galena_ore"
 			id: "14587AE142D84E12"
 			rewards: [{
@@ -837,6 +883,8 @@
 				"Your one and only trusty source for Nickel."
 				""
 				"Cobalt makes for some pretty decent early-game item pipes too!"
+				""
+				"&lPickaxe:&r &7Flint&r for Cobaltite, &6Bronze or Iron&r for Nickel and Pentlandite, and &9Steel&r for Garnierite."
 			]
 			icon: "gtceu:nickel_ore"
 			id: "38C955F6CBDD95BD"
@@ -882,6 +930,8 @@
 				"Kyanite and Mica decompose into some desirable products if you electrolyze them, but there are definitely better options, so you shouldn't hunt them down if you want their byproducts."
 				""
 				"&8(This vein probably irks your average GTNH player...)&r"
+				""
+				"&lPickaxe:&r &7Flint&r for Mica and Bauxite, and &6Bronze or Iron&r for Kyanite and Pollucite."
 			]
 			icon: "gtceu:mica_ore"
 			id: "0B4BA438FE7F3640"
@@ -925,6 +975,8 @@
 				"The worst Iron vein. It's helpful in the early game, but that's about it."
 				""
 				"We love you anyway, Mineral Sand vein!"
+				""
+				"&lPickaxe:&r &7Flint&r for Basaltic Mineral Sand, Granitic Mineral Sand and Gypsum, and &6Bronze or Iron&r for Fullers Earth."
 			]
 			icon: "gtceu:granitic_mineral_sand_ore"
 			id: "5295C4AEFA8417F3"
@@ -968,6 +1020,8 @@
 				"The de-facto Rare Earth vein for progression in &5EV&r... and onwards."
 				""
 				"&l&3Lore:&r&o This vein was bugged for quite some time. It's never actually contained any Monazite, and nobody realised (well, nobody brought it up!) for many, many months. Did you notice?"
+				""
+				"&lPickaxe:&r &7Flint&r for Monazite, and &6Bronze or Iron&r for Bastnasite and Neodymium."
 			]
 			icon: "gtceu:netherrack_bastnasite_ore"
 			id: "2171AF09E76A5968"
@@ -1002,7 +1056,11 @@
 		}
 		{
 			dependencies: ["7CAD6FF241A827F7"]
-			description: ["Emerald is the useful ore here. It's used in small quantities in &bMV&r, and is a part of the Crystal process for Crystal and Wetware circuits much later on."]
+			description: [
+				"Emerald is the useful ore here. It's used in small quantities in &bMV&r, and is a part of the Crystal process for Crystal and Wetware circuits much later on."
+				""
+				"&lPickaxe:&r &6Bronze or Iron&r for Beryllium and Thorium, and &9Steel&r for Emerald."
+			]
 			icon: "gtceu:netherrack_emerald_ore"
 			id: "594D84730913698A"
 			rewards: [{
@@ -1042,6 +1100,8 @@
 				"&8(Or at least... it should be rare.)&r"
 				""
 				"View the contents of this vein as \"&7&obasically Molybdenum, and some other stuff&r\". Yeah, Molybdenum is what's important here."
+				""
+				"&lPickaxe:&r &6Bronze or Iron&r for Molybdenite, Molybdenum and Powellite, and &9Steel&r for Wulfenite."
 			]
 			icon: "gtceu:netherrack_molybdenum_ore"
 			id: "63CB3C9F5A61E0C4"
@@ -1085,6 +1145,8 @@
 				"Your ticket into &bApplied Energistics 2&r is nestled deep within a Certus Quartz vein."
 				""
 				"Alongside this, note that Barite electrolyses into Barium, which you will eventually need to make some higher tier Superconductors."
+				""
+				"&lPickaxe:&r &7Flint&r for Quartzite and Certus Quartz, and &6Bronze or Iron&r for Barite."
 			]
 			icon: "gtceu:netherrack_certus_quartz_ore"
 			id: "517D50E748A129AB"
@@ -1123,6 +1185,8 @@
 				"Electrotine is important for progression in &6HV&r. It centrifuges into Electrum (a source of Gold and Silver), and Redstone."
 				""
 				"Saltpeter is used in a few reactions, and... the other two ores here are pretty average."
+				""
+				"&lPickaxe:&r &7Flint&r for Saltpeter, Diatomite and Electrotine, and &6Bronze or Iron&r for Alunite."
 				"{@pagebreak}"
 				"&l&3Lore:&r&o Does the word \"Nikolite\" ring a bell? It's pretty much Electrotine's great-ancestor, hailing from RedPower."
 			]
@@ -1168,6 +1232,8 @@
 				"Both Topaz ores are excellent subjects for eventual electrolysis."
 				""
 				"This makes this vein one of the best Fluorine sources."
+				""
+				"&lPickaxe:&r &7Flint&r for Chalcocite and Bornite, and &9Steel&r for Blue Topaz and Topaz."
 			]
 			icon: "gtceu:netherrack_topaz_ore"
 			id: "37EC97FB0FC6C56D"
@@ -1211,6 +1277,8 @@
 				"Almost a pure Copper vein. Damn you, Stibnite, ruining our purity!"
 				""
 				"You can hardly complain about its presence, though - Stibnite smelts directly into Antimony, which you will want in &7LV&r for your Batteries."
+				""
+				"&lPickaxe:&r &7Flint&r for Copper, and &6Bronze or Iron&r for Tetrahedrite and Stibnite."
 			]
 			icon: "gtceu:netherrack_tetrahedrite_ore"
 			id: "45B62B35180593EA"
@@ -1249,6 +1317,8 @@
 				"This Nether Limonite vein variant isn't to be slept on."
 				""
 				"Thanks to the &adoubled yield&r of Nether ores, this is an excellent source of Iron and Gold."
+				""
+				"&lPickaxe:&r &6Bronze or Iron&r for everything here."
 			]
 			icon: "gtceu:netherrack_yellow_limonite_ore"
 			id: "0AFADD21454D968E"
@@ -1287,6 +1357,8 @@
 				"Your first Nether expedition should be for &eSulfur&r - which is found in this vein! Be careful, as this vein usually spawns from y-levels of 10 to 30. Bring Fire Resistance potions!"
 				""
 				"Sphalerite is extremely valuable, as its ore processing gives Gallium. It also smelts directly into Zinc."
+				""
+				"&lPickaxe:&r &7Flint&r for Pyrite and Sphalerite, and &6Bronze or Iron&r for Sulfur."
 			]
 			icon: "gtceu:netherrack_sulfur_ore"
 			id: "030E299F75640977"
@@ -1325,6 +1397,8 @@
 				"Your classic Nether Quartz vein."
 				""
 				"Silicon isn't too difficult to come by, but Quartzite isn't a bad source."
+				""
+				"&lPickaxe:&r &7Flint&r for everything here."
 			]
 			icon: "gtceu:netherrack_nether_quartz_ore"
 			id: "0269FCDE2628904A"
@@ -1358,6 +1432,8 @@
 				"You may already have boatloads of Iron by the time you make it here, but don't overlook the utility of this vein."
 				""
 				"Chromite is an excellent source of Chromium, and Vanadium is needed in higher quantities in the late game."
+				""
+				"&lPickaxe:&r &7Flint&r for Chromite, and &6Bronze or Iron&r for Magnetite, Vanadium Magnetite and Gold."
 			]
 			icon: "gtceu:endstone_magnetite_ore"
 			id: "4FC668EF2BF294ED"
@@ -1402,6 +1478,8 @@
 				"Naquadah can be processed in &dLuV&r for Titanium, Trinium, Barium, Gallium, Indium, Phosphorus, Enriched Naquadah, and Naquadria. Versatile!"
 				""
 				"Moving the spotlight to the other ore, &cPlutonium&r is used to start the Radon loop, required in &9IV&r."
+				""
+				"&lPickaxe:&r &9Steel&r for Plutonium, and &5Ultimet or Tungstensteel&r for Naquadah."
 			]
 			icon: "gtceu:endstone_naquadah_ore"
 			id: "143B1AE1F3CF53EF"
@@ -1433,7 +1511,11 @@
 			description: [
 				"Platinum starts seeing usage in &5EV&r."
 				""
+				"Sheldonite holds both Platinum and Palladium, so start with that if your pickaxe stops at Steel."
+				""
 				"The Platinum Group Sludge chain becomes a requirement in &1IV&r, and Sheldonite is the best ore to kickstart your processing."
+				""
+				"&lPickaxe:&r &7Flint&r for Bornite and Sheldonite, and &5Ultimet or Tungstensteel&r for Platinum and Palladium."
 				"{@pagebreak}"
 				"&l&3Lore:&r&o The real-world name for Sheldonite ore is actually Cooperite. GregoriusT thought it was \"haha, funny\" to make it a reference to Sheldon Cooper, despite &lnot&r&o being the person the ore was named after!  We kept the \"haha, funny\" joke going."
 			]
@@ -1478,6 +1560,8 @@
 				"Your one and only &9Tungsten&r source! Whilst you could technically get your Tungstate from macerating &eEnd Stone,&r the yield is tiny. Process these ores instead!"
 				""
 				"An extremely important vein, as Tungsten is used in vast amounts in &9IV&r and onwards."
+				""
+				"&lPickaxe:&r &6Bronze or Iron&r for Lithium, and &9Steel&r for Scheelite and Tungstate."
 			]
 			icon: "gtceu:endstone_scheelite_ore"
 			id: "5AA98D1298FD90BA"
@@ -1515,6 +1599,8 @@
 				"The vein to mine for &bAluminium&r and &dTitanium&r if you're a well-adjusted person."
 				""
 				"Ditch those Mica veins - Bauxite is the future!"
+				""
+				"&lPickaxe:&r &7Flint&r for Bauxite, &6Bronze or Iron&r for Aluminium, and &9Steel&r for Ilmenite."
 			]
 			icon: "gtceu:endstone_bauxite_ore"
 			id: "40B40DF0D1295A90"
@@ -1554,6 +1640,8 @@
 				"Uranium has a few minor uses in &5EV&r and beyond."
 				""
 				"Did you know that Nuclear Reactors might be making their way to &bGTCEu&r in the future?"
+				""
+				"&lPickaxe:&r &9Steel&r for everything here."
 			]
 			icon: "gtceu:endstone_pitchblende_ore"
 			id: "5ED483A04095EFA3"

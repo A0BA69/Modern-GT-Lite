@@ -62,8 +62,8 @@
 				type: "item"
 			}]
 			title: "No More Penalty"
-			x: 0.0d
-			y: -1.98d
+			x: -0.2d
+			y: -2.2d
 		}
 		{
 			dependencies: ["40DE888E6025C646"]
@@ -175,11 +175,15 @@
 			y: -1.2d
 		}
 		{
-			dependencies: ["07415D6305C3B1D2"]
+			dependencies: [
+				"07415D6305C3B1D2"
+				"62C6B2C2F6722AD2"
+				"52334B913ECB6296"
+			]
 			description: [
 				"The &3Primitive Blast Furnace&r (&3PBF&r for short) is a multiblock you'll get to know very well over the next few hours. It turns Iron and Coke into &9Steel&r, and it takes its time."
 				""
-				"Get a &3Macerator&r first if you haven't got one. Fireclay is Clay Dust and Brick Dust, and grinding those by hand is no way to live."
+				"The two quests on its left cover the parts: &6Firebricks&r and &7Concrete&r. Both run through the &3Macerator&r, so keep it fed while you do the rest."
 				""
 				"Build the structure with &2EMI's Multiblock Preview&r tab."
 				"{@pagebreak}"
@@ -191,7 +195,7 @@
 				"{@pagebreak}"
 				"Steel matters for the rest of the game, so keep the furnace fed."
 				""
-				"A &9Steel Pickaxe&r is also &emining level 3&r. That opens up real Tin, Galena, Redstone and Diamond, and it lasts twice as long as an Iron one."
+				"A &9Steel Pickaxe&r is also &emining level 3&r. That opens up real Tin, Galena and Diamond, and it lasts twice as long as an Iron one."
 			]
 			icon: "gtceu:primitive_blast_furnace"
 			id: "40DE888E6025C646"
@@ -317,17 +321,9 @@
 			id: "7CAD6FF241A827F7"
 			rewards: [
 				{
+					count: 4
 					id: "1A074EA36535C8B0"
-					item: {
-						Count: 1
-						id: "minecraft:enchanted_book"
-						tag: {
-							StoredEnchantments: [{
-								id: "minecraft:silk_touch"
-								lvl: 1s
-							}]
-						}
-					}
+					item: "minecraft:obsidian"
 					type: "item"
 				}
 				{
@@ -1072,11 +1068,16 @@
 			y: -0.375d
 		}
 		{
-			dependencies: ["48AED37B4E20A99A"]
+			dependencies: [
+				"48AED37B4E20A99A"
+				"06541B337D5041B1"
+			]
 			description: [
 				"&4Red Alloy&r is an alloy of Copper and Redstone, prized in the GregTech universe for its conductivity."
 				""
-				"You will need some for &9Electronic Circuits&r."
+				"Every &fPiston&r takes a Red Alloy Plate, and most steam machines take Pistons, so you need this before Steel."
+				""
+				"You will also need some for &9Electronic Circuits&r."
 				""
 				"&l&3Lore:&r&o This material originally comes from RedPower - what a throwback!"
 			]
@@ -1235,9 +1236,9 @@
 			y: 0.75d
 		}
 		{
-			dependencies: ["03DBF1961AE21C76"]
+			dependencies: ["232AC1205FA04869"]
 			description: [
-				"With the creation of this machine, many recipes that once required you to use a hammer can instead be made here!"
+				"It takes a &fPiston&r and an &eAnvil&r. In return, many recipes that once needed a hammer can be made here!"
 				""
 				"It can process &bCobblestone into Gravel&r, and &dGravel into Sand&r - and it's zippy at that to boot."
 				""
@@ -1265,9 +1266,11 @@
 			y: 1.875d
 		}
 		{
-			dependencies: ["03DBF1961AE21C76"]
+			dependencies: ["232AC1205FA04869"]
 			description: [
 				"The &bMacerator&r frees you from the painful process of &egrinding stuff into dust&r with a &3Mortar&r, but at the steep cost of time. Processing a single piece of Iron Ore in this machine will take &ctwenty seconds&r - twice the time it takes to smelt an ingot in a furnace!"
+				""
+				"It takes 2 &fPistons&r and the 2 &cRubies&r from your Redstone trip. You need this machine before the &3Primitive Blast Furnace&r: nothing else makes the Stone Dust for its Concrete."
 				""
 				"The Macerator also marks the advent of &eOre Processing&r, but that's a scary topic that we'll dip our toes into in the next quest."
 				"{@pagebreak}"
@@ -1300,7 +1303,7 @@
 			}]
 			title: "Steam Macerator"
 			x: 1.125d
-			y: 1.875d
+			y: 3.0d
 		}
 		{
 			dependencies: ["48AED37B4E20A99A"]
@@ -1473,7 +1476,7 @@
 			]
 			title: "Steam Grinder"
 			x: 1.125d
-			y: 3.0d
+			y: 4.125d
 		}
 		{
 			dependencies: ["76F61E499780C30B"]
@@ -1542,8 +1545,8 @@
 				}
 			]
 			title: "Steam Oven"
-			x: 2.25d
-			y: 3.0d
+			x: 3.3d
+			y: 1.875d
 		}
 		{
 			dependencies: [
@@ -1601,8 +1604,15 @@
 			y: 1.32d
 		}
 		{
-			dependencies: ["03DBF1961AE21C76"]
-			description: ["The Steam Compressor unlocks some tantalising new recipes that will help you to progress towards Steel."]
+			dependencies: [
+				"03DBF1961AE21C76"
+				"232AC1205FA04869"
+			]
+			description: [
+				"The Steam Compressor unlocks some tantalising new recipes that will help you to progress towards Steel."
+				""
+				"It takes 2 &fPistons&r, the same as the Macerator. It also presses gem dusts into Plates, so Diamond Plates don't have to wait for LV."
+			]
 			id: "07415D6305C3B1D2"
 			rewards: [
 				{
@@ -1777,8 +1787,8 @@
 				type: "item"
 			}]
 			title: "Backpacks"
-			x: 3.3d
-			y: 1.32d
+			x: 4.9d
+			y: 2.9d
 		}
 		{
 			dependencies: ["40DE888E6025C646"]
@@ -1943,8 +1953,8 @@
 				}
 			]
 			title: "Multiblock Tanks"
-			x: 0.33d
-			y: -2.64d
+			x: 0.5d
+			y: -2.85d
 		}
 		{
 			dependencies: [
@@ -1957,7 +1967,7 @@
 				""
 				"Fluid and Item Pipes can be placed inside of Frameboxes, giving your base an &6unparalleled level of beauty&r!"
 				""
-				"All you - dear player - need to do is right-click a frame onto a pipe &7(or a pipe onto a frame)&r, and you're done."
+				"All you - dear player - need to do is right-click a frame onto a pipe &7(or a pipe onto a frame)&r, and you're done. Bronze Frames work as well as Steel ones, so there's no need to wait for the furnace."
 				""
 				"&l&3Lore:&r&o This is a GTCEu-original mechanic."
 			]
@@ -1973,8 +1983,33 @@
 			size: 0.66d
 			subtitle: "Spaghetti has never looked so swanky!"
 			tasks: [{
+				icon: "gtceu:bronze_frame"
 				id: "431894F9877BC900"
-				item: "gtceu:steel_frame"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "gtceu:bronze_frame"
+							}
+							{
+								Count: 1b
+								id: "gtceu:steel_frame"
+							}
+							{
+								Count: 1b
+								id: "gtceu:invar_frame"
+							}
+							{
+								Count: 1b
+								id: "gtceu:aluminium_frame"
+							}
+						]
+					}
+				}
+				title: "Any Bronze, Steel, Invar or Aluminium Frame"
 				type: "item"
 			}]
 			title: "Aesthetic Ultra"
@@ -1984,7 +2019,7 @@
 		{
 			dependencies: ["3B6A9412E6813E0D"]
 			description: [
-				"Iron, Copper and Tin will only get you so far. &4Redstone&r and &bDiamond&r will occasionally be required during the &6Steam Age&r, whereas Nickel, Lead and Silver are also nice to have. All will come in handy &asoon enough&r."
+				"Iron, Copper and Tin will only get you so far. &4Redstone&r goes into every circuit, and the LV Lathe and LV Macerator each take a &bDiamond&r, which your Steel Pickaxe can finally mine. Nickel, Lead and Silver are nice to have, and all of it will come in handy &asoon enough&r."
 				""
 				"&o&8Consult the ore tab if you're struggling to find these materials!&r"
 			]
@@ -2105,7 +2140,7 @@
 				""
 				"{@pagebreak}"
 				"&6&lShopping list&r"
-				"Each Firebricks &lblock&r is &e6 Firebricks&r, &e2 Gypsum Dust&r and a &ebucket of liquid Concrete&r (Calcite, Stone, Quartz Sand and Clay dust around a Water Bucket)."
+				"Each Firebricks &lblock&r is &e6 Firebricks&r, &e2 Gypsum Dust&r and a &ebucket of liquid Concrete&r. The Concrete has its own quest, &aSet in Stone&r."
 				""
 				"The furnace needs 32 of those blocks, plus one for the controller: roughly &c200 Firebricks&r and &c66 Gypsum&r."
 				""
@@ -2158,13 +2193,13 @@
 				}
 			]
 			title: "Fire It Twice"
-			x: -0.05d
-			y: -3.75d
+			x: -1.2d
+			y: -1.9d
 		}
 		{
 			dependencies: ["40DE888E6025C646"]
 			description: [
-				"&9Mining level 3&r. Real &7Tin&r and &7Cassiterite&r veins finally break, along with &7Galena&r, &aGarnierite&r, &cRedstone&r and &bDiamond&r."
+				"&9Mining level 3&r. Real &7Tin&r and &7Cassiterite&r veins finally break, along with &7Galena&r, &aGarnierite&r and &bDiamond&r."
 				""
 				"Go back to every Tin vein you waypointed and swore at. The Mining Hammer clears a 3x3, so it's worth the extra plates if you have a big vein nearby."
 			]
@@ -2256,7 +2291,7 @@
 				""
 				"&eNether Quartz&r goes into comparators, observers and later &dAE2&r. &eGlowstone&r becomes lighting and lens material. &eSoul Sand&r grows Nether Wart, and it's a nice thing to throw under a mob you don't like."
 				""
-				"Vanilla blocks work. Quartz and other ore veins down here are Flint-level."
+				"Vanilla blocks work. Quartz veins down here are Flint-level, and Bronze or Iron handles most of the others."
 			]
 			icon: "minecraft:quartz"
 			id: "01CC2671A4A5ED26"
@@ -2403,15 +2438,15 @@
 				type: "item"
 			}]
 			title: "Seeing Red"
-			x: 4.5d
-			y: 2.4d
+			x: 4.125d
+			y: 1.875d
 		}
 		{
 			dependencies: ["5DD49D500327A0E2"]
 			description: [
 				"Bronze Plates and a Hammer are all that stood between you and the &dTinkers'&r Smeltery."
 				""
-				"It melts ore and casts tool parts, so your Tinkers' pickaxe can move past stone. Grout is Sand, Gravel and Clay by hand, and an LV Mixer gets twice as much out of the same pile later on."
+				"It melts ore and casts tool parts, so your Tinkers' pickaxe can move past stone. By hand, 3 Gravel, 3 Sand, 2 Clay Dust and a Water Bucket make &e4 Grout&r. An LV Mixer later makes the same 4 from one Sand, one Gravel and one Clay Ball."
 				""
 				"It's a side road. GregTech machines still make the plates, rods and wires."
 			]
@@ -2510,39 +2545,134 @@
 			y: -3.6d
 		}
 		{
-			dependencies: ["3B6A9412E6813E0D"]
-			description: [
-				"Two &bDiamond Plates&r, three &9Steel Plates&r, Obsidian, a Book and some red Carpet. Enchanting waits for Steel here because &5Apotheosis&r turns it into something much stronger than vanilla."
-				""
-				"Different bookshelves raise different stats. Hover the table's bars to see what Eterna, Quanta and Arcana actually do before you spend 30 levels on Bane of Arthropods."
+			dependencies: [
+				"48AED37B4E20A99A"
+				"1633D14FFC7E93BA"
 			]
-			id: "78A80C7A5630C840"
-			optional: true
+			description: [
+				"The Alloy Smelter is running, so go and find something to put in it. &cRedstone&r sits deep in the deepslate, below Y -10, and it takes an &6Iron or Bronze Pickaxe&r."
+				""
+				"Bring the &cRubies&r from the same vein home too. The &3Steam Macerator&r wants two of them, and it's a long way down to go twice."
+				""
+				"A Furnace turns Raw Redstone into dust and Raw Ruby into gems."
+			]
+			icon: "gtceu:raw_redstone"
+			id: "06541B337D5041B1"
 			rewards: [
 				{
-					count: 8
-					id: "0DF5FAF1D7CD718D"
-					item: "minecraft:lapis_lazuli"
+					count: 16
+					id: "1F7ED15225ABFDF7"
+					item: "minecraft:torch"
 					type: "item"
 				}
 				{
 					count: 4
-					id: "31D299EB1DA64362"
+					id: "0F94B586243918AC"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 0.75d
+			subtitle: "Flint need not apply"
+			tasks: [
+				{
+					count: 16L
+					id: "1FAC595900C875DD"
+					item: "gtceu:raw_redstone"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "25E42E1316C6AEF6"
+					item: "gtceu:raw_ruby"
+					type: "item"
+				}
+			]
+			title: "Deep Red"
+			x: 3.1875d
+			y: 0.75d
+		}
+		{
+			dependencies: ["54AF8696674766B4"]
+			description: [
+				"This is the part that stands between you and Steel. The &3Steam Compressor&r and the &3Steam Macerator&r take &e2 Pistons&r each, and the &3Steam Forge Hammer&r takes one."
+				""
+				"A Piston is 3 Planks, 2 small Iron Gears, a Fence, 2 Cobblestone and a &4Red Alloy Plate&r. There's no version without the Red Alloy, so keep some Redstone back."
+			]
+			id: "232AC1205FA04869"
+			rewards: [
+				{
+					count: 4
+					id: "6EE8EE028DDB040A"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "36ABCA5E968625AA"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 0.75d
+			subtitle: "Every steam machine wants one"
+			tasks: [{
+				count: 4L
+				id: "235B93E8C023339A"
+				item: "minecraft:piston"
+				type: "item"
+			}]
+			title: "Push Comes to Shove"
+			x: 1.125d
+			y: 1.875d
+		}
+		{
+			dependencies: ["1C50A758A1DE25CB"]
+			description: [
+				"Every Firebricks &lblock&r takes a bucket of &7liquid Concrete&r. That's 32 for the furnace and one more for its controller."
+				""
+				"One bucket is &e2 Calcite&r, &e1 Stone&r, &e1 Quartz Sand&r and &e1 Clay&r Dust, plus an empty Bucket and a Water Bucket. The Stone Dust is why you built the &3Steam Macerator&r: nothing else makes it. Feed it Cobblestone and walk away."
+				""
+				"You get the Buckets back, so a handful is enough to keep going round."
+			]
+			hide_dependency_lines: true
+			id: "52334B913ECB6296"
+			rewards: [
+				{
+					count: 8
+					id: "1AFDB5171B5B3DE7"
+					item: "gtceu:raw_calcite"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "48E6442A0A6EE310"
 					item: "kubejs:mgt_coin"
 					type: "item"
 				}
 			]
 			shape: "rsquare"
 			size: 0.66d
-			subtitle: "Level 30 is just the start"
-			tasks: [{
-				id: "7476160BE7B19481"
-				item: "minecraft:enchanting_table"
-				type: "item"
-			}]
-			title: "Reading Is Power"
-			x: 5.5d
-			y: -3.6d
+			subtitle: "Mixed by hand, thirty-three times"
+			tasks: [
+				{
+					count: 16L
+					id: "0C1CA386102B4B32"
+					item: "gtceu:stone_dust"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "4DCCF16CAC0D35EA"
+					item: "gtceu:concrete_bucket"
+					type: "item"
+				}
+			]
+			title: "Set in Stone"
+			x: -2.4d
+			y: -2.1065d
 		}
 	]
 	subtitle: ["Harness the power of Steam and learn the basics"]

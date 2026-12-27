@@ -1985,6 +1985,8 @@
 				""
 				"Give yourself a headstart and get on producing Glue. You can use it to make &6cheaper Resistors&r, as well as &6cheaper Circuit Boards&r in the &3Assembling Machine&r (and it is especially useful &oin the near future&r)."
 				""
+				"It also binds &aBooks&r, so this is where enchanting opens up."
+				""
 				"&eNote:&r Submit a fluid by having it stored in a &lbucket&r in your inventory. Sorry - it's an FTB Quests quirk."
 			]
 			icon: "gtceu:glue_bucket"
@@ -3842,6 +3844,43 @@
 			title: "The Blast Furnace Shopping List"
 			x: 7.9d
 			y: 5.7d
+		}
+		{
+			dependencies: ["0EAC071414AEC07E"]
+			description: [
+				"Two &bDiamond Plates&r, three &9Steel Plates&r, Obsidian, some red Carpet and a &aBook&r. The Book is what you were waiting for: it's bound with &aGlue&r, so enchanting starts in LV. &5Apotheosis&r makes it much stronger than vanilla, so the wait is fair."
+				""
+				"By hand, one Book uses a whole Glue Bucket. The &3Assembling Machine&r does it with 3 Paper, a Leather and only 20 mB of Glue, and you'll want that for the bookshelves."
+				""
+				"Different bookshelves raise different stats. Hover the table's bars to see what Eterna, Quanta and Arcana actually do before you spend 30 levels on Bane of Arthropods."
+			]
+			id: "78A80C7A5630C840"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "0DF5FAF1D7CD718D"
+					item: "minecraft:lapis_lazuli"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "31D299EB1DA64362"
+					item: "kubejs:mgt_coin"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 0.66d
+			subtitle: "Level 30 is just the start"
+			tasks: [{
+				id: "7476160BE7B19481"
+				item: "minecraft:enchanting_table"
+				type: "item"
+			}]
+			title: "Reading Is Power"
+			x: 0.0d
+			y: 10.125d
 		}
 	]
 	subtitle: ["Tame electricity and make your first machines"]
