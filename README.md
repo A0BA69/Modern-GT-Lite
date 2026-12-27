@@ -13,9 +13,9 @@ Pam's HarvestCraft 2, Apotheosis) woven into GregTech's voltage tiers instead of
 
 ## Playing
 
-> **Early access:** 1.3.0 is the first public version. Back up your world, and expect rough edges past the Steam Age.
+> **Early access:** 1.3.1 is the first public pre-release version. Back up your world, and expect rough edges past the Steam Age.
 
-1. Download the newest `Modern-GT-Lite-1.3.0.zip` from the [Releases page](../../releases). Don't unzip it.
+1. Download the newest `Modern-GT-Lite-1.3.1.zip` from the [Releases page](../../releases). Don't unzip it.
 2. In [Prism Launcher](https://prismlauncher.org/), choose **Add Instance**, then **Import**, and pick the zip.
 3. If Prism lists mods it isn't allowed to download for you, open each link, download the file, and let Prism pick it up from your Downloads folder.
 4. Right-click the instance and choose **Edit**, then **Settings**. Set the maximum memory to **8192 MB** and use **Java 17**.
