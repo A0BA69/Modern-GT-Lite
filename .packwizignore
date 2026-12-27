@@ -6,3 +6,5 @@ docs/
 config/ftbquests/QUEST_CHANGES.md
 kubejs/server_scripts/zz_gtnh/dev_reload.js
 .nojekyll
+index.html
+site/

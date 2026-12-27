@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modern GT Lite</title>
+<meta name="description" content="A GregTech New Horizons-inspired modpack for Minecraft 1.20.1, built around GregTech CEu Modern.">
+<link rel="icon" href="site/favicon.png">
+<style>
+  :root {
+    --bg: #14161a; --panel: #1d2026; --line: #2c3038; --text: #e6e2d8; --muted: #a39d90;
+    --bronze: #c98a3f; --bronze-hi: #e8a95a; --steel: #8fa3b5;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  a { color: var(--bronze-hi); }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+
+  header.hero { position: relative; min-height: min(78vh, 720px); display: flex; align-items: center; text-align: center;
+    background: linear-gradient(180deg, rgba(20,22,26,.35) 0%, rgba(20,22,26,.75) 60%, var(--bg) 100%), url("site/hero.jpg") center/cover no-repeat; }
+  .hero .wrap { width: 100%; }
+  .hero img.logo { width: min(560px, 90%); height: auto; image-rendering: pixelated; filter: drop-shadow(0 4px 18px rgba(0,0,0,.6)); }
+  .hero p.tag { font-size: 1.2rem; max-width: 640px; margin: 18px auto 28px; text-shadow: 0 2px 8px rgba(0,0,0,.8); }
+  .btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+  .btn { display: inline-block; padding: 12px 22px; border-radius: 6px; font-weight: 600; text-decoration: none; border: 1px solid var(--bronze); }
+  .btn.primary { background: var(--bronze); color: #1a1208; }
+  .btn.primary:hover { background: var(--bronze-hi); }
+  .btn.ghost { color: var(--text); background: rgba(20,22,26,.6); }
+  .btn.ghost:hover { border-color: var(--bronze-hi); }
+  .note { font-size: .9rem; color: var(--muted); margin-top: 14px; }
+
+  section { padding: 56px 0; border-top: 1px solid var(--line); }
+  h2 { font-size: 1.6rem; margin: 0 0 8px; }
+  h2 + p.lead { color: var(--muted); margin: 0 0 28px; max-width: 720px; }
+
+  .ladder { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 28px; }
+  .ladder span { padding: 6px 12px; border-radius: 4px; background: var(--panel); border: 1px solid var(--line); font-weight: 600; font-size: .95rem; }
+  .ladder span.early { border-color: var(--bronze); color: var(--bronze-hi); }
+  .ladder i { color: var(--muted); font-style: normal; }
+
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 20px; }
+  .card h3 { margin: 0 0 6px; font-size: 1.05rem; color: var(--bronze-hi); }
+  .card p { margin: 0; color: var(--muted); font-size: .95rem; }
+
+  ol.steps { padding-left: 22px; max-width: 760px; }
+  ol.steps li { margin-bottom: 10px; }
+  code { background: #0f1114; border: 1px solid var(--line); border-radius: 4px; padding: 1px 6px; font-size: .9em; word-break: break-all; }
+  .callout { background: var(--panel); border-left: 3px solid var(--bronze); padding: 14px 18px; border-radius: 4px; max-width: 760px; color: var(--muted); }
+
+  .links { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+  .links a { display: block; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; text-decoration: none; color: var(--text); }
+  .links a:hover { border-color: var(--bronze); }
+  .links a small { display: block; color: var(--muted); }
+
+  footer { padding: 32px 0 48px; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <img class="logo" src="site/logo.png" alt="Modern GT Lite">
+    <p class="tag">A GregTech New Horizons-inspired modpack for Minecraft 1.20.1, built around GregTech CEu Modern. Flint first, steam second, and every other mod earns its place in GregTech's voltage tiers.</p>
+    <div class="btns">
+      <a class="btn primary" href="https://github.com/A0BA69/Modern-GT-Lite/releases">Download</a>
+      <a class="btn ghost" href="#install">How to install</a>
+      <a class="btn ghost" href="https://github.com/A0BA69/Modern-GT-Lite">Source on GitHub</a>
+    </div>
+    <p class="note">Minecraft 1.20.1 · Forge 47.4.10 · Early access: back up your worlds</p>
+  </div>
+</header>
+
+<main>
+<section id="about">
+  <div class="wrap">
+    <h2>The road from flint to fusion</h2>
+    <p class="lead">GTNH-style progression on a modern Minecraft version. Each age has to be earned, and nothing from another mod lets you skip one.</p>
+    <div class="ladder">
+      <span class="early">Stone Age</span><i>›</i><span class="early">Steam Age</span><i>›</i><span>LV</span><i>›</i><span>MV</span><i>›</i><span>HV</span><i>›</i><span>EV</span><i>›</i><span>IV</span><i>›</i><span>LuV</span><i>›</i><span>ZPM</span><i>›</i><span>UV</span>
+    </div>
+    <div class="cards">
+      <div class="card"><h3>A real stone age</h3><p>No wooden tools, no flint from gravel by luck. Craft flint, make your first GT tools, and work up to bronze before steam.</p></div>
+      <div class="card"><h3>Ores that need the right pickaxe</h3><p>Mining levels follow GTNH: flint, bronze, steel and beyond. Every ore vein quest tells you which pickaxe you need.</p></div>
+      <div class="card"><h3>GTNH recipes</h3><p>Vanilla crafting is ported from GTNH, and newer blocks get GTNH-style recipes made from GT parts, screws and tools.</p></div>
+      <div class="card"><h3>A full quest book</h3><p>Hundreds of quests from the Stone Age to UV, with milestones for each tier and rewards that never hand you the next step.</p></div>
+      <div class="card"><h3>Other mods, gated</h3><p>Applied Energistics 2, Tinkers' Construct, Pam's HarvestCraft 2 and Apotheosis are fitted into GT's tiers instead of skipping them.</p></div>
+      <div class="card"><h3>Coins and crates</h3><p>Quests pay MGT Coins and tier crates, with a coin shop for the basics you're tired of crafting.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="install">
+  <div class="wrap">
+    <h2>Install</h2>
+    <p class="lead">Prism Launcher is recommended. The CurseForge app and other launchers that import CurseForge zips work too.</p>
+    <ol class="steps">
+      <li>Download the newest <code>Modern-GT-Lite-&lt;version&gt;.zip</code> from the <a href="https://github.com/A0BA69/Modern-GT-Lite/releases">Releases page</a>. Don't unzip it.</li>
+      <li>In <a href="https://prismlauncher.org/">Prism Launcher</a>, choose <b>Add Instance</b>, then <b>Import</b>, and pick the zip.</li>
+      <li>If Prism lists mods it isn't allowed to download for you, open each link, download the file, and let Prism pick it up from your Downloads folder.</li>
+      <li>Right-click the instance, choose <b>Edit</b>, then <b>Settings</b>. Set the maximum memory to <b>8192 MB</b> and use <b>Java 17</b>.</li>
+      <li>Launch and start a new world.</li>
+    </ol>
+    <div class="callout"><b>Updating:</b> back up your world, then read the release notes. A new major version (2.0, 3.0, ...) needs a new world.</div>
+  </div>
+</section>
+
+<section id="links">
+  <div class="wrap">
+    <h2>Links</h2>
+    <p class="lead">Found a bug or a soft lock? Please report it with your pack version, plus <code>latest.log</code> if the game crashed.</p>
+    <div class="links">
+      <a href="https://github.com/A0BA69/Modern-GT-Lite/releases">Releases<small>Downloads and changelogs</small></a>
+      <a href="https://github.com/A0BA69/Modern-GT-Lite/issues/new/choose">Report a bug<small>Bug reports and suggestions</small></a>
+      <a href="https://github.com/A0BA69/Modern-GT-Lite/issues">Known issues<small>Check here first</small></a>
+      <a href="https://gregtechceu.github.io/GregTech-Modern/1.20.1/">GregTech wiki<small>Machines, multiblocks and power</small></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    Modern GT Lite is built on the <a href="https://github.com/GregTechCEu/GregTech-Modern-Community-Pack">GregTech Community Pack</a> (LGPL 2.1) and <a href="https://github.com/GregTechCEu/GregTech-Modern">GregTech CEu Modern</a>, and inspired by GregTech: New Horizons. Not affiliated with Mojang or Microsoft.
+  </div>
+</footer>
+
+</body>
+</html>
