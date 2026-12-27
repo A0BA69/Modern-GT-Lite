@@ -74,28 +74,59 @@ ServerEvents.recipes(event => {
 //   level 1 -> no tag (any pickaxe; wooden pickaxes can't be crafted)
 //   level 2 -> Copper tier (bronze pickaxe, vanilla iron)
 //   level 3 -> Iron tier   (steel pickaxe)
-//   level 4 -> Iron tier too (softened, see below)
+//   level 4 -> Diamond tier (GT ultimet, tungstensteel, tungsten carbide, HSS-E, netherite)
+// Redstone is level 4 in GTNH but level 2 here: Pistons need Red Alloy, the Steam Macerator needs
+// Pistons, and the PBF needs Stone Dust from the Macerator, so Redstone has to come before Steel.
+// Diamond and Emerald are level 4 in GTNH but level 3 here: the LV and MV Macerators need Diamonds and
+// MV Emitters and Sensors need Emeralds, long before any level 4 pickaxe exists.
 const oresStone = /^gtceu:(.+_)?(almandine|apatite|asbestos|basaltic_mineral_sand|bauxite|bornite|calcite|cassiterite_sand|certus_quartz|chalcocite|chalcopyrite|chromite|cinnabar|coal|cobaltite|cooperite|copper|diatomite|electrotine|garnet_sand|goethite|granitic_mineral_sand|grossular|gypsum|lapis|lazurite|lead|malachite|mica|monazite|nether_quartz|oilsands|pyrite|quartzite|realgar|rock_salt|salt|saltpeter|soapstone|sodalite|sphalerite|trona)_ore$/
-const oresIron = /^gtceu:(.+_)?(aluminium|alunite|barite|bastnasite|bentonite|beryllium|fullers_earth|glauconite_sand|gold|graphite|green_sapphire|hematite|iron|kyanite|lepidolite|lithium|magnesite|magnetite|molybdenite|molybdenum|neodymium|nickel|olivine|opal|pentlandite|pollucite|powellite|pyrolusite|pyrope|red_garnet|ruby|sapphire|silver|spessartine|spodumene|stibnite|sulfur|talc|tetrahedrite|thorium|tricalcium_phosphate|vanadium_magnetite|yellow_garnet|yellow_limonite|zeolite)_ore$/
-const oresSteel = /^gtceu:(.+_)?(amethyst|blue_topaz|cassiterite|cobalt|galena|garnierite|ilmenite|pitchblende|plutonium|scheelite|tantalite|tin|topaz|tungstate|uraninite|wulfenite)_ore$/
-const oresDiamond = /^gtceu:(.+_)?(diamond|emerald|naquadah|palladium|platinum|redstone)_ore$/
+const oresIron = /^gtceu:(.+_)?(aluminium|alunite|barite|bastnasite|bentonite|beryllium|fullers_earth|glauconite_sand|gold|graphite|green_sapphire|hematite|iron|kyanite|lepidolite|lithium|magnesite|magnetite|molybdenite|molybdenum|neodymium|nickel|olivine|opal|pentlandite|pollucite|powellite|pyrolusite|pyrope|red_garnet|redstone|ruby|sapphire|silver|spessartine|spodumene|stibnite|sulfur|talc|tetrahedrite|thorium|tricalcium_phosphate|vanadium_magnetite|yellow_garnet|yellow_limonite|zeolite)_ore$/
+const oresSteel = /^gtceu:(.+_)?(amethyst|blue_topaz|cassiterite|cobalt|diamond|emerald|galena|garnierite|ilmenite|pitchblende|plutonium|scheelite|tantalite|tin|topaz|tungstate|uraninite|wulfenite)_ore$/
+const oresDiamond = /^gtceu:(.+_)?(naquadah|palladium|platinum)_ore$/
 
 ServerEvents.tags('block', event => {
-    const tiers = ['wood', 'gold', 'stone', 'copper', 'iron', 'diamond', 'netherite']
-    const needs = []
-    ;['minecraft', 'forge', 'tic3nh'].forEach(ns => tiers.forEach(t => needs.push(`${ns}:needs_${t}_tool`)))
-    ;[oresStone, oresIron, oresSteel, oresDiamond].forEach(ores => needs.forEach(tag => event.remove(tag, ores)))
-    // TiC:NH adds whole ore tags (e.g. #forge:ores/goethite) to its needs_* tags, and removing
-    // block ids doesn't touch those nested tags. So also remove the #forge:ores/<material>
-    // entries for every GT ore material we set a level for.
+    // One source of truth for ore mining levels.
+    // 1. Ask Forge for every registered tool tier (vanilla, Forge, TiC:NH, anything else) and
+    //    collect each tier's "needs_*_tool" tag, so a tier we didn't know about (like
+    //    tic3nh:needs_tin_tool) can't sneak back in.
+    // 2. Strip all of those tags from every GT ore, both the block ids and the nested
+    //    #forge:ores/<material> entries other mods use.
+    // 3. Re-add exactly one tag per GTNH level, picking the tier the same way GT does for its
+    //    own tools: the LAST tier in Forge's sorted list with that level number.
+    const tierTags = []
+    const tagForLevel = {}
+    try {
+        const TierSortingRegistry = Java.loadClass('net.minecraftforge.common.TierSortingRegistry')
+        TierSortingRegistry.getSortedTiers().forEach(tier => {
+            const tag = tier.getTag()
+            if (tag == null) return
+            const id = String(tag.location())
+            tierTags.push(id)
+            tagForLevel[tier.getLevel()] = id
+        })
+    } catch (e) {
+        console.warn(`[ore levels] couldn't read tool tiers, using the fallback list: ${e}`)
+    }
+    // Fallback / extra safety: the names we know about
+    ;['minecraft', 'forge', 'tic3nh'].forEach(ns =>
+        ['wood', 'gold', 'stone', 'flint', 'copper', 'tin', 'bronze', 'iron', 'steel', 'diamond', 'netherite']
+            .forEach(t => { const id = `${ns}:needs_${t}_tool`; if (!tierTags.includes(id)) tierTags.push(id) }))
+    if (!tagForLevel[2]) tagForLevel[2] = 'tic3nh:needs_copper_tool'
+    if (!tagForLevel[3]) tagForLevel[3] = 'minecraft:needs_iron_tool'
+    if (!tagForLevel[4]) tagForLevel[4] = 'minecraft:needs_diamond_tool'
+
+    const groups = [oresStone, oresIron, oresSteel, oresDiamond]
     const materialsOf = re => re.source.split('(.+_)?(')[1].split(')_ore$')[0].split('|')
-    const allMaterials = [oresStone, oresIron, oresSteel, oresDiamond].map(materialsOf).reduce((a, b) => a.concat(b), [])
-    needs.forEach(tag => allMaterials.forEach(m => event.remove(tag, `#forge:ores/${m}`)))
-    event.add('tic3nh:needs_copper_tool', oresIron)
-    event.add('tic3nh:needs_iron_tool', oresSteel)
-    event.add('minecraft:needs_iron_tool', oresSteel)
-    // GTNH level 4 is softened to the Iron tier: in GTCEu both the steel and diamond
-    // pickaxes are harvest level 3 (= Iron tier here), and redstone is needed at LV.
-    event.add('tic3nh:needs_iron_tool', oresDiamond)
-    event.add('minecraft:needs_iron_tool', oresDiamond)
+    const allMaterials = groups.map(materialsOf).reduce((a, b) => a.concat(b), [])
+    tierTags.forEach(tag => {
+        groups.forEach(ores => event.remove(tag, ores))
+        allMaterials.forEach(m => event.remove(tag, `#forge:ores/${m}`))
+    })
+
+    // GT tool levels: flint 1, bronze 2, steel and diamond 3, tungstensteel 4
+    event.add(tagForLevel[2], oresIron)
+    event.add(tagForLevel[3], oresSteel)
+    event.add(tagForLevel[4], oresDiamond)
+    console.info(`[ore levels] tier tags stripped: ${tierTags.join(', ')}`)
+    console.info(`[ore levels] level 2 -> ${tagForLevel[2]}, 3 -> ${tagForLevel[3]}, 4 -> ${tagForLevel[4]}`)
 })

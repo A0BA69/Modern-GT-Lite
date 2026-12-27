@@ -12,19 +12,19 @@
       "requiredTier": "wood"
     },
     {
-      "target": "gtceu:(.+_)?(aluminium|alunite|barite|bastnasite|bentonite|beryllium|fullers_earth|glauconite_sand|gold|graphite|green_sapphire|hematite|iron|kyanite|lepidolite|lithium|magnesite|magnetite|molybdenite|molybdenum|neodymium|nickel|olivine|opal|pentlandite|pollucite|powellite|pyrolusite|pyrope|red_garnet|ruby|sapphire|silver|spessartine|spodumene|stibnite|sulfur|talc|tetrahedrite|thorium|tricalcium_phosphate|vanadium_magnetite|yellow_garnet|yellow_limonite|zeolite)_ore",
+      "target": "gtceu:(.+_)?(aluminium|alunite|barite|bastnasite|bentonite|beryllium|fullers_earth|glauconite_sand|gold|graphite|green_sapphire|hematite|iron|kyanite|lepidolite|lithium|magnesite|magnetite|molybdenite|molybdenum|neodymium|nickel|olivine|opal|pentlandite|pollucite|powellite|pyrolusite|pyrope|red_garnet|redstone|ruby|sapphire|silver|spessartine|spodumene|stibnite|sulfur|talc|tetrahedrite|thorium|tricalcium_phosphate|vanadium_magnetite|yellow_garnet|yellow_limonite|zeolite)_ore",
       "type": "regex",
       "requiredTier": "iron"
     },
     {
-      "target": "gtceu:(.+_)?(amethyst|blue_topaz|cassiterite|cobalt|galena|garnierite|ilmenite|pitchblende|plutonium|scheelite|tantalite|tin|topaz|tungstate|uraninite|wulfenite)_ore",
+      "target": "gtceu:(.+_)?(amethyst|blue_topaz|cassiterite|cobalt|diamond|emerald|galena|garnierite|ilmenite|pitchblende|plutonium|scheelite|tantalite|tin|topaz|tungstate|uraninite|wulfenite)_ore",
       "type": "regex",
       "requiredTier": "diamond"
     },
     {
-      "target": "gtceu:(.+_)?(diamond|emerald|naquadah|palladium|platinum|redstone)_ore",
+      "target": "gtceu:(.+_)?(naquadah|palladium|platinum)_ore",
       "type": "regex",
-      "requiredTier": "diamond"
+      "requiredTier": "netherite"
     }
   ]
 }
