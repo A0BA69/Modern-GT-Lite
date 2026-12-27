@@ -66,7 +66,7 @@ hash = "a474ea7af5a5f1e5b18ebf6838cf75db9fbad4227460e4572f2bfd9838d276d9"
 
 [[files]]
 file = "config/fancymenu/customization/title_screen_layout.txt"
-hash = "bc742b28a84dce428014ebb8a5ab854f393c8843c1e214d6ba5a20a3440945b5"
+hash = "82cbe77d7992950ea3b85f9e81c5c29e26e3d76db01900230907feef961efe89"
 
 [[files]]
 file = "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget"
@@ -555,10 +555,6 @@ hash = "9e5046ac0b9f6d27945b689657835bff24310aec7b11f7461c972b514d0e0658"
 [[files]]
 file = "defaultconfigs/sophisticatedbackpacks-server.toml"
 hash = "16064257078b72734d0d52c8c85333f06d9f017bbaf6646c366f3803a510962d"
-
-[[files]]
-file = "et --soft d9ed668"
-hash = "3147f2660e0957ec513fba591a6c2a2ec2d03be367d3519d7ae2a3a596697dd0"
 
 [[files]]
 file = "kubejs/assets/emi/category/properties/categories.json"

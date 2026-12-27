@@ -240,3 +240,15 @@ Name puns (Rhaggy, Sulfium Persodate, Assengers/Avemble) and modder names were l
   GregTech Community Pack (LGPL-2.1) and the GTCEu team.
 - "More mods?" -> "What's in this pack?": describes the included mods and their gating; nothing about adding mods.
 - "What Else Can I Play?": new intro, added GT: New Horizons and the GregTech Community Pack.
+
+## Redstone before Steel (2026-12-25)
+Text only, no IDs, tasks or rewards changed.
+- `stone_age`: Redstone moved to the level 2 ore list; the first Iron/Bronze Pickaxe quest names it.
+- `steam_age`: Red Alloy explains that Pistons need it before Steel. Steam Macerator lists 2 Pistons and 2 Rubies
+  and says it comes before the PBF. PBF and Fire It Twice say Stone Dust only comes from a Macerator.
+  Both Steel Pickaxe texts no longer list Redstone.
+
+## Mining level 4 (2026-12-26)
+Text only, no IDs, tasks or rewards changed.
+- `stone_age`, `pack_guide`: added level 4 (Ultimet, Tungstensteel, Netherite) for Platinum, Palladium and Naquadah.
+- `ore_generation` (Naquadah, Sheldonite) and `ev__extreme_voltage` (Platinum) mention the level 4 pickaxe.
