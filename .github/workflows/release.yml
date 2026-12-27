@@ -1,0 +1,63 @@
+# Builds the pack and publishes a GitHub pre-release when you push a version tag.
+#   git tag v1.3.1
+#   git push origin v1.3.1
+# The tag must match `version` in pack.toml, or the job stops before publishing.
+# Release notes come from docs/CHANGELOG_<version>.md when that file exists.
+name: release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write   # needed to create the release and upload the zip
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Setup Go
+        uses: actions/setup-go@v5
+        with:
+          go-version: 'stable'
+
+      - name: Install packwiz
+        run: go install github.com/packwiz/packwiz@latest
+
+      - name: Check the tag matches pack.toml
+        id: version
+        run: |
+          TAG="${GITHUB_REF_NAME#v}"
+          PACK=$(grep -m1 '^version' pack.toml | cut -d '"' -f2)
+          if [ "$TAG" != "$PACK" ]; then
+            echo "::error::Tag v$TAG doesn't match pack.toml version $PACK. Bump pack.toml, commit, and tag again."
+            exit 1
+          fi
+          echo "version=$PACK" >> "$GITHUB_OUTPUT"
+
+      - name: Export the CurseForge zip
+        run: |
+          packwiz curseforge export -o "Modern-GT-Lite-${{ steps.version.outputs.version }}.zip"
+
+      - name: Pick release notes
+        id: notes
+        run: |
+          FILE="docs/CHANGELOG_${{ steps.version.outputs.version }}.md"
+          if [ -f "$FILE" ]; then
+            echo "file=$FILE" >> "$GITHUB_OUTPUT"
+          else
+            echo "No $FILE found, release notes will be empty." >&2
+            echo "Modern GT Lite ${{ steps.version.outputs.version }}" > notes.md
+            echo "file=notes.md" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Publish pre-release
+        uses: softprops/action-gh-release@v2
+        with:
+          name: Modern GT Lite ${{ steps.version.outputs.version }}
+          body_path: ${{ steps.notes.outputs.file }}
+          prerelease: true
+          files: Modern-GT-Lite-${{ steps.version.outputs.version }}.zip
