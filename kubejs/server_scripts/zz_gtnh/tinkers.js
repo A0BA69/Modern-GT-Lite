@@ -33,8 +33,16 @@ ServerEvents.recipes(event => {
         C: '#gtceu:circuits/lv'
     }).id('kubejs:foundry_controller')
 
-    // --- Grout: keep hand recipe, add a better LV mixer recipe -----------
-    // Soft gate: nothing is blocked, the GT route just yields more.
+    // --- Grout: GTNH hand recipe (3 gravel, 3 sand, 2 clay dust, water -> 4)
+    event.remove({ output: 'tconstruct:grout', type: 'minecraft:crafting_shaped' })
+    event.remove({ output: 'tconstruct:grout', type: 'minecraft:crafting_shapeless' })
+    event.shaped('4x tconstruct:grout', ['GGG', 'CWC', 'SSS'], {
+        G: 'minecraft:gravel',
+        C: '#forge:dusts/clay',
+        W: 'minecraft:water_bucket',
+        S: '#forge:sand'
+    }).id('kubejs:grout_by_hand')
+    // LV mixer route stays for bulk.
     event.recipes.gtceu.mixer('kubejs:grout_mixer')
         .itemInputs('#forge:sand', 'minecraft:gravel', 'minecraft:clay_ball')
         .inputFluids('minecraft:water 250')

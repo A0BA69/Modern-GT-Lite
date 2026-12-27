@@ -66,6 +66,19 @@ ServerEvents.recipes(event => {
     // Dough smelting and Pam's bakeware + dough are kept.
     event.remove({ id: 'minecraft:bread' })
     event.remove({ output: 'minecraft:bread', input: '#forge:grain' })
+
+    // ---------- Steam Macerator (LP): Ruby instead of Diamond (soft lock fix) ----------
+    // The PBF needs Stone Dust, and only a Macerator makes that. GT's recipe takes 2 Diamonds, but
+    // Diamond Ore needs a Steel Pickaxe. Ruby is a level 2 ore in the same vein as Redstone.
+    event.remove({ id: 'gtceu:shaped/steam_macerator_bronze' })
+    event.shaped('gtceu:lp_steam_macerator', ['RXR', 'XMX', 'PXP'], {
+        R: '#forge:gems/ruby',
+        X: 'gtceu:bronze_small_fluid_pipe',
+        M: 'gtceu:bronze_machine_casing',
+        P: '#forge:pistons',
+    }).id('kubejs:lp_steam_macerator')
+    // GT's recycling recipe would still give back Diamond Dust from the old recipe.
+    event.remove({ id: 'gtceu:macerator/macerate_lp_steam_macerator' })
 })
 
 // ---------- Pam's fruit: drop when the leaf above is broken ----------
@@ -78,4 +91,25 @@ BlockEvents.broken(event => {
     if (below.id.startsWith('pamhc2trees:pam')) {
         event.level.destroyBlock(below.pos, true)
     }
+})
+
+// ---------- GTNH cross-check (CHANGES.md row 40) ----------
+ServerEvents.recipes(event => {
+    // Torches: GTNH keeps coal 3, charcoal 2, lignite 1, coke 5 (zz_gtnh_vanilla.js),
+    // resin 2 (above), sulfur 2 and phosphorus 6 (GTCEu). Remove the extras.
+    ;['minecraft:torch',
+      'gtceu:shaped/torch_coal_dust', 'gtceu:shaped/torch_charcoal_dust',
+      'gtceu:shaped/torch_coke', 'gtceu:shaped/torch_coke_dust'
+    ].forEach(id => event.remove({ id: id }))
+
+    // Book: GTNH needs glue (string, paper, leather + glue bucket), so books come with LV.
+    event.remove({ output: 'minecraft:book', type: 'minecraft:crafting_shaped' })
+    event.remove({ output: 'minecraft:book', type: 'minecraft:crafting_shapeless' })
+    event.shaped('minecraft:book', ['SPL', 'SPG', 'SPL'], {
+        S: '#forge:string',
+        P: 'minecraft:paper',
+        L: 'minecraft:leather',
+        G: 'gtceu:glue_bucket'
+    }).id('kubejs:book_glue')
+    // ULV assembler book (3 paper, leather, 20 mB glue) is GTCEu's own book_from_leather.
 })

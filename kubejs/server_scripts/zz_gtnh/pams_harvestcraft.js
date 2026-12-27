@@ -2,7 +2,7 @@
 // PAM'S HARVESTCRAFT 2
 // GTNH-style kitchen: the cooking tools need GT metal parts and a
 // hammer, so food variety (and Spice of Life bonuses) follow progress.
-// Metal tools need iron plates; the juicer needs steel.
+// Recipes follow GTNH: iron parts + bucket + hammer/file; bakeware and juicer are stainless (HV).
 // [verify every pamhc2foodcore:*item ID with /kubejs hand]
 // ===================================================================
 
@@ -12,50 +12,38 @@ ServerEvents.recipes(event => {
 
     // --- Cooking tools ---------------------------------------------------
 
-    event.remove({ output: `${pam}:potitem` })
-    event.shaped(`${pam}:potitem`, ['P P', 'PHP', 'PPP'], {
-        P: '#forge:plates/iron',
-        H: '#kubejs:hammers'
-    }).id('kubejs:pam/pot')
+    // GTNH recipes (NHCore ScriptHarvestcraft). Each comes in two mirror
+    // versions with hammer and file swapped, like GTNH.
+    const H = '#kubejs:hammers', F = '#forge:tools/files'
+    const IP = '#forge:plates/iron', IS = '#forge:screws/iron', IR = '#forge:rings/iron'
+    const IRod = '#forge:rods/iron', W = '#forge:rods/wooden', B = 'minecraft:bucket'
+    const SP = '#forge:plates/stainless_steel', SB = '#forge:bolts/stainless_steel'
+    const both = (out, name, rows, keys) => {
+        event.remove({ output: out })
+        event.shaped(out, rows, keys).id(`kubejs:pam/${name}`)
+        const swapped = rows.map(r => r.replace(/H/g, '#').replace(/F/g, 'H').replace(/#/g, 'F'))
+        event.shaped(out, swapped, keys).id(`kubejs:pam/${name}_mirror`)
+    }
 
-    event.remove({ output: `${pam}:skilletitem` })
-    event.shaped(`${pam}:skilletitem`, ['PP ', 'PPH', '  S'], {
-        P: '#forge:plates/iron',
-        H: '#kubejs:hammers',
-        S: '#kubejs:sticks'
-    }).id('kubejs:pam/skillet')
+    both(`${pam}:potitem`, 'pot', ['HPF', 'RBR', 'SPS'], { H: H, F: F, P: IP, R: IR, B: B, S: IS })
+    both(`${pam}:skilletitem`, 'skillet', ['WIH', 'IBP', 'WFP'], { H: H, F: F, W: W, I: IRod, B: B, P: IP })
+    both(`${pam}:saucepanitem`, 'saucepan', ['WFS', 'IBP', 'WHP'], { H: H, F: F, W: W, S: IS, I: IRod, B: B, P: IP })
+    both(`${pam}:mixingbowlitem`, 'mixing_bowl', ['SHS', 'PBP', 'SFS'], { H: H, F: F, S: IS, P: IP, B: B })
 
-    event.remove({ output: `${pam}:saucepanitem` })
-    event.shaped(`${pam}:saucepanitem`, ['P  ', 'PH ', '  S'], {
-        P: '#forge:plates/iron',
-        H: '#kubejs:hammers',
-        S: '#kubejs:sticks'
-    }).id('kubejs:pam/saucepan')
-
+    // Bakeware and juicer: stainless steel (HV), as in GTNH.
     event.remove({ output: `${pam}:bakewareitem` })
-    event.shaped(`${pam}:bakewareitem`, ['PHP', 'PPP'], {
-        P: '#forge:plates/iron',
-        H: '#kubejs:hammers'
-    }).id('kubejs:pam/bakeware')
-
+    event.shaped(`${pam}:bakewareitem`, ['P P', 'PHP', 'BPB'], { P: SP, H: H, B: SB })
+        .id('kubejs:pam/bakeware')
+    // GTNH uses a stainless drill head; GTCEu Modern has no tool heads, so a stainless gear stands in.
     event.remove({ output: `${pam}:juiceritem` })
-    event.shaped(`${pam}:juiceritem`, [' R ', 'PHP'], {
-        R: '#forge:rods/steel',
-        P: '#forge:plates/steel',
-        H: '#kubejs:hammers'
-    }).id('kubejs:pam/juicer')
+    event.shaped(`${pam}:juiceritem`, ['PHP', 'PGP', 'BPB'], { P: SP, H: H, G: '#forge:gears/stainless_steel', B: SB })
+        .id('kubejs:pam/juicer')
 
     event.remove({ output: `${pam}:cuttingboarditem` })
     event.shaped(`${pam}:cuttingboarditem`, ['S', 'W'], {
         S: '#kubejs:saws',
         W: '#minecraft:wooden_slabs'
     }).id('kubejs:pam/cutting_board')
-
-    event.remove({ output: `${pam}:mixingbowlitem` })
-    event.shaped(`${pam}:mixingbowlitem`, ['P P', ' P ', ' M '], {
-        P: '#minecraft:planks',
-        M: '#kubejs:soft_mallets'
-    }).id('kubejs:pam/mixing_bowl')
 
     event.remove({ output: `${pam}:rolleritem` })
     event.shaped(`${pam}:rolleritem`, ['SPS', ' A '], {
