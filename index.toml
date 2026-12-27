@@ -18,7 +18,7 @@ hash = "6ec61fcaabc7d24305c188da02b9c0c12de9ae6833280828a81ca5a2be9881e0"
 
 [[files]]
 file = "config/betterharvestlevel/blocks_zz_gtnh.json"
-hash = "387cb1117066282d72f8f7b828f47d04db77015abb7fb179db241b46c8f8d4b2"
+hash = "b6cc527bf9c58acef46dd58506b32d1340f9dc9ad1ae0b2fa1b276b57007344c"
 
 [[files]]
 file = "config/defaultoptions-common.toml"
@@ -121,10 +121,6 @@ file = "config/fancymenu/user_variables.db"
 hash = "3d7d4cda73d6bde134a568ccbe4e8d2e7fbe701570012b71fa45acdb2258c823"
 
 [[files]]
-file = "config/ftbquests/quests.zip"
-hash = "e0d4b7fe87e6a180e694b38dd419943b8756025abc07ce725f93a26818365eac"
-
-[[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
 hash = "cc7b7524a1409711280d59e9af31b93d161cb654981abb0b2ea945111734fd3d"
 
@@ -134,11 +130,11 @@ hash = "a6d2b52a5d5c703490e05d9342a7d1cda7cb1be8d028df7724241e3ed586c1fb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ev__extreme_voltage.snbt"
-hash = "686de0526f5a405c2af0b178087376a4a9ae42f879d12a520ff83900b26e9d81"
+hash = "650a79c4d41f863c6a2293559fcfcefdb32851f5d4e69fc0745c11ae2033fe43"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/goals.snbt"
-hash = "ad42800f3cfcaf8e5b2485679108e2f7c26517d609dec3cf6557e48aac25840d"
+hash = "7a3ac43d8152aac6961c32e32d0583c31c0900d63be8a212e2fc32586466f0be"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/gtceu.snbt"
@@ -150,7 +146,7 @@ hash = "f8ae877700e88d2e0e5d64a43404f80a9cf703fa2c6778e8bbb9604bf652836f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/hv__high_voltage.snbt"
-hash = "bcd0d5de7bf0b44c772853907ac1b60093a6d15e15cd42e7ac3cb857dcf45f49"
+hash = "82587ad719bc577dbf9d586a2f30abe632e9c7ba2977ae27488c42fd2e892626"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/iv__insane_voltage.snbt"
@@ -162,7 +158,7 @@ hash = "fa69d68427d4a99fa3762d4317c71a09f86f09bc6ae7df2dab5513f96d581b7d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/lv__low_voltage.snbt"
-hash = "60c2edd1db12b8f81374b5e4c6f3affc2c8703401b97cbc2a82f9b9aacc87be4"
+hash = "c9cfea56aa5414e89de39be34160b8fe9387d66d8b3fc4bb5ed67d423ff220d4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/multiblock_dilemma.snbt"
@@ -174,7 +170,7 @@ hash = "6cd85d6f6d0341863da730c1bb90c13a23c6412185665d0d30b067f38c4b9ae4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ore_generation.snbt"
-hash = "7174d4e62fd598c6e63054af47882f48a914a7ab283ea9931c2bdd29021e22ad"
+hash = "ffc9da371920ebaed3109322a12addcc8c6c6d24ec7dda0d0857a7d3f9987c77"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ore_processing.snbt"
@@ -182,7 +178,7 @@ hash = "50a68c1ad31a99ca82dc8c91a70b189d73f79e50766f06b64ecdf1bb01bc252d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/pack_guide.snbt"
-hash = "37e1ed8cb87dc9d1bfa95c6f081352fb5e26130f861bc5d6bedf062e20f23c04"
+hash = "493ccdaaee1780b5bfcaad74df27e037da3d49f8c641c88a81449bad66522a57"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/progression.snbt"
@@ -194,15 +190,15 @@ hash = "12e19ad45a37d7cefbd128b60d23042c09c9747a6a162044830190e1dfc79de2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/steam_age.snbt"
-hash = "084a52bd7f6fffd3eab794ad39afce78dc3cd757c4dc88c1201ab80cb9fb307a"
+hash = "04047fffd01fbba777aadc6a8cbd86d67d8b1fb8649d728a00c42c2f07351a48"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/stone_age.snbt"
-hash = "64caf4f6e675d8a85581a79c750dcd4adb79465d2a89e73868990ca8fdee3afb"
+hash = "3569a90b92cf6da54b33d60a9a0be524c8bf95a9c9181227c6fe948988855155"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tips_and_tricks_2.snbt"
-hash = "b3fac8454036bda628fb72950b45dbca2a103fbd3c3c5f9bfd8da6ecc2deea70"
+hash = "df32c8f7d37f48385adc51887ebfa834e61d148b20ee0db087c335381bc38f82"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/uv__ultimate_voltage.snbt"
@@ -214,7 +210,7 @@ hash = "dece2fb16ddb73fdbca21ef453351d6eb4071c07f00d522aaaaae172f29e761d"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
-hash = "0103f4264e1dccf478afc217e7eee8ade864772d43d725938030ef93d4c7e7f1"
+hash = "077c1111a238ba4c25eda742d22abac98bb5ccce8ed3b9edf664f4c6e09941a4"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/bronze_age.snbt"
@@ -559,6 +555,10 @@ hash = "9e5046ac0b9f6d27945b689657835bff24310aec7b11f7461c972b514d0e0658"
 [[files]]
 file = "defaultconfigs/sophisticatedbackpacks-server.toml"
 hash = "16064257078b72734d0d52c8c85333f06d9f017bbaf6646c366f3803a510962d"
+
+[[files]]
+file = "et --soft d9ed668"
+hash = "3147f2660e0957ec513fba591a6c2a2ec2d03be367d3519d7ae2a3a596697dd0"
 
 [[files]]
 file = "kubejs/assets/emi/category/properties/categories.json"
@@ -930,7 +930,7 @@ hash = "2d8c9782201525052407cdeb00171863e2b66c71bc75edc2c1586960b35295d1"
 
 [[files]]
 file = "kubejs/server_scripts/zz_gtnh/early_game_fixes.js"
-hash = "fd32804a39aaf2ed89f6b9872f363ddab4790f375af493014bc5ae8a8e3ed354"
+hash = "e760e34d42adb922d6a0c3c3a0d1298c6a1a7190e083d2ea1df115f2886be6f8"
 
 [[files]]
 file = "kubejs/server_scripts/zz_gtnh/gtceu_steel_and_coke.js"
@@ -938,11 +938,11 @@ hash = "e39e01d7af9d3e18ad61fa7ce705c752694f819c56f0a202553c839ccfdca2e5"
 
 [[files]]
 file = "kubejs/server_scripts/zz_gtnh/pams_harvestcraft.js"
-hash = "91baf3610d9e4230aed3085a59eae0f14ede400ac40f5d1c57bd493c16f5d28c"
+hash = "cb4425fb05aa8456f47b4b423df20de0a211877c80ca9885a5e30eb16875b66d"
 
 [[files]]
 file = "kubejs/server_scripts/zz_gtnh/stone_and_wood.js"
-hash = "fc9144ff2e6f870bdaab20e8a048c823506cfe7540e182e930cd6cae507a8ce1"
+hash = "b21963c585cdb99ad91c1371dcdf384d1ab067bb8dfb101f302b47e3b048a129"
 
 [[files]]
 file = "kubejs/server_scripts/zz_gtnh/tags.js"
@@ -950,11 +950,11 @@ hash = "64114f552bdf3da977f9bf498c7d9ddb4e4f5b25dcad9db76586aff9246b5c94"
 
 [[files]]
 file = "kubejs/server_scripts/zz_gtnh/tinkers.js"
-hash = "0cee600302d30e92a5a11712331b6584418251f08574912d58197bb73cf11346"
+hash = "38c66d281170f02415a3a49987b1f974c5487a87a75ea07c11cfcb69ffa026e5"
 
 [[files]]
 file = "kubejs/server_scripts/zz_gtnh/vanilla_early_game.js"
-hash = "1672c8d4c99c5c98f15aace32d4c96a3fdb7265fa3807a8cf0f94e2fd755b51c"
+hash = "db38034879e4de7950f962a25d466d50a94e799f661d536a9f333e62aafbd2e9"
 
 [[files]]
 file = "kubejs/server_scripts/zz_gtnh/wood.js"
